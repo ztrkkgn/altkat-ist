@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0a0a09;
+  --bg-elevated: #121210;
+  --bg-card: #171714;
+  --ink: #ede8dc;
+  --ink-muted: #9a968c;
+  --ink-dim: #5e5b53;
+  --border: #282823;
+  --border-strong: #44423a;
+  --accent-red: #ff2e17;
+  --accent-acid: #d4ff00;
+  --accent-amber: #ff9900;
+  --accent-cobalt: #3b82f6;
+  --paper: #ede8dc;
+  --paper-ink: #0a0a09;
+  --shadow-color: #000000;
+  --grain-opacity: 0.045;
+}
+
+html.theme-paper {
+  --bg: #efe9dc;
+  --bg-elevated: #e5decb;
+  --bg-card: #f7f3ea;
+  --ink: #11110f;
+  --ink-muted: #4b4840;
+  --ink-dim: #797468;
+  --border: #c9c1af;
+  --border-strong: #11110f;
+  --accent-red: #e0200b;
+  --accent-acid: #11110f;
+  --accent-amber: #b85d00;
+  --accent-cobalt: #1d4ed8;
+  --paper: #11110f;
+  --paper-ink: #efe9dc;
+  --shadow-color: #11110f;
+  --grain-opacity: 0.065;
+}
+
+@layer base {
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: 'Barlow Condensed', 'Impact', sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.font-mono-tech {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Subtle Xerox / Risograph Paper Grain Overlay */
+.riso-grain::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 90;
+  opacity: var(--grain-opacity);
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Brutalist Xerox Hard Offset Shadow */
+.brutal-shadow {
+  box-shadow: 4px 4px 0 0 var(--shadow-color);
+}
+
+.brutal-shadow-red {
+  box-shadow: 4px 4px 0 0 var(--accent-red);
+}
+
+.brutal-shadow-acid {
+  box-shadow: 4px 4px 0 0 var(--accent-acid);
+}
+
+/* Continuous Pirate-Radio Marquee */
+@keyframes altkat-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: altkat-marquee 38s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Radar Pulse Animation */
+@keyframes radar-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(2.8);
+    opacity: 0;
+  }
+}
+
+.radar-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: radar-pulse 2.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* Subtle Halftone Background Accent */
+.bg-halftone {
+  background-image: radial-gradient(var(--border-strong) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+/* Custom Underground Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-red);
+}
+
+/* Tear-off Ticket Perforation Edge */
+.ticket-notch {
+  background-image: radial-gradient(circle at 0 50%, var(--bg) 6px, transparent 6.5px),
+    radial-gradient(circle at 100% 50%, var(--bg) 6px, transparent 6.5px);
+}

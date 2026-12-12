@@ -1,0 +1,419 @@
+[
+  {
+    "id": "arkaoda",
+    "name": "Arkaoda",
+    "neighborhood": "Kadıköy",
+    "side": "anadolu",
+    "address": "Caferağa Mah. Kadife Sok. No:18, Kadıköy",
+    "instagramHandle": "arkaoda",
+    "capacity": 120,
+    "foundedYear": 1999,
+    "vibe": "1999'dan beri Kadife Sokak'ın arka bahçesi; üst katta deneysel elektronik, post-punk, plak setleri ve samimi canlı performanslar.",
+    "tags": [
+      "indie",
+      "elektronik",
+      "plak",
+      "post-punk",
+      "deneysel"
+    ],
+    "doorStyle": "Ücretsiz / Kapıda nakit",
+    "coords": {
+      "x": 645,
+      "y": 320
+    },
+    "geo": {
+      "lat": 40.9885,
+      "lng": 29.0268
+    },
+    "active": true
+  },
+  {
+    "id": "karga-kadikoy",
+    "name": "Karga & kargART",
+    "neighborhood": "Kadıköy",
+    "side": "anadolu",
+    "address": "Caferağa Mah. Kadife Sok. No:16, Kadıköy",
+    "instagramHandle": "kargakadikoy",
+    "secondaryHandle": "kargart",
+    "capacity": 140,
+    "foundedYear": 1996,
+    "vibe": "Tarihi ahşap konakta şömine başı karanlık bar, üst kat kargART'ta bağımsız sergiler, akustik/noise performanslar ve fanzin buluşmaları.",
+    "tags": [
+      "rock",
+      "post-punk",
+      "sergi",
+      "fanzin",
+      "akustik"
+    ],
+    "doorStyle": "Giriş serbest / Kapıda katkı",
+    "coords": {
+      "x": 715,
+      "y": 290
+    },
+    "geo": {
+      "lat": 40.9884,
+      "lng": 29.0267
+    },
+    "active": true
+  },
+  {
+    "id": "bina-havuz",
+    "name": "Bina / Bant Mag. Havuz",
+    "neighborhood": "Kadıköy",
+    "side": "anadolu",
+    "address": "Caferağa Mah. Kadife Sok. No:26, Kadıköy",
+    "instagramHandle": "bina_kadikoy",
+    "secondaryHandle": "bantmag",
+    "capacity": 130,
+    "foundedYear": 2017,
+    "vibe": "Çok katlı bağımsız kültür üssü; Bant Mag. Havuz'da shoegaze konserleri, 16mm kısa film gösterimleri, zine lansmanları ve eklektik DJ geceleri.",
+    "tags": [
+      "indie",
+      "shoegaze",
+      "fanzin",
+      "film",
+      "elektronik"
+    ],
+    "doorStyle": "Kapıda giriş / Sınırlı kapasite",
+    "coords": {
+      "x": 670,
+      "y": 395
+    },
+    "geo": {
+      "lat": 40.9881,
+      "lng": 29.0264
+    },
+    "active": true
+  },
+  {
+    "id": "dunia-kadikoy",
+    "name": "Dunia Kadıköy",
+    "neighborhood": "Kadıköy",
+    "side": "anadolu",
+    "address": "Caferağa Mah. Kadife Sok. No:12, Kadıköy",
+    "instagramHandle": "duniakadikoy",
+    "capacity": 95,
+    "foundedYear": 2018,
+    "vibe": "Alt katındaki tavanı alçak sahnede Türkçe/İngilizce open-mic stand-up, doğaçlama jam geceleri ve teras buluşmaları.",
+    "tags": [
+      "open-mic",
+      "stand-up",
+      "caz",
+      "doğaçlama",
+      "akustik"
+    ],
+    "doorStyle": "Kapıda nakit / DM liste",
+    "coords": {
+      "x": 755,
+      "y": 360
+    },
+    "geo": {
+      "lat": 40.9886,
+      "lng": 29.027
+    },
+    "active": true
+  },
+  {
+    "id": "the-wall-kadikoy",
+    "name": "The Wall Kadıköy",
+    "neighborhood": "Kadıköy",
+    "side": "anadolu",
+    "address": "Caferağa Mah. Neşet Ömer Sok. No:14, Kadıköy",
+    "instagramHandle": "thewallkadikoy",
+    "capacity": 190,
+    "foundedYear": 2015,
+    "vibe": "Terli, gürültülü ve dürüst DIY punk, hardcore, stoner ve yerel garage-rock gruplarının Kadıköy sığınağı.",
+    "tags": [
+      "punk",
+      "hardcore",
+      "metal",
+      "garage",
+      "diy"
+    ],
+    "doorStyle": "Sadece kapıda nakit",
+    "coords": {
+      "x": 620,
+      "y": 250
+    },
+    "geo": {
+      "lat": 40.9901,
+      "lng": 29.0249
+    },
+    "active": true
+  },
+  {
+    "id": "kadikoy-boa",
+    "name": "Kadıköy Boa Sahne",
+    "neighborhood": "Moda",
+    "side": "anadolu",
+    "address": "Caferağa Mah. General Asım Gündüz Cad. No:35, Kadıköy",
+    "instagramHandle": "kadikoyboasahne",
+    "capacity": 110,
+    "foundedYear": 2018,
+    "vibe": "Bahariye'nin ara merdiveninden çıkılan, yeni yerli yazarların ve bağımsız toplulukların cesur tek perdelik oyunlarına ev sahipliği yapan sahne.",
+    "tags": [
+      "tiyatro",
+      "bağımsız",
+      "tek-perde",
+      "performans"
+    ],
+    "doorStyle": "Mekan gişesi & Askıda bilet",
+    "coords": {
+      "x": 735,
+      "y": 455
+    },
+    "geo": {
+      "lat": 40.9873,
+      "lng": 29.0294
+    },
+    "active": true
+  },
+  {
+    "id": "moda-sahnesi",
+    "name": "Moda Sahnesi (Stüdyo)",
+    "neighborhood": "Moda",
+    "side": "anadolu",
+    "address": "Osmanağa Mah. Halil Ethem Sok. No:34, Kadıköy",
+    "instagramHandle": "modasahnesi",
+    "capacity": 160,
+    "foundedYear": 2013,
+    "vibe": "Stüdyo sahnesinde deneysel bağımsız tiyatro prömiyerleri, gece yarısı okuma tiyatroları ve saykodelik/avangart küçük konserler.",
+    "tags": [
+      "tiyatro",
+      "saykodelik",
+      "deneysel",
+      "okuma"
+    ],
+    "doorStyle": "Gişe / Öğrenci askıda",
+    "coords": {
+      "x": 655,
+      "y": 495
+    },
+    "geo": {
+      "lat": 40.9869,
+      "lng": 29.0277
+    },
+    "active": true
+  },
+  {
+    "id": "kadikoy-emek",
+    "name": "Kadıköy Emek Sahnesi",
+    "neighborhood": "Hasanpaşa",
+    "side": "anadolu",
+    "address": "Eğitim Mah. Poyraz Sok. No:18, Hasanpaşa, Kadıköy",
+    "instagramHandle": "kadikoyemek",
+    "capacity": 120,
+    "foundedYear": 2013,
+    "vibe": "Hasanpaşa'nın kolektif bağımsız tiyatro kalesi; konuk alternatif topluluklar, fiziksel tiyatro ve dayanışma geceleri.",
+    "tags": [
+      "tiyatro",
+      "kolektif",
+      "dayanışma",
+      "monolog"
+    ],
+    "doorStyle": "Askıda bilet & Gişe",
+    "coords": {
+      "x": 845,
+      "y": 310
+    },
+    "geo": {
+      "lat": 40.9946,
+      "lng": 29.0418
+    },
+    "active": true
+  },
+  {
+    "id": "bova-sahne",
+    "name": "Bova Sahne",
+    "neighborhood": "Beyoğlu",
+    "side": "avrupa",
+    "address": "Şehit Muhtar Mah. Mis Sok. No:17, Beyoğlu",
+    "instagramHandle": "bovasahne",
+    "capacity": 85,
+    "foundedYear": 2017,
+    "vibe": "Mis Sokak'ta ahşap duvarlı, sigara dumanı yerine sıcak boru amfi tınısı kokan 85 kişilik modern caz ve özgür doğaçlama mabedi.",
+    "tags": [
+      "caz",
+      "doğaçlama",
+      "avangart",
+      "quartet",
+      "jam"
+    ],
+    "doorStyle": "Kapıda giriş / Sınırlı oturma",
+    "coords": {
+      "x": 285,
+      "y": 165
+    },
+    "geo": {
+      "lat": 41.0352,
+      "lng": 28.9814
+    },
+    "active": true
+  },
+  {
+    "id": "sahika",
+    "name": "Şahika",
+    "neighborhood": "Beyoğlu",
+    "side": "avrupa",
+    "address": "Hüseyinağa Mah. Nevizade Sok. No:24, Beyoğlu",
+    "instagramHandle": "sahikaist",
+    "capacity": 110,
+    "foundedYear": 2014,
+    "vibe": "Nevizade'nin üst katlarında gizlenen kuir-dostu yeraltı kulüp; darkwave, EBM, acid techno, drag performansları ve sabaha kadar ter.",
+    "tags": [
+      "queer",
+      "darkwave",
+      "techno",
+      "elektronik",
+      "post-punk"
+    ],
+    "doorStyle": "Kapıda nakit / Güvenli alan",
+    "coords": {
+      "x": 235,
+      "y": 225
+    },
+    "geo": {
+      "lat": 41.0342,
+      "lng": 28.9781
+    },
+    "active": true
+  },
+  {
+    "id": "asmalisahne",
+    "name": "Asmalı Sahne",
+    "neighborhood": "Asmalımescit",
+    "side": "avrupa",
+    "address": "Asmalımescit Mah. Yemenici Abdüllatif Sok. No:5, Beyoğlu",
+    "instagramHandle": "asmalisahne",
+    "capacity": 70,
+    "foundedYear": 2012,
+    "vibe": "Oyuncuyla göz göze mesafede 70 koltukluk Asmalımescit oda tiyatrosu; politik metinler, monologlar ve gece doğaçlamaları.",
+    "tags": [
+      "tiyatro",
+      "monolog",
+      "oda-sahne",
+      "doğaçlama"
+    ],
+    "doorStyle": "Gişe / Kapıda nakit",
+    "coords": {
+      "x": 190,
+      "y": 295
+    },
+    "geo": {
+      "lat": 41.0309,
+      "lng": 28.9746
+    },
+    "active": true
+  },
+  {
+    "id": "mekan-arti",
+    "name": "Mekan Artı",
+    "neighborhood": "Beyoğlu",
+    "side": "avrupa",
+    "address": "Cihangir / Sıraselviler Hattı, Beyoğlu",
+    "instagramHandle": "mekanarti",
+    "capacity": 80,
+    "foundedYear": 2010,
+    "vibe": "Çağdaş kuir ve deneysel tiyatro metinlerinin, disiplinlerarası sahne arayışlarının uzun soluklu bağımsız laboratuvarı.",
+    "tags": [
+      "tiyatro",
+      "queer",
+      "deneysel",
+      "performans"
+    ],
+    "doorStyle": "DM liste & Askıda bilet",
+    "coords": {
+      "x": 355,
+      "y": 230
+    },
+    "geo": {
+      "lat": 41.0324,
+      "lng": 28.9838
+    },
+    "active": true
+  },
+  {
+    "id": "noh-extended",
+    "name": "NOH Extended",
+    "neighborhood": "Tomtom",
+    "side": "avrupa",
+    "address": "Tomtom Mah. Boğazkesen Cad. civarı, Beyoğlu",
+    "instagramHandle": "nohextended",
+    "secondaryHandle": "nohradio",
+    "capacity": 120,
+    "foundedYear": 2021,
+    "vibe": "Bağımsız Noh Radio kolektifinden doğan hibrit DIY mekan; modüler synth canlı setleri, leftfield elektronik, kaset sergileri ve radyo yayınları.",
+    "tags": [
+      "elektronik",
+      "modular",
+      "radyo",
+      "diy",
+      "deneysel"
+    ],
+    "doorStyle": "DM isim listesi / Kapıda",
+    "coords": {
+      "x": 320,
+      "y": 290
+    },
+    "geo": {
+      "lat": 41.0301,
+      "lng": 28.9794
+    },
+    "active": true
+  },
+  {
+    "id": "kumbaraci50",
+    "name": "Kumbaracı50",
+    "neighborhood": "Tomtom",
+    "side": "avrupa",
+    "address": "Tomtom Mah. Kumbaracı Yokuşu No:50, Beyoğlu",
+    "instagramHandle": "kumbaraci50",
+    "capacity": 90,
+    "foundedYear": 2009,
+    "vibe": "Kumbaracı Yokuşu'ndaki ikonik bağımsız black-box tiyatro; Altıdan Sonra Tiyatro ve konuk bağımsız ekiplerin sarsıcı sahnelemeleri.",
+    "tags": [
+      "tiyatro",
+      "black-box",
+      "bağımsız",
+      "prömiyer"
+    ],
+    "doorStyle": "Mekan gişesi & Askıda bilet",
+    "coords": {
+      "x": 255,
+      "y": 345
+    },
+    "geo": {
+      "lat": 41.0289,
+      "lng": 28.9769
+    },
+    "active": true
+  },
+  {
+    "id": "postane-istanbul",
+    "name": "Postane İstanbul",
+    "neighborhood": "Galata",
+    "side": "avrupa",
+    "address": "Bereketzade Mah. Bereketzade Medresesi Sok. No:7, Beyoğlu",
+    "instagramHandle": "postaneistanbul",
+    "capacity": 130,
+    "foundedYear": 2021,
+    "vibe": "Tarihi Galata binasında bağımsız belgesel gösterimleri, fanzin & serigrafi takas pazarları, kent söyleşileri ve terasta akustik performanslar.",
+    "tags": [
+      "fanzin",
+      "belgesel",
+      "söyleşi",
+      "akustik",
+      "dayanışma"
+    ],
+    "doorStyle": "Ücretsiz / Dayanışma kutusu",
+    "coords": {
+      "x": 350,
+      "y": 385
+    },
+    "geo": {
+      "lat": 41.0251,
+      "lng": 28.9735
+    },
+    "active": true
+  }
+]

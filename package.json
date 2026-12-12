@@ -1,0 +1,34 @@
+{
+  "name": "altkat-ist",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ALTKAT // İstanbul yeraltı bar, bağımsız konser ve alternatif tiyatro radarı — küçük mekanların Instagram akışlarından otomatik güncel takvim.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "sync": "tsx pipeline/sync.ts",
+    "sync:dry": "tsx pipeline/sync.ts --dry-run",
+    "sync:apify": "tsx pipeline/sync.ts --adapter=apify",
+    "sync:meta": "tsx pipeline/sync.ts --adapter=meta",
+    "sync:rsshub": "tsx pipeline/sync.ts --adapter=rsshub",
+    "test": "tsx --test pipeline/__tests__/parser.test.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^0.483.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.9",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.1"
+  }
+}
