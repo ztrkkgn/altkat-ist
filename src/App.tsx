@@ -375,7 +375,7 @@ export function App() {
                 ['program', '01 / PROGRAM', List],
                 ['posters', '02 / AFİŞ DUVARI', Grid2x2],
                 ['venues', '03 / MEKANLAR & HARİTA', MapIcon],
-                ['scraper', '04 / IG TARAYICI LAB', Radio],
+                ['scraper', '04 / IG & X BOT LAB', Radio],
               ] as const
             ).map(([tabId, label, Icon]) => {
               const active = activeTab === tabId;
@@ -929,10 +929,12 @@ export function App() {
               />
             )}
 
-            {/* VIEW 4: INSTAGRAM SCRAPER MONITOR & LIVE NLP SANDBOX */}
+            {/* VIEW 4: INSTAGRAM SCRAPER MONITOR, X BOT & LIVE NLP SANDBOX */}
             {activeTab === 'scraper' && (
               <ScraperLab
                 venues={venues}
+                events={allEvents}
+                todayIso={effectiveTodayIso}
                 syncReport={syncReport}
                 onPublishParsedEvent={handleAddEvent}
               />

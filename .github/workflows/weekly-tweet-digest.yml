@@ -1,0 +1,87 @@
+name: Post Underground Digest to X (@AltKatIst)
+
+on:
+  schedule:
+    # Pazartesi ve Perşembe 17:00 TRT (14:00 UTC) — Haftanın Dikkat Çekenleri (thread)
+    - cron: '0 14 * * 1,4'
+    # Cuma ve Cumartesi 16:30 TRT (13:30 UTC) — Bu Gece Şehrin Altkatında
+    - cron: '30 13 * * 5,6'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Paylaşım modu (weekly | tonight)'
+        required: true
+        default: 'weekly'
+        type: choice
+        options:
+          - weekly
+          - tonight
+      dry_run:
+        description: 'Sadece önizle (X API ile gönderme)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  tweet-digest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Refresh latest events before tweeting
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_BUSINESS_ACCOUNT_ID: ${{ secrets.IG_BUSINESS_ACCOUNT_ID }}
+          RSSHUB_BASE_URL: ${{ secrets.RSSHUB_BASE_URL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: npm run sync
+
+      - name: Select standout events & publish to @AltKatIst
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            MODE="${{ github.event.inputs.mode }}"
+            DRY="${{ github.event.inputs.dry_run }}"
+          elif [ "${{ github.event.schedule }}" = "30 13 * * 5,6" ]; then
+            MODE="tonight"
+            DRY="false"
+          else
+            MODE="weekly"
+            DRY="false"
+          fi
+
+          if [ "$DRY" = "true" ]; then
+            npx tsx pipeline/tweet-digest.ts --mode="$MODE" --dry-run
+          else
+            npx tsx pipeline/tweet-digest.ts --mode="$MODE"
+          fi
+
+      - name: Commit updated tweet history & preview
+        run: |
+          git config user.name "altkat-bot"
+          git config user.email "altkat-bot@users.noreply.github.com"
+          git add data/tweet-history.json public/data/events.json public/data/sync-report.json public/data/next-tweet-preview.json
+          if git diff --staged --quiet; then
+            echo "Commit edilecek değişiklik yok."
+          else
+            git commit -m "chore(x-bot): @AltKatIst etkinlik özeti ve geçmiş güncellendi"
+            git push
+          fi

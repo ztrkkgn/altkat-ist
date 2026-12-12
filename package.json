@@ -13,7 +13,11 @@
     "sync:apify": "tsx pipeline/sync.ts --adapter=apify",
     "sync:meta": "tsx pipeline/sync.ts --adapter=meta",
     "sync:rsshub": "tsx pipeline/sync.ts --adapter=rsshub",
-    "test": "tsx --test pipeline/__tests__/parser.test.ts"
+    "sync:web": "tsx pipeline/sync.ts --adapter=web",
+    "tweet:weekly": "tsx pipeline/tweet-digest.ts --mode=weekly",
+    "tweet:tonight": "tsx pipeline/tweet-digest.ts --mode=tonight",
+    "tweet:dry": "tsx pipeline/tweet-digest.ts --mode=weekly --dry-run",
+    "test": "tsx --test pipeline/__tests__/parser.test.ts pipeline/__tests__/digest.test.ts"
   },
   "dependencies": {
     "lucide-react": "^0.483.0",

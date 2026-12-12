@@ -1,6 +1,7 @@
 import type { SourcePost, Venue } from '../src/types/domain.ts';
+import { PublicVenueWebAdapter } from './publicWebAdapter.ts';
 
-export type AdapterName = 'auto' | 'apify' | 'meta' | 'rsshub' | 'fixture';
+export type AdapterName = 'auto' | 'apify' | 'meta' | 'rsshub' | 'web' | 'fixture';
 
 export interface SourceFetchResult {
   adapterUsed: string;
@@ -645,16 +646,19 @@ export function resolveAdapter(requested: AdapterName): SocialSourceAdapter {
   const apify = new ApifyInstagramAdapter();
   const meta = new MetaGraphAdapter();
   const rsshub = new RssHubAdapter();
+  const web = new PublicVenueWebAdapter();
   const fixture = new FixtureReplayAdapter();
 
   if (requested === 'apify') return apify;
   if (requested === 'meta') return meta;
   if (requested === 'rsshub') return rsshub;
+  if (requested === 'web') return web;
   if (requested === 'fixture') return fixture;
 
   // 'auto': prefer configured live connector, gracefully fall back to fixture replay
   if (apify.isConfigured()) return apify;
   if (meta.isConfigured()) return meta;
   if (rsshub.isConfigured()) return rsshub;
+  if (web.isConfigured()) return web;
   return fixture;
 }

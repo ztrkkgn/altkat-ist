@@ -2,11 +2,14 @@ import React, { useMemo, useState } from 'react';
 import {
   Activity,
   AlertTriangle,
+  Check,
   CheckCircle2,
+  Copy,
   Cpu,
   ExternalLink,
   Plus,
   Radio,
+  Send,
   ShieldAlert,
   Sparkles,
   Terminal,
@@ -14,10 +17,17 @@ import {
 import type { SyncReport, UndergroundEvent, Venue } from '../types/domain.ts';
 import { parseSocialPostToEvent } from '../lib/captionParser.ts';
 import { formatRelativeHours } from '../lib/dateUtils.ts';
+import {
+  composeDigestThread,
+  selectStandoutEvents,
+  type DigestMode,
+} from '../lib/tweetDigest.ts';
 import { RisoPoster } from './RisoPoster.tsx';
 
 interface ScraperLabProps {
   venues: Venue[];
+  events: UndergroundEvent[];
+  todayIso: string;
   syncReport: SyncReport | null;
   onPublishParsedEvent: (event: UndergroundEvent) => void;
 }
@@ -61,15 +71,37 @@ Modüler synth ve leftfield techno gecesi. #nohextended`,
 
 export const ScraperLab: React.FC<ScraperLabProps> = ({
   venues,
+  events,
+  todayIso,
   syncReport,
   onPublishParsedEvent,
 }) => {
   const [selectedVenueId, setSelectedVenueId] = useState<string>(venues[0]?.id ?? 'arkaoda');
   const [captionInput, setCaptionInput] = useState<string>(SAMPLE_CAPTIONS[0].caption);
   const [publishedFlash, setPublishedFlash] = useState<string | null>(null);
+  const [digestMode, setDigestMode] = useState<DigestMode>('weekly');
+  const [copiedTweetIdx, setCopiedTweetIdx] = useState<number | null>(null);
 
   const selectedVenue =
     venues.find((v) => v.id === selectedVenueId) ?? venues[0];
+
+  const liveDigest = useMemo(() => {
+    const ranked = selectStandoutEvents(events, venues, {
+      mode: digestMode,
+      todayIso,
+      maxEvents: digestMode === 'tonight' ? 4 : 6,
+    });
+    return composeDigestThread(ranked, {
+      mode: digestMode,
+      asThread: digestMode === 'weekly',
+    });
+  }, [digestMode, events, todayIso, venues]);
+
+  const handleCopyTweet = async (text: string, idx: number) => {
+    await navigator.clipboard.writeText(text);
+    setCopiedTweetIdx(idx);
+    window.setTimeout(() => setCopiedTweetIdx(null), 1800);
+  };
 
   const liveParse = useMemo(() => {
     if (!selectedVenue || !captionInput.trim()) return null;
@@ -313,6 +345,112 @@ export const ScraperLab: React.FC<ScraperLabProps> = ({
                 Ayrıştırmak için bir Instagram gönderi metni yapıştırın.
               </div>
             )}
+          </div>
+        </div>
+      </div>
+
+      {/* AUTOMATED X (@AltKatIst) WEEKLY & TONIGHT DIGEST BOT PREVIEW */}
+      <div className="border-2 border-[var(--border-strong)] bg-[var(--bg-card)]">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b-2 border-[var(--border-strong)] bg-[var(--bg-elevated)] px-5 py-3">
+          <div className="flex items-center gap-2 font-mono-tech text-xs font-bold uppercase">
+            <Send className="h-4 w-4 text-[var(--accent-acid)]" />
+            X (@ALTKATIST) OTOMATİK DUYURU BOTU · PZT/PER 17:00 &amp; CUM/CMT 16:30 TRT
+          </div>
+          <div className="flex flex-wrap gap-1.5 font-mono-tech text-[11px]">
+            {(
+              [
+                ['weekly', 'HAFTALIK THREAD (PZT/PER)'],
+                ['tonight', 'BU GECE ÖZETİ (CUM/CMT)'],
+              ] as const
+            ).map(([m, label]) => (
+              <button
+                key={m}
+                type="button"
+                onClick={() => setDigestMode(m)}
+                className={`cursor-pointer border px-2.5 py-1 font-bold uppercase transition ${
+                  digestMode === m
+                    ? 'border-[var(--accent-red)] bg-[var(--accent-red)] text-[#0A0A09]'
+                    : 'border-[var(--border-strong)] bg-[var(--bg)] text-[var(--ink-muted)] hover:text-[var(--ink)]'
+                }`}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 gap-5 p-5 lg:grid-cols-12">
+          <div className="space-y-3 lg:col-span-8">
+            {liveDigest.tweets.map((tw) => (
+              <div
+                key={tw.index}
+                className="border border-[var(--border-strong)] bg-[var(--bg)] p-4"
+              >
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] pb-2 font-mono-tech text-[11px]">
+                  <span className="font-bold text-[var(--accent-red)] uppercase">
+                    TWEET {tw.index}/{liveDigest.tweets.length} // {tw.role}
+                  </span>
+                  <div className="flex items-center gap-2">
+                    <span className="text-[var(--ink-muted)]">{tw.weightedLength}/280</span>
+                    <button
+                      type="button"
+                      onClick={() => handleCopyTweet(tw.text, tw.index)}
+                      className="inline-flex cursor-pointer items-center gap-1 border border-[var(--border-strong)] px-2 py-0.5 text-[10px] font-bold uppercase hover:border-[var(--ink)]"
+                    >
+                      {copiedTweetIdx === tw.index ? (
+                        <Check className="h-3 w-3 text-[var(--accent-acid)]" />
+                      ) : (
+                        <Copy className="h-3 w-3" />
+                      )}
+                      {copiedTweetIdx === tw.index ? 'KOPYALANDI' : 'KOPYALA'}
+                    </button>
+                    <a
+                      href={`https://x.com/intent/tweet?text=${encodeURIComponent(tw.text)}`}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1 bg-[var(--paper)] px-2 py-0.5 text-[10px] font-bold text-[var(--paper-ink)] uppercase hover:bg-[var(--accent-red)] hover:text-[#0A0A09]"
+                    >
+                      X&apos;TE PAYLAŞ <ExternalLink className="h-2.5 w-2.5" />
+                    </a>
+                  </div>
+                </div>
+                <pre className="mt-3 whitespace-pre-wrap font-mono-tech text-xs leading-relaxed text-[var(--ink)]">
+                  {tw.text}
+                </pre>
+              </div>
+            ))}
+          </div>
+
+          <div className="space-y-3 border border-[var(--border)] bg-[var(--bg-elevated)] p-4 font-mono-tech text-xs lg:col-span-4">
+            <div className="font-bold tracking-wider text-[var(--accent-red)] uppercase">
+              OTOMATİK PAYLAŞIM TAKVİMİ
+            </div>
+            <p className="text-[11px] leading-relaxed text-[var(--ink-muted)]">
+              <code className="text-[var(--ink)]">.github/workflows/weekly-tweet-digest.yml</code>{' '}
+              dosyası her hafta belirlenen saatlerde güncel etkinlikleri çeker, Anadolu &amp; Avrupa
+              dengeli en dikkat çekici sahneleri seçer ve <strong className="text-[var(--ink)]">@AltKatIst</strong>{' '}
+              hesabından otomatik paylaşır.
+            </p>
+            <div className="space-y-1.5 border-t border-[var(--border)] pt-3 text-[11px]">
+              <div>
+                <span className="text-[var(--accent-acid)]">●</span>{' '}
+                <strong>Pzt &amp; Per 17:00 TRT</strong> — Haftalık seçki thread
+              </div>
+              <div>
+                <span className="text-[var(--accent-red)]">●</span>{' '}
+                <strong>Cum &amp; Cmt 16:30 TRT</strong> — Bu gece radarı
+              </div>
+              <div>
+                <span className="text-[var(--ink-muted)]">●</span> Tekrar koruma:{' '}
+                <code>data/tweet-history.json</code>
+              </div>
+            </div>
+            <div className="border-t border-[var(--border)] pt-3 text-[11px] text-[var(--ink-muted)]">
+              <div className="font-bold text-[var(--ink)]">GEREKLİ GITHUB SECRETS (X FREE TIER):</div>
+              <pre className="mt-1.5 overflow-x-auto bg-[var(--bg)] p-2 text-[10px] text-[var(--accent-acid)]">
+                X_API_KEY{'\n'}X_API_SECRET{'\n'}X_ACCESS_TOKEN{'\n'}X_ACCESS_TOKEN_SECRET
+              </pre>
+            </div>
           </div>
         </div>
       </div>

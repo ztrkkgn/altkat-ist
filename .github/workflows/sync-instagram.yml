@@ -48,7 +48,7 @@ jobs:
         run: |
           git config user.name "altkat-bot"
           git config user.email "altkat-bot@users.noreply.github.com"
-          git add public/data/events.json public/data/venues.json public/data/sync-report.json
+          git add public/data/events.json public/data/venues.json public/data/sync-report.json public/data/next-tweet-preview.json
           if git diff --staged --quiet; then
             echo "Takvimde yeni değişiklik yok."
           else

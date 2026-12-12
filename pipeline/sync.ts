@@ -8,6 +8,12 @@ import type {
   Venue,
 } from '../src/types/domain.ts';
 import { parseSocialPostToEvent } from '../src/lib/captionParser.ts';
+import { getIstanbulTodayIso } from '../src/lib/dateUtils.ts';
+import {
+  composeDigestThread,
+  selectStandoutEvents,
+  type TweetHistoryStore,
+} from '../src/lib/tweetDigest.ts';
 import { resolveAdapter, type AdapterName } from './sources.ts';
 import { extractPosterTextWithGemini } from './vision.ts';
 
@@ -16,6 +22,7 @@ const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 const VENUES_PATH = path.join(ROOT_DIR, 'data', 'venues.json');
 const COMMUNITY_PATH = path.join(ROOT_DIR, 'data', 'community-events.json');
+const TWEET_HISTORY_PATH = path.join(ROOT_DIR, 'data', 'tweet-history.json');
 const OUT_DIR = path.join(ROOT_DIR, 'public', 'data');
 
 interface CliOptions {
@@ -32,7 +39,7 @@ function parseCliArgs(argv: string[]): CliOptions {
       dryRun = true;
     } else if (arg.startsWith('--adapter=')) {
       const val = arg.split('=')[1] as AdapterName;
-      if (['auto', 'apify', 'meta', 'rsshub', 'fixture'].includes(val)) {
+      if (['auto', 'apify', 'meta', 'rsshub', 'web', 'fixture'].includes(val)) {
         adapter = val;
       }
     }
@@ -146,9 +153,21 @@ export async function runSync(options: CliOptions = { adapter: 'auto', dryRun: f
     });
   }
 
-  // Merge community-submitted events if present
+  // Merge community-submitted events & preserve unexpired events when running a live external adapter
+  const todayIso = getIstanbulTodayIso();
   const communityEvents = await readJsonSafe<UndergroundEvent[]>(COMMUNITY_PATH, []);
-  const deduped = deduplicateEvents([...extractedEvents, ...communityEvents]);
+  const previousEvents =
+    fetchResult.adapterUsed !== 'fixture-replay'
+      ? (await readJsonSafe<UndergroundEvent[]>(path.join(OUT_DIR, 'events.json'), [])).filter(
+          (e) => e.date >= todayIso
+        )
+      : [];
+
+  const deduped = deduplicateEvents([
+    ...previousEvents,
+    ...extractedEvents,
+    ...communityEvents,
+  ]).filter((e) => e.date >= todayIso);
 
   // Mark top high-underground tonight/upcoming events as featured
   if (deduped.length > 0) {
@@ -176,6 +195,33 @@ export async function runSync(options: CliOptions = { adapter: 'auto', dryRun: f
     venues: venueStatuses,
   };
 
+  // Precompute next scheduled X digests (weekly + tonight) for UI preview
+  const tweetHistory = await readJsonSafe<TweetHistoryStore>(TWEET_HISTORY_PATH, {
+    lastUpdatedAt: null,
+    postedEventIds: [],
+    history: [],
+  });
+
+  const weeklyDigest = composeDigestThread(
+    selectStandoutEvents(deduped, activeVenues, {
+      mode: 'weekly',
+      todayIso,
+      alreadyTweetedIds: tweetHistory.postedEventIds,
+      maxEvents: 6,
+    }),
+    { mode: 'weekly', asThread: true }
+  );
+
+  const tonightDigest = composeDigestThread(
+    selectStandoutEvents(deduped, activeVenues, {
+      mode: 'tonight',
+      todayIso,
+      alreadyTweetedIds: tweetHistory.postedEventIds,
+      maxEvents: 4,
+    }),
+    { mode: 'tonight', asThread: false }
+  );
+
   if (!options.dryRun) {
     await fs.mkdir(OUT_DIR, { recursive: true });
     await fs.writeFile(
@@ -191,6 +237,11 @@ export async function runSync(options: CliOptions = { adapter: 'auto', dryRun: f
     await fs.writeFile(
       path.join(OUT_DIR, 'sync-report.json'),
       `${JSON.stringify(report, null, 2)}\n`,
+      'utf-8'
+    );
+    await fs.writeFile(
+      path.join(OUT_DIR, 'next-tweet-preview.json'),
+      `${JSON.stringify({ weekly: weeklyDigest, tonight: tonightDigest }, null, 2)}\n`,
       'utf-8'
     );
   }
