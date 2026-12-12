@@ -987,13 +987,23 @@ export function App() {
                 Mahallendeki ufak bar, sahne veya kolektif eksik mi? <code className="text-[var(--ink)]">data/venues.json</code>{' '}
                 dosyasına PR aç ya da yukarıdan etkinlik düşür.
               </p>
-              <button
-                type="button"
-                onClick={() => setSubmitModalOpen(true)}
-                className="cursor-pointer border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 font-mono-tech text-xs font-bold uppercase hover:border-[var(--accent-red)] hover:text-[var(--accent-red)]"
-              >
-                + YENİ ETKİNLİK EKLE
-              </button>
+              <div className="flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  onClick={() => setSubmitModalOpen(true)}
+                  className="cursor-pointer border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 font-mono-tech text-xs font-bold uppercase hover:border-[var(--accent-red)] hover:text-[var(--accent-red)]"
+                >
+                  + YENİ ETKİNLİK EKLE
+                </button>
+                <a
+                  href="https://x.com/AltKatIst"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 font-mono-tech text-xs font-bold uppercase hover:border-[var(--accent-acid)] hover:text-[var(--accent-acid)]"
+                >
+                  X // @ALTKATIST
+                </a>
+              </div>
             </div>
           </div>
         </div>
