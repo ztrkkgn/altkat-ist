@@ -6,7 +6,11 @@ import {
   selectStandoutEvents,
   X_MAX_WEIGHTED_CHARS,
 } from '../../src/lib/tweetDigest.ts';
-import { buildOAuth1Header } from '../xClient.ts';
+import {
+  buildOAuth1Header,
+  decryptRefreshToken,
+  encryptRefreshToken,
+} from '../xClient.ts';
 import { extractJsonLdEventsFromHtml } from '../publicWebAdapter.ts';
 import type { UndergroundEvent, Venue } from '../../src/types/domain.ts';
 
@@ -182,6 +186,15 @@ test('buildOAuth1Header produces valid deterministic OAuth 1.0a signature header
   assert.ok(header.includes('oauth_consumer_key="test-key"'));
   assert.ok(header.includes('oauth_signature_method="HMAC-SHA1"'));
   assert.ok(header.includes('oauth_signature="'));
+});
+
+test('encryptRefreshToken and decryptRefreshToken roundtrip cleanly with AES-256-GCM', () => {
+  const keyHex = '0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef';
+  const payload = encryptRefreshToken('secret-refresh-token-value', keyHex, 'AltKatIst');
+  assert.equal(payload.alg, 'aes-256-gcm');
+  assert.equal(payload.username, 'AltKatIst');
+  assert.notEqual(payload.ciphertext, 'secret-refresh-token-value');
+  assert.equal(decryptRefreshToken(payload, keyHex), 'secret-refresh-token-value');
 });
 
 test('extractJsonLdEventsFromHtml extracts Schema.org Event objects', () => {

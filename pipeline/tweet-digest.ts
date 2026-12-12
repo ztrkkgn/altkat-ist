@@ -9,7 +9,7 @@ import {
   type DigestMode,
   type TweetHistoryStore,
 } from '../src/lib/tweetDigest.ts';
-import { getXCredentialsFromEnv, postThreadV2 } from './xClient.ts';
+import { getXAuthConfigFromEnv, postThreadV2 } from './xClient.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -97,18 +97,19 @@ export async function runTweetDigest(options: CliOptions) {
     'utf-8'
   );
 
-  const creds = getXCredentialsFromEnv();
-  if (options.dryRun || !creds) {
+  const authConfig = getXAuthConfigFromEnv(ROOT_DIR);
+  if (options.dryRun || !authConfig) {
     const reason = options.dryRun
       ? '--dry-run seçili'
-      : 'X_API_KEY / X_API_SECRET / X_ACCESS_TOKEN / X_ACCESS_TOKEN_SECRET tanımlı değil';
+      : 'X OAuth 2.0 (X_CLIENT_ID, X_CLIENT_SECRET, X_TOKEN_ENCRYPTION_KEY) veya OAuth 1.0a anahtarları tanımlı değil';
     console.log(`[ALTKAT X BOT] Paylaşım atlandı (${reason}). Önizleme kaydedildi.\n`);
     return { published: false, digest };
   }
 
+  console.log(`[ALTKAT X BOT] Yetkilendirme modu: ${authConfig.kind.toUpperCase()}`);
   const posted = await postThreadV2(
     digest.tweets.map((t) => t.text),
-    creds
+    authConfig
   );
 
   const postedEventIds = Array.from(

@@ -17,6 +17,7 @@
     "tweet:weekly": "tsx pipeline/tweet-digest.ts --mode=weekly",
     "tweet:tonight": "tsx pipeline/tweet-digest.ts --mode=tonight",
     "tweet:dry": "tsx pipeline/tweet-digest.ts --mode=weekly --dry-run",
+    "x:auth": "tsx pipeline/x-oauth-setup.ts",
     "test": "tsx --test pipeline/__tests__/parser.test.ts pipeline/__tests__/digest.test.ts"
   },
   "dependencies": {

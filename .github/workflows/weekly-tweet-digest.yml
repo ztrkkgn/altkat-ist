@@ -52,6 +52,10 @@ jobs:
 
       - name: Select standout events & publish to @AltKatIst
         env:
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+          X_TOKEN_ENCRYPTION_KEY: ${{ secrets.X_TOKEN_ENCRYPTION_KEY }}
+          X_OAUTH2_REFRESH_TOKEN: ${{ secrets.X_OAUTH2_REFRESH_TOKEN }}
           X_API_KEY: ${{ secrets.X_API_KEY }}
           X_API_SECRET: ${{ secrets.X_API_SECRET }}
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
@@ -74,14 +78,14 @@ jobs:
             npx tsx pipeline/tweet-digest.ts --mode="$MODE"
           fi
 
-      - name: Commit updated tweet history & preview
+      - name: Commit updated tweet history, rotated token & preview
         run: |
           git config user.name "altkat-bot"
           git config user.email "altkat-bot@users.noreply.github.com"
-          git add data/tweet-history.json public/data/events.json public/data/sync-report.json public/data/next-tweet-preview.json
+          git add data/tweet-history.json data/x-oauth-token.enc public/data/events.json public/data/sync-report.json public/data/next-tweet-preview.json 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "Commit edilecek değişiklik yok."
           else
-            git commit -m "chore(x-bot): @AltKatIst etkinlik özeti ve geçmiş güncellendi"
+            git commit -m "chore(x-bot): @AltKatIst etkinlik özeti ve şifreli token rotasyonu"
             git push
           fi

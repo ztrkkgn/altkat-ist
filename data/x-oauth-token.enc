@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "alg": "aes-256-gcm",
+  "iv": "4/ZWFgTI6wl+VW/G",
+  "tag": "wyCNZCJp5Bw/UMEXavf/xA==",
+  "ciphertext": "2ms/ZJAdVf9v0CYIsQjS9+J7AkrCb4N9m1zN8xxSJity++kOcwzkolWAUVlURAaQM4x0Z9f8d4Q+sMRElYZBwso6hl9v0hpZuyhPQsn9t56iwqufBg36Ma6OZQ==",
+  "username": "AltKatIst",
+  "rotatedAt": "2026-12-12T18:23:31.966Z"
+}

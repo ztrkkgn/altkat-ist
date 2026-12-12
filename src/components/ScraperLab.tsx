@@ -446,9 +446,9 @@ export const ScraperLab: React.FC<ScraperLabProps> = ({
               </div>
             </div>
             <div className="border-t border-[var(--border)] pt-3 text-[11px] text-[var(--ink-muted)]">
-              <div className="font-bold text-[var(--ink)]">GEREKLİ GITHUB SECRETS (X FREE TIER):</div>
+              <div className="font-bold text-[var(--ink)]">AKTİF OAUTH 2.0 GITHUB SECRETS:</div>
               <pre className="mt-1.5 overflow-x-auto bg-[var(--bg)] p-2 text-[10px] text-[var(--accent-acid)]">
-                X_API_KEY{'\n'}X_API_SECRET{'\n'}X_ACCESS_TOKEN{'\n'}X_ACCESS_TOKEN_SECRET
+                X_CLIENT_ID{'\n'}X_CLIENT_SECRET{'\n'}X_TOKEN_ENCRYPTION_KEY
               </pre>
             </div>
           </div>
