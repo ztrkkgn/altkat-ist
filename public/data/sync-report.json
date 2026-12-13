@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T18:26:26.310Z",
+  "syncedAt": "2026-12-13T07:13:57.984Z",
   "adapter": "fixture-replay",
   "totalVenues": 15,
   "totalPostsScanned": 24,
@@ -16,8 +16,8 @@
       "status": "ok",
       "postsScanned": 2,
       "eventsExtracted": 2,
-      "lastPostAt": "2026-12-12T15:56:26.310Z",
-      "durationMs": 72,
+      "lastPostAt": "2026-12-13T04:43:57.984Z",
+      "durationMs": 71,
       "note": "Canlı akış simülasyonu: 2 IG gönderisi NLP ile tarandı"
     },
     {
@@ -28,7 +28,7 @@
       "status": "ok",
       "postsScanned": 2,
       "eventsExtracted": 2,
-      "lastPostAt": "2026-12-12T11:02:26.310Z",
+      "lastPostAt": "2026-12-12T23:49:57.984Z",
       "durationMs": 106,
       "note": "Canlı akış simülasyonu: 2 IG gönderisi NLP ile tarandı"
     },
@@ -40,7 +40,7 @@
       "status": "ok",
       "postsScanned": 3,
       "eventsExtracted": 2,
-      "lastPostAt": "2026-12-12T10:20:26.310Z",
+      "lastPostAt": "2026-12-12T23:07:57.984Z",
       "durationMs": 155,
       "note": "Canlı akış simülasyonu: 3 IG gönderisi NLP ile tarandı"
     },
@@ -52,7 +52,7 @@
       "status": "ok",
       "postsScanned": 2,
       "eventsExtracted": 2,
-      "lastPostAt": "2026-12-12T12:26:26.310Z",
+      "lastPostAt": "2026-12-13T01:13:57.984Z",
       "durationMs": 92,
       "note": "Canlı akış simülasyonu: 2 IG gönderisi NLP ile tarandı"
     },
@@ -64,7 +64,7 @@
       "status": "ok",
       "postsScanned": 2,
       "eventsExtracted": 1,
-      "lastPostAt": "2026-12-12T16:38:26.310Z",
+      "lastPostAt": "2026-12-13T05:25:57.984Z",
       "durationMs": 113,
       "note": "Canlı akış simülasyonu: 2 IG gönderisi NLP ile tarandı"
     },
@@ -76,7 +76,7 @@
       "status": "ok",
       "postsScanned": 1,
       "eventsExtracted": 1,
-      "lastPostAt": "2026-12-12T03:56:26.310Z",
+      "lastPostAt": "2026-12-12T16:43:57.984Z",
       "durationMs": 119,
       "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
     },
@@ -88,8 +88,8 @@
       "status": "ok",
       "postsScanned": 1,
       "eventsExtracted": 1,
-      "lastPostAt": "2026-12-12T00:08:26.310Z",
-      "durationMs": 147,
+      "lastPostAt": "2026-12-12T12:55:57.984Z",
+      "durationMs": 148,
       "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
     },
     {
@@ -100,8 +100,8 @@
       "status": "ok",
       "postsScanned": 1,
       "eventsExtracted": 1,
-      "lastPostAt": "2026-12-11T22:26:26.310Z",
-      "durationMs": 142,
+      "lastPostAt": "2026-12-12T11:13:57.984Z",
+      "durationMs": 141,
       "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
     },
     {
@@ -112,7 +112,7 @@
       "status": "ok",
       "postsScanned": 2,
       "eventsExtracted": 2,
-      "lastPostAt": "2026-12-12T14:26:26.310Z",
+      "lastPostAt": "2026-12-13T03:13:57.984Z",
       "durationMs": 70,
       "note": "Canlı akış simülasyonu: 2 IG gönderisi NLP ile tarandı"
     },
@@ -124,7 +124,7 @@
       "status": "ok",
       "postsScanned": 2,
       "eventsExtracted": 2,
-      "lastPostAt": "2026-12-12T15:20:26.310Z",
+      "lastPostAt": "2026-12-13T04:07:57.984Z",
       "durationMs": 43,
       "note": "Canlı akış simülasyonu: 2 IG gönderisi NLP ile tarandı"
     },
@@ -136,7 +136,7 @@
       "status": "ok",
       "postsScanned": 1,
       "eventsExtracted": 1,
-      "lastPostAt": "2026-12-12T09:26:26.310Z",
+      "lastPostAt": "2026-12-12T22:13:57.984Z",
       "durationMs": 84,
       "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
     },
@@ -148,7 +148,7 @@
       "status": "ok",
       "postsScanned": 1,
       "eventsExtracted": 1,
-      "lastPostAt": "2026-12-12T01:26:26.310Z",
+      "lastPostAt": "2026-12-12T14:13:57.984Z",
       "durationMs": 71,
       "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
     },
@@ -160,7 +160,7 @@
       "status": "poster-ocr-queued",
       "postsScanned": 2,
       "eventsExtracted": 2,
-      "lastPostAt": "2026-12-12T12:56:26.310Z",
+      "lastPostAt": "2026-12-13T01:43:57.984Z",
       "durationMs": 84,
       "note": "Canlı akış simülasyonu: 2 IG gönderisi NLP ile tarandı"
     },
@@ -172,7 +172,7 @@
       "status": "ok",
       "postsScanned": 1,
       "eventsExtracted": 1,
-      "lastPostAt": "2026-12-12T13:14:26.310Z",
+      "lastPostAt": "2026-12-13T02:01:57.984Z",
       "durationMs": 77,
       "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
     },
@@ -184,7 +184,7 @@
       "status": "ok",
       "postsScanned": 1,
       "eventsExtracted": 1,
-      "lastPostAt": "2026-12-12T07:14:26.310Z",
+      "lastPostAt": "2026-12-12T20:01:57.984Z",
       "durationMs": 113,
       "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
     }
