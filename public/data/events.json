@@ -1,271 +1,5 @@
 [
   {
-    "id": "the-wall-kadikoy-2026-12-14-dıy-punk-hardcore-gecesi-paslı-ç",
-    "venueId": "the-wall-kadikoy",
-    "title": "DIY PUNK & HARDCORE GECESİ: PASLI ÇİVİ + BETON KAFES + KÖK",
-    "subtitle": "14 Aralık Pazartesi bu gece terli, yüksek desibelli Kadıköy punk dayanışması!",
-    "lineup": [
-      "PASLI ÇİVİ",
-      "BETON KAFES",
-      "KÖK"
-    ],
-    "category": "canli-muzik",
-    "tags": [
-      "punk-diy",
-      "dayanisma"
-    ],
-    "date": "2026-12-14",
-    "doorsTime": "20:00",
-    "startTime": "20:00",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA 200₺",
-    "priceAmount": 200,
-    "description": "🔥 DIY PUNK & HARDCORE GECESİ: PASLI ÇİVİ + BETON KAFES + KÖK 14 Aralık Pazartesi bu gece terli, yüksek desibelli Kadıköy punk dayanışması! Kapı: 20:00 / İlk grup: 20:45 Sadece kapıda 200 TL (tüm gelir grupların turne masrafına).",
-    "undergroundScore": 88,
-    "confidence": 98,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "xerox",
-    "posterPattern": "stripes",
-    "source": {
-      "platform": "instagram",
-      "handle": "thewallkadikoy",
-      "postUrl": "https://www.instagram.com/thewallkadikoy/",
-      "shortcode": "C9TWL05",
-      "postedAt": "2026-12-14T01:10:36.731Z",
-      "rawCaption": "🔥 DIY PUNK & HARDCORE GECESİ: PASLI ÇİVİ + BETON KAFES + KÖK\n14 Aralık Pazartesi bu gece terli, yüksek desibelli Kadıköy punk dayanışması!\nKapı: 20:00 / İlk grup: 20:45\nSadece kapıda 200 TL (tüm gelir grupların turne masrafına).\n#diy #punkistanbul #hardcore #kadikoy #thewall",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"14 aralık\"",
-        "Kapı açılış: 20:00",
-        "Saat: 20:00",
-        "Giriş ücreti: 200₺ (kapıda)",
-        "Kategori: canli-muzik (skor 8)"
-      ]
-    },
-    "isFeatured": true
-  },
-  {
-    "id": "kumbaraci50-2026-12-14-camdaki-pas-tek-perde-bağımsız-t",
-    "venueId": "kumbaraci50",
-    "title": "CAMDAKİ PAS (Tek Perde / Bağımsız Tiyatro)",
-    "subtitle": "14 Aralık Pazartesi — Kumbaracı Yokuşu'nda yeni sezonun en sert oda tiyatrosu.",
-    "lineup": [
-      "@deniz_karaca",
-      "@alp_koyuncu"
-    ],
-    "category": "bagimsiz-tiyatro",
-    "tags": [
-      "tek-perde",
-      "dayanisma"
-    ],
-    "date": "2026-12-14",
-    "doorsTime": "20:00",
-    "startTime": "20:30",
-    "entryPolicy": "suspended-ticket",
-    "priceLabel": "ASKIDA / 320₺",
-    "priceAmount": 320,
-    "description": "🎭 CAMDAKİ PAS (Tek Perde / Bağımsız Tiyatro) 14 Aralık Pazartesi — Kumbaracı Yokuşu'nda yeni sezonun en sert oda tiyatrosu. Yönetmen: Ece Yalçın / Oyuncular: @deniz_karaca, @alp_koyuncu Kapı açılış: 20:00 / Oyun: 20:30 Mekan gişesi 320 TL — öğrenciler için Askıda Bilet mevcut!",
-    "undergroundScore": 99,
-    "confidence": 98,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "invert",
-    "posterPattern": "halftone",
-    "source": {
-      "platform": "instagram",
-      "handle": "kumbaraci50",
-      "postUrl": "https://www.instagram.com/kumbaraci50/",
-      "shortcode": "C9KMB04",
-      "postedAt": "2026-12-13T21:46:36.731Z",
-      "rawCaption": "🎭 CAMDAKİ PAS (Tek Perde / Bağımsız Tiyatro)\n14 Aralık Pazartesi — Kumbaracı Yokuşu'nda yeni sezonun en sert oda tiyatrosu.\nYönetmen: Ece Yalçın / Oyuncular: @deniz_karaca, @alp_koyuncu\nKapı açılış: 20:00 / Oyun: 20:30\nMekan gişesi 320 TL — öğrenciler için Askıda Bilet mevcut!\n#kumbaraci50 #bagimsiztiyatro #beyoglu #tekperde",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"14 aralık\"",
-        "Kapı açılış: 20:00",
-        "Sahne/Başlangıç: 20:30",
-        "Giriş: Askıda bilet (320₺)",
-        "Kategori: bagimsiz-tiyatro (skor 16)"
-      ]
-    },
-    "isFeatured": true
-  },
-  {
-    "id": "dunia-kadikoy-2026-12-14-alt-kat-açık-mikrofon-gece-yarıs",
-    "venueId": "dunia-kadikoy",
-    "title": "ALT KAT AÇIK MİKROFON: GECE YARISI STAND-UP",
-    "subtitle": "14 Aralık Pazartesi — Yeni şakalar, sıfır sansür, alçak tavan.",
-    "lineup": [
-      "@buraq_mic",
-      "@melis_k"
-    ],
-    "category": "open-mic",
-    "tags": [
-      "stand-up"
-    ],
-    "date": "2026-12-14",
-    "startTime": "21:00",
-    "endTime": "23:30",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA 180₺",
-    "priceAmount": 180,
-    "description": "🎙️ ALT KAT AÇIK MİKROFON: GECE YARISI STAND-UP 14 Aralık Pazartesi — Yeni şakalar, sıfır sansür, alçak tavan. Konuklar: @buraq_mic, @melis_k + sahne herkesin! Saat 21:00 - 23:30 Kapıda 180 TL (1 yerli içecek dahil değil, tamamen bağımsız komedi).",
-    "undergroundScore": 99,
-    "confidence": 98,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "invert",
-    "posterPattern": "crosshair",
-    "source": {
-      "platform": "instagram",
-      "handle": "duniakadikoy",
-      "postUrl": "https://www.instagram.com/duniakadikoy/",
-      "shortcode": "C9DUN06",
-      "postedAt": "2026-12-13T20:58:36.731Z",
-      "rawCaption": "🎙️ ALT KAT AÇIK MİKROFON: GECE YARISI STAND-UP\n14 Aralık Pazartesi — Yeni şakalar, sıfır sansür, alçak tavan.\nKonuklar: @buraq_mic, @melis_k + sahne herkesin!\nSaat 21:00 - 23:30\nKapıda 180 TL (1 yerli içecek dahil değil, tamamen bağımsız komedi).\n#openmic #standup #kadikoy #duniakadikoy",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"14 aralık\"",
-        "Saat aralığı: 21:00–23:30",
-        "Giriş ücreti: 180₺ (kapıda)",
-        "Kategori: open-mic (skor 10)"
-      ]
-    }
-  },
-  {
-    "id": "bova-sahne-2026-12-14-mis-sokak-özgür-doğaçlama-quarte",
-    "venueId": "bova-sahne",
-    "title": "MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET",
-    "lineup": [
-      "Kerem Can (saksofon)",
-      "Defne Işık (kontrbas)",
-      "Mert Akın (davul)",
-      "Ozan K. (modüler synth)"
-    ],
-    "category": "caz-dogaclama",
-    "tags": [
-      "deneysel",
-      "caz",
-      "dogaclama",
-      "akustik"
-    ],
-    "date": "2026-12-14",
-    "doorsTime": "20:30",
-    "startTime": "21:30",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA 280₺",
-    "priceAmount": 280,
-    "description": "🎷 MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET 14 Aralık Pazartesi bu gece Bova'da akustik ve elektrik sınırında free jazz & avangart doğaçlama. Sahne: Kerem Can (saksofon), Defne Işık (kontrbas), Mert Akın (davul), Ozan K. (modüler synth) Kapı: 20:30 / Konser: 21:30 Kapıda 280 TL — 85 kişi kapasite, erken gelin.",
-    "undergroundScore": 99,
-    "confidence": 98,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "amber",
-    "posterPattern": "waves",
-    "source": {
-      "platform": "instagram",
-      "handle": "bovasahne",
-      "postUrl": "https://www.instagram.com/bovasahne/",
-      "shortcode": "C9BOV03",
-      "postedAt": "2026-12-13T22:58:36.731Z",
-      "rawCaption": "🎷 MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET\n14 Aralık Pazartesi bu gece Bova'da akustik ve elektrik sınırında free jazz & avangart doğaçlama.\nSahne: Kerem Can (saksofon), Defne Işık (kontrbas), Mert Akın (davul), Ozan K. (modüler synth)\nKapı: 20:30 / Konser: 21:30\nKapıda 280 TL — 85 kişi kapasite, erken gelin.\n#bovasahne #istanbulcaz #dogaclama #missokak",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"14 aralık\"",
-        "Kapı açılış: 20:30",
-        "Sahne/Başlangıç: 21:30",
-        "Giriş ücreti: 280₺ (kapıda)",
-        "Kategori: caz-dogaclama (skor 27)"
-      ]
-    }
-  },
-  {
-    "id": "arkaoda-2026-12-14-yerel-frekans-kör-nokta-nisan-ın",
-    "venueId": "arkaoda",
-    "title": "YEREL FREKANS: KÖR NOKTA + NİSAN'IN KEDİLERİ (CANLI)",
-    "subtitle": "14 Aralık Pazartesi — Bu gece üst katta Kadıköy post-punk ve shoegaze buluşması.",
-    "lineup": [
-      "@selin_wax"
-    ],
-    "category": "canli-muzik",
-    "tags": [
-      "post-punk",
-      "punk-diy",
-      "shoegaze",
-      "plak-set"
-    ],
-    "date": "2026-12-14",
-    "doorsTime": "21:00",
-    "startTime": "22:00",
-    "endTime": "03:30",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA 250₺",
-    "priceAmount": 250,
-    "description": "⚡ YEREL FREKANS: KÖR NOKTA + NİSAN'IN KEDİLERİ (CANLI) 14 Aralık Pazartesi — Bu gece üst katta Kadıköy post-punk ve shoegaze buluşması. Kapı açılış: 21:00 / Sahne: 22:00 After DJ set: @selin_wax (vinyl set) 00:30 - 03:30 Kapıda 250 TL (nakit/kart, ön satış yok).",
-    "undergroundScore": 93,
-    "confidence": 98,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "invert",
-    "posterPattern": "diagonal",
-    "source": {
-      "platform": "instagram",
-      "handle": "arkaoda",
-      "postUrl": "https://www.instagram.com/arkaoda/",
-      "shortcode": "C9ARK01",
-      "postedAt": "2026-12-14T00:28:36.731Z",
-      "rawCaption": "⚡ YEREL FREKANS: KÖR NOKTA + NİSAN'IN KEDİLERİ (CANLI)\n14 Aralık Pazartesi — Bu gece üst katta Kadıköy post-punk ve shoegaze buluşması.\nKapı açılış: 21:00 / Sahne: 22:00\nAfter DJ set: @selin_wax (vinyl set) 00:30 - 03:30\nKapıda 250 TL (nakit/kart, ön satış yok).\n#arkaoda #kadifesokak #postpunk #shoegaze #kadikoyyeralti",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"14 aralık\"",
-        "Kapı açılış: 21:00",
-        "Sahne/Başlangıç: 22:00",
-        "Saat aralığı: 22:00–03:30",
-        "Giriş ücreti: 250₺ (kapıda)",
-        "Kategori: canli-muzik (skor 13)"
-      ]
-    }
-  },
-  {
-    "id": "sahika-2026-12-14-nevizade-coldwave-acıd-nıght",
-    "venueId": "sahika",
-    "title": "NEVİZADE COLDWAVE & ACID NIGHT",
-    "subtitle": "14 Aralık Pazartesi gecesi üst kat karanlıkta.",
-    "lineup": [
-      "@vortex_ist",
-      "@kara_synth",
-      "@nora_acid"
-    ],
-    "category": "elektronik-dj",
-    "tags": [
-      "darkwave",
-      "techno",
-      "queer"
-    ],
-    "date": "2026-12-14",
-    "startTime": "23:00",
-    "endTime": "05:00",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA 300₺",
-    "priceAmount": 300,
-    "description": "🩸 NEVİZADE COLDWAVE & ACID NIGHT 14 Aralık Pazartesi gecesi üst kat karanlıkta. Line-up: @vortex_ist b2b @kara_synth, @nora_acid 23:00 - 05:00 Darkwave, EBM ve analog acid techno. Güvenli alan politikası geçerlidir. Kapıda nakit 300 TL — kuir dostu yeraltı gece.",
-    "undergroundScore": 93,
-    "confidence": 98,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "acid",
-    "posterPattern": "crosshair",
-    "source": {
-      "platform": "instagram",
-      "handle": "sahikaist",
-      "postUrl": "https://www.instagram.com/sahikaist/",
-      "shortcode": "C9SHK02",
-      "postedAt": "2026-12-13T23:52:36.731Z",
-      "rawCaption": "🩸 NEVİZADE COLDWAVE & ACID NIGHT\n14 Aralık Pazartesi gecesi üst kat karanlıkta.\nLine-up: @vortex_ist b2b @kara_synth, @nora_acid\n23:00 - 05:00\nDarkwave, EBM ve analog acid techno. Güvenli alan politikası geçerlidir.\nKapıda nakit 300 TL — kuir dostu yeraltı gece.\n#sahika #beyoglu #darkwave #acidtechno #queeristanbul",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"14 aralık\"",
-        "Saat aralığı: 23:00–05:00",
-        "Giriş ücreti: 300₺ (kapıda)",
-        "Kategori: elektronik-dj (skor 16)"
-      ]
-    }
-  },
-  {
     "id": "karga-kadikoy-2026-12-15-kargart-pazar-akustik-fanzin-tak",
     "venueId": "karga-kadikoy",
     "title": "KARGART PAZAR AKUSTİK & FANZİN TAKAS MASASI",
@@ -297,7 +31,7 @@
       "handle": "kargakadikoy",
       "postUrl": "https://www.instagram.com/kargakadikoy/",
       "shortcode": "C9KRG07",
-      "postedAt": "2026-12-13T19:34:36.731Z",
+      "postedAt": "2026-12-14T16:35:32.227Z",
       "rawCaption": "🕯️ KARGART PAZAR AKUSTİK & FANZİN TAKAS MASASI\n15 Aralık Salı — Konak üst katta şömine karşısında lo-fi folk, deneysel kaset satışı ve 12 bağımsız fanzin kolektifi.\nSahne: @aylin_tapes + @bozkir_lo_fi\nSaat 18:30 - 23:00\nGiriş ücretsiz / fanzin takasına kendi baskını getir!\n#karga #kargart #fanzin #akustik #kadifesokak",
       "extractedSignals": [
         "Tarih eşleşmesi: \"15 aralık\"",
@@ -305,7 +39,8 @@
         "Giriş: Ücretsiz / Serbest",
         "Kategori: fanzin-gosterim (skor 7)"
       ]
-    }
+    },
+    "isFeatured": true
   },
   {
     "id": "bina-havuz-2026-12-15-16mm-yerel-belgesel-kısa-film-se",
@@ -335,7 +70,7 @@
       "handle": "bina_kadikoy",
       "postUrl": "https://www.instagram.com/bina_kadikoy/",
       "shortcode": "C9BIN08",
-      "postedAt": "2026-12-13T18:52:36.731Z",
+      "postedAt": "2026-12-14T15:53:32.227Z",
       "rawCaption": "🎞️ 16MM YEREL BELGESEL & KISA FİLM SEÇKİSİ + SÖYLEŞİ\n15 Aralık Salı Bant Mag. Havuz katında 90'lar Beyoğlu yeraltı arşiv görüntüleri ve yönetmenlerle soru-cevap.\nKapı: 19:30 / Gösterim: 20:00\nBağış usulü (dayanışma kutusu — bağımsız arşiv projesine destek).\n#binakadikoy #bantmag #kisafilm #16mm #belgesel",
       "extractedSignals": [
         "Tarih eşleşmesi: \"15 aralık\"",
@@ -375,7 +110,7 @@
       "handle": "asmalisahne",
       "postUrl": "https://www.instagram.com/asmalisahne/",
       "shortcode": "C9ASM10",
-      "postedAt": "2026-12-13T17:58:36.731Z",
+      "postedAt": "2026-12-14T14:59:32.227Z",
       "rawCaption": "🎭 KİMSESİZLERİN HARİTASI (Monolog / Bağımsız Tiyatro)\n15 Aralık Salı Asmalımescit'in 70 kişilik odasında nefes nefese tek kişilik çağdaş oyun.\nOyuncular: @berfin_sahne\nKapı: 19:30 / Oyun: 20:00\nKapıda 260 TL — ana akım bilet sitesi yok, yer için erken gelin.\n#asmalisahne #monolog #bagimsiztiyatro",
       "extractedSignals": [
         "Tarih eşleşmesi: \"15 aralık\"",
@@ -384,7 +119,8 @@
         "Giriş ücreti: 260₺ (kapıda)",
         "Kategori: bagimsiz-tiyatro (skor 12)"
       ]
-    }
+    },
+    "isFeatured": true
   },
   {
     "id": "noh-extended-2026-12-15-modular-synth-sunday-analog-patc",
@@ -419,7 +155,7 @@
       "handle": "nohextended",
       "postUrl": "https://www.instagram.com/nohextended/",
       "shortcode": "C9NOH09",
-      "postedAt": "2026-12-13T21:28:36.731Z",
+      "postedAt": "2026-12-14T18:29:32.227Z",
       "rawCaption": "🎛️ MODULAR SYNTH SUNDAY: ANALOG PATCH LAB\n15 Aralık Salı Tomtom'da dört yerel elektronik prodüktör tamamen bilgisayarsız canlı modüler setlerle kabinde.\nLine-up: @taha_modular, @sude_osc, @kuzey_tape, @nohradio crew\n20:00 - 01:30\nDM'den isim yazdır (kapıda 220 TL, kontenjan 100 kişi).\n#nohextended #modularsynth #elektronik #tomtom",
       "extractedSignals": [
         "Tarih eşleşmesi: \"15 aralık\"",
@@ -462,7 +198,7 @@
       "handle": "postaneistanbul",
       "postUrl": "https://www.instagram.com/postaneistanbul/",
       "shortcode": "C9PST11",
-      "postedAt": "2026-12-13T15:46:36.731Z",
+      "postedAt": "2026-12-14T12:47:32.227Z",
       "rawCaption": "🖨️ RİSOGRAPH BASKI & ZİNE ATÖLYESİ + TERAS DİNLETİSİ\n16 Aralık Çarşamba Galata'da kendi yeraltı afişini bas, akşam terasta akustik çello & saz doğaçlamasını dinle.\nKonuklar: @riso_ist, @irem_cello\nSaat 19:00 - 22:30\nGiriş ücretsiz (atölye kağıt katkısı bağış usulü).\n#postaneistanbul #risograph #fanzin #galata",
       "extractedSignals": [
         "Tarih eşleşmesi: \"16 aralık\"",
@@ -501,7 +237,7 @@
       "handle": "bovasahne",
       "postUrl": "https://www.instagram.com/bovasahne/",
       "shortcode": "C9BOV12",
-      "postedAt": "2026-12-13T14:58:36.731Z",
+      "postedAt": "2026-12-14T11:59:32.227Z",
       "rawCaption": "🎺 PAZARTESİ AÇIK CAZ JAM SESSION\n16 Aralık Çarşamba — Enstrümanını kap gel! Açılış seti Bova House Trio, ardından gece yarısına kadar özgür jam.\nKapı: 21:00 / Sahne: 21:45 - 01:00\nKapıda 150 TL (sahneye çıkan müzisyenlere ücretsiz).\n#bovasahne #jamsession #caz #beyoglu",
       "extractedSignals": [
         "Tarih eşleşmesi: \"16 aralık\"",
@@ -544,7 +280,7 @@
       "handle": "kadikoyboasahne",
       "postUrl": "https://www.instagram.com/kadikoyboasahne/",
       "shortcode": "C9BOA13",
-      "postedAt": "2026-12-13T12:28:36.731Z",
+      "postedAt": "2026-12-14T09:29:32.227Z",
       "rawCaption": "🎭 SON VAPUR KAÇTI (Yeni Metin / Bağımsız Tiyatro Prömiyer)\n17 Aralık Perşembe Bahariye'de iki yabancı, bir iskele bankı ve sabaha kadar susmayan şehir.\nOyuncular: @cemre_t, @yigit_d\nKapı: 20:00 / Oyun: 20:30\nGişe 290 TL — askıda bilet dayanışması açık.\n#kadikoyboasahne #bagimsiztiyatro #promiyer",
       "extractedSignals": [
         "Tarih eşleşmesi: \"17 aralık\"",
@@ -587,7 +323,7 @@
       "handle": "arkaoda",
       "postUrl": "https://www.instagram.com/arkaoda/",
       "shortcode": "C9ARK14",
-      "postedAt": "2026-12-13T11:46:36.731Z",
+      "postedAt": "2026-12-14T08:47:32.227Z",
       "rawCaption": "💿 SALI PLAK KULÜBÜ: ANADOLU SAYKODELİK & DUB\n17 Aralık Perşembe — Sadece 45'lik ve 33'lük plaklarla tüm gece analog tınılar.\nKabinde: @plak_avcisi + @dub_marmara\n21:30 - 02:00\nGiriş ücretsiz!\n#arkaoda #vinyl #saykodelik #plakgecesi",
       "extractedSignals": [
         "Tarih eşleşmesi: \"17 aralık\"",
@@ -629,7 +365,7 @@
       "handle": "mekanarti",
       "postUrl": "https://www.instagram.com/mekanarti/",
       "shortcode": "C9MKN15",
-      "postedAt": "2026-12-13T09:58:36.731Z",
+      "postedAt": "2026-12-14T06:59:32.227Z",
       "rawCaption": "🎭 ARALIKTA KALANLAR (Kuir Performans & Deneysel Tiyatro)\n18 Aralık Cuma Cihangir hattında fiziksel tiyatro ve canlı gürültü müziği bir arada.\nLine-up: @mekan_ekip, @ses_bozumu\nKapı: 20:00 / Başlangıç: 20:30\nDM ile isim listesi — Askıda bilet / 240 TL.\n#mekanarti #queertiyatro #deneysel #beyoglu",
       "extractedSignals": [
         "Tarih eşleşmesi: \"18 aralık\"",
@@ -673,7 +409,7 @@
       "handle": "modasahnesi",
       "postUrl": "https://www.instagram.com/modasahnesi/",
       "shortcode": "C9MOD16",
-      "postedAt": "2026-12-13T08:40:36.731Z",
+      "postedAt": "2026-12-14T05:41:32.227Z",
       "rawCaption": "🎸 STÜDYO GECE KONSERİ: SAYKODELİK BALKAN & NOISE FOLK\n18 Aralık Cuma Stüdyo sahnesinde 160 kişilik ayakta yakın mesafe canlı performans.\nSahne: @kara_lale_band + @toz_ve_tel\nKapı açılış: 20:30 / Konser: 21:30\nMekan gişesi 300 TL (öğrenci askıda bilet var).\n#modasahnesi #saykodelik #canlimuzik #moda",
       "extractedSignals": [
         "Tarih eşleşmesi: \"18 aralık\"",
@@ -713,7 +449,7 @@
       "handle": "duniakadikoy",
       "postUrl": "https://www.instagram.com/duniakadikoy/",
       "shortcode": "C9DUN18",
-      "postedAt": "2026-12-13T05:28:36.731Z",
+      "postedAt": "2026-12-14T02:29:32.227Z",
       "rawCaption": "🎤 İNGİLİZCE & TÜRKÇE SPOKEN WORD + ŞİİR GECESİ\n19 Aralık Cumartesi — Kadife Sokak alt katta mikrofona çık, metnini oku, yerel yazarlarla tanış.\nKonuk: @sokak_siir_kolektifi\n20:30 - 23:30\nKapıda 150 TL.\n#openmic #siirgecesi #spokenword #kadikoy",
       "extractedSignals": [
         "Tarih eşleşmesi: \"19 aralık\"",
@@ -753,7 +489,7 @@
       "handle": "kadikoyemek",
       "postUrl": "https://www.instagram.com/kadikoyemek/",
       "shortcode": "C9EMK17",
-      "postedAt": "2026-12-13T06:58:36.731Z",
+      "postedAt": "2026-12-14T03:59:32.227Z",
       "rawCaption": "🎭 BETONUN ALTINDAKİ BAHÇE (Konuk Topluluk / Tek Perde)\n19 Aralık Cumartesi Hasanpaşa Emek Sahnesi'nde kent hafızası üzerine bağımsız tiyatro oyunu.\nOyuncular: @tiyatrohemhal konuk ekip\nSaat 20:30\nAskıda bilet / Gişe 270 TL.\n#kadikoyemek #bagimsiztiyatro #hasanpasa",
       "extractedSignals": [
         "Tarih eşleşmesi: \"19 aralık\"",
@@ -795,7 +531,7 @@
       "handle": "bina_kadikoy",
       "postUrl": "https://www.instagram.com/bina_kadikoy/",
       "shortcode": "C9BIN19",
-      "postedAt": "2026-12-13T17:34:36.731Z",
+      "postedAt": "2026-12-14T14:35:32.227Z",
       "rawCaption": "Bu hafta sonu programımız afişte 👆 detaylar afişte, kaydır! 🔥\n#binakadikoy #kadikoy #buhafta",
       "extractedSignals": [
         "Tarih eşleşmesi: \"20 aralık\"",
@@ -835,7 +571,7 @@
       "handle": "nohextended",
       "postUrl": "https://www.instagram.com/nohextended/",
       "shortcode": "C9NOH20",
-      "postedAt": "2026-12-13T20:10:36.731Z",
+      "postedAt": "2026-12-14T17:11:32.227Z",
       "rawCaption": "NOH SUB-FLOOR: LEFTFIELD TECHNO & BREAKBEAT\nDetaylar afişte, lineup görselde 🎛️\n20 Aralık Pazar — 23:00 - 05:00\nKapıda 280 TL — Tomtom alt kat gece programı.\n#nohextended #tomtom #techno",
       "extractedSignals": [
         "Tarih eşleşmesi: \"20 aralık\"",
@@ -878,7 +614,7 @@
       "handle": "kargakadikoy",
       "postUrl": "https://www.instagram.com/kargakadikoy/",
       "shortcode": "C9KRG21",
-      "postedAt": "2026-12-13T03:58:36.731Z",
+      "postedAt": "2026-12-14T00:59:32.227Z",
       "rawCaption": "🎸 KARGA BODRUM: GARAGE ROCK & POST-PUNK VİTRİNİ\n21 Aralık Pazartesi — İki genç Kadıköy grubu ilk EP lansmanlarıyla sahnede.\nSahne: @pasaj_kids + @kirmizi_kablo\nKapı: 21:00 / Konser: 21:45\nKapıda 220 TL.\n#kargakadikoy #garagerock #postpunk #lansman",
       "extractedSignals": [
         "Tarih eşleşmesi: \"21 aralık\"",
@@ -921,7 +657,7 @@
       "handle": "sahikaist",
       "postUrl": "https://www.instagram.com/sahikaist/",
       "shortcode": "C9SHK22",
-      "postedAt": "2026-12-13T02:58:36.731Z",
+      "postedAt": "2026-12-13T23:59:32.227Z",
       "rawCaption": "⚡ SYNTHWAVE & INDUSTRIAL SUB-FLOOR\n21 Aralık Pazartesi — Beyoğlu'nda sert ritimler ve karanlık vokal synth gecesi.\nKabinde: @demir_bpm + @gece_volt\n23:30 - 05:00\nKapıda 300 TL.\n#sahika #industrial #synthwave #beyoglu",
       "extractedSignals": [
         "Tarih eşleşmesi: \"21 aralık\"",
