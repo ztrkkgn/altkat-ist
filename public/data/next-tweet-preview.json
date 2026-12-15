@@ -1,110 +1,110 @@
 {
   "weekly": {
-    "generatedAt": "2026-12-15T11:07:15.734Z",
+    "generatedAt": "2026-12-15T18:58:34.079Z",
     "mode": "weekly",
     "siteUrl": "https://ztrkkgn.github.io/altkat-ist/",
     "selectedEvents": [
       {
-        "eventId": "kumbaraci50-2026-12-15-camdaki-pas-tek-perde-bağımsız-t",
-        "title": "CAMDAKİ PAS (Tek Perde / Bağımsız Tiyatro)",
-        "venueName": "Kumbaracı50",
-        "neighborhood": "Tomtom",
+        "eventId": "sahika-2026-12-15-nevizade-coldwave-acıd-nıght",
+        "title": "NEVİZADE COLDWAVE & ACID NIGHT",
+        "venueName": "Şahika",
+        "neighborhood": "Beyoğlu",
         "side": "avrupa",
         "date": "2026-12-15",
-        "startTime": "20:30",
-        "priceLabel": "ASKIDA / 320₺",
-        "score": 103
+        "startTime": "23:00",
+        "priceLabel": "KAPIDA 300₺",
+        "score": 84.7
       },
       {
-        "eventId": "dunia-kadikoy-2026-12-15-alt-kat-açık-mikrofon-gece-yarıs",
-        "title": "ALT KAT AÇIK MİKROFON: GECE YARISI STAND-UP",
-        "venueName": "Dunia Kadıköy",
-        "neighborhood": "Kadıköy",
-        "side": "anadolu",
-        "date": "2026-12-15",
-        "startTime": "21:00",
-        "priceLabel": "KAPIDA 180₺",
-        "score": 88
-      },
-      {
-        "eventId": "karga-kadikoy-2026-12-16-kargart-pazar-akustik-fanzin-tak",
-        "title": "KARGART PAZAR AKUSTİK & FANZİN TAKAS MASASI",
-        "venueName": "Karga & kargART",
-        "neighborhood": "Kadıköy",
-        "side": "anadolu",
-        "date": "2026-12-16",
-        "startTime": "18:30",
+        "eventId": "postane-istanbul-2026-12-17-risograph-baskı-zine-atölyesi-te",
+        "title": "RİSOGRAPH BASKI & ZİNE ATÖLYESİ + TERAS DİNLETİSİ",
+        "venueName": "Postane İstanbul",
+        "neighborhood": "Galata",
+        "side": "avrupa",
+        "date": "2026-12-17",
+        "startTime": "19:00",
         "priceLabel": "ÜCRETSİZ",
         "score": 88.3
       },
       {
-        "eventId": "tavern-cihangir-2026-12-17-hı-fı-lıstenıng-room-anadolu-gro",
-        "title": "HI-FI LISTENING ROOM: ANADOLU GROOVE & JAPANESE JAZZ VINYL SET",
-        "venueName": "Tavern",
-        "neighborhood": "Cihangir",
+        "eventId": "bova-sahne-2026-12-17-pazartesi-açık-caz-jam-sessıon",
+        "title": "PAZARTESİ AÇIK CAZ JAM SESSION",
+        "venueName": "Bova Sahne",
+        "neighborhood": "Beyoğlu",
         "side": "avrupa",
         "date": "2026-12-17",
-        "startTime": "20:30",
+        "startTime": "21:45",
         "priceLabel": "ÜCRETSİZ",
+        "score": 88.1
+      },
+      {
+        "eventId": "kadikoy-boa-2026-12-18-son-vapur-kaçtı-yeni-metin-bağım",
+        "title": "SON VAPUR KAÇTI (Yeni Metin / Bağımsız Tiyatro Prömiyer)",
+        "venueName": "Kadıköy Boa Sahne",
+        "neighborhood": "Moda",
+        "side": "anadolu",
+        "date": "2026-12-18",
+        "startTime": "20:30",
+        "priceLabel": "ASKIDA / 290₺",
         "score": 93.3
       },
       {
-        "eventId": "kaktus-cihangir-2026-12-18-analog-nıght-plakta-soul-funk-co",
-        "title": "ANALOG NIGHT: PLAKTA SOUL, FUNK & COSMIC JAZZ",
-        "venueName": "Kaktüs Cihangir",
-        "neighborhood": "Cihangir",
-        "side": "avrupa",
+        "eventId": "arkaoda-2026-12-18-salı-plak-kulübü-anadolu-saykode",
+        "title": "SALI PLAK KULÜBÜ: ANADOLU SAYKODELİK & DUB",
+        "venueName": "Arkaoda",
+        "neighborhood": "Kadıköy",
+        "side": "anadolu",
         "date": "2026-12-18",
-        "startTime": "20:00",
+        "startTime": "21:30",
         "priceLabel": "ÜCRETSİZ",
-        "score": 89.3
+        "score": 90
       },
       {
-        "eventId": "mekan-arti-2026-12-19-aralıkta-kalanlar-kuir-performan",
-        "title": "ARALIKTA KALANLAR (Kuir Performans & Deneysel Tiyatro)",
-        "venueName": "Mekan Artı",
-        "neighborhood": "Beyoğlu",
-        "side": "avrupa",
-        "date": "2026-12-19",
+        "eventId": "kadikoy-emek-2026-12-20-betonun-altındaki-bahçe-konuk-to",
+        "title": "BETONUN ALTINDAKİ BAHÇE (Konuk Topluluk / Tek Perde)",
+        "venueName": "Kadıköy Emek Sahnesi",
+        "neighborhood": "Hasanpaşa",
+        "side": "anadolu",
+        "date": "2026-12-20",
         "startTime": "20:30",
-        "priceLabel": "ASKIDA / 240₺",
-        "score": 95
+        "priceLabel": "ASKIDA / 270₺",
+        "score": 93.3
       }
     ],
     "tweets": [
       {
         "index": 1,
         "role": "lead",
-        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta tiyatro, open mıc, fanzin / film ekseninde öne çıkan 6 bağımsız sahne (Biletix yok, kapıda nakit & askıda bilet):\n\nÖne çıkan: CAMDAKİ PAS (Tek Perde / Bağımsız Tiyatro) @ Kumbaracı50\nTam liste: https://ztrkkgn.github.io/altkat-ist/ 🧵👇",
-        "weightedLength": 272,
+        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta elektronik, fanzin / film, caz / jam ekseninde öne çıkan 6 bağımsız sahne (Biletix yok, kapıda nakit & askıda bilet):\n\nÖne çıkan: NEVİZADE COLDWAVE & ACID NIGHT @ Şahika\nTam liste: https://ztrkkgn.github.io/altkat-ist/ 🧵👇",
+        "weightedLength": 259,
         "eventIds": [
-          "kumbaraci50-2026-12-15-camdaki-pas-tek-perde-bağımsız-t"
+          "sahika-2026-12-15-nevizade-coldwave-acıd-nıght"
         ]
       },
       {
         "index": 2,
         "role": "anadolu",
-        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 15 ARA 21:00 · ALT KAT AÇIK MİKROFON: GECE YARIS… @ Dunia Kadıköy (180₺)\n▪ 16 ARA 18:30 · KARGART PAZAR AKUSTİK & FANZİN TA… @ Karga & kargART (ÜCRETSİZ)\n\nDetay & IG kaynakları: https://ztrkkgn.github.io/altkat-ist/",
-        "weightedLength": 245,
+        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 18 ARA 20:30 · SON VAPUR KAÇTI (Yeni Metin / Bağ… @ Kadıköy Boa Sahne (ASKIDA / 290₺)\n▪ 18 ARA 21:30 · SALI PLAK KULÜBÜ: ANADOLU SAYKODE… @ Arkaoda (ÜCRETSİZ)\n\nDetay & IG kaynakları: https://ztrkkgn.github.io/altkat-ist/",
+        "weightedLength": 250,
         "eventIds": [
-          "dunia-kadikoy-2026-12-15-alt-kat-açık-mikrofon-gece-yarıs",
-          "karga-kadikoy-2026-12-16-kargart-pazar-akustik-fanzin-tak"
+          "kadikoy-boa-2026-12-18-son-vapur-kaçtı-yeni-metin-bağım",
+          "arkaoda-2026-12-18-salı-plak-kulübü-anadolu-saykode"
         ]
       },
       {
         "index": 3,
         "role": "avrupa",
-        "text": "📍 AVRUPA // BEYOĞLU · TOMTOM · GALATA\n\n▪ 15 ARA 20:30 · CAMDAKİ PAS (Tek Perde / Bağımsız… @ Kumbaracı50 (ASKIDA / 320₺)\n▪ 17 ARA 20:30 · HI-FI LISTENING ROOM: ANADOLU GRO… @ Tavern (ÜCRETSİZ)\n\nGece rotanı oluştur: https://ztrkkgn.github.io/altkat-ist/",
-        "weightedLength": 239,
+        "text": "📍 AVRUPA // BEYOĞLU · TOMTOM · GALATA\n\n▪ 15 ARA 23:00 · NEVİZADE COLDWAVE & ACID NIGHT @ Şahika (300₺)\n▪ 17 ARA 19:00 · RİSOGRAPH BASKI & ZİNE ATÖLYESİ +… @ Postane İstanbul (ÜCRETSİZ)\n\nGece rotanı oluştur: https://ztrkkgn.github.io/altkat-ist/",
+        "weightedLength": 231,
         "eventIds": [
-          "kumbaraci50-2026-12-15-camdaki-pas-tek-perde-bağımsız-t",
-          "tavern-cihangir-2026-12-17-hı-fı-lıstenıng-room-anadolu-gro"
+          "sahika-2026-12-15-nevizade-coldwave-acıd-nıght",
+          "postane-istanbul-2026-12-17-risograph-baskı-zine-atölyesi-te"
         ]
       }
     ]
   },
   "tonight": {
-    "generatedAt": "2026-12-15T11:07:15.385Z",
+    "generatedAt": "2026-12-15T18:58:34.080Z",
     "mode": "tonight",
     "siteUrl": "https://ztrkkgn.github.io/altkat-ist/",
     "selectedEvents": [
@@ -120,28 +120,6 @@
         "score": 84.9
       },
       {
-        "eventId": "kumbaraci50-2026-12-15-camdaki-pas-tek-perde-bağımsız-t",
-        "title": "CAMDAKİ PAS (Tek Perde / Bağımsız Tiyatro)",
-        "venueName": "Kumbaracı50",
-        "neighborhood": "Tomtom",
-        "side": "avrupa",
-        "date": "2026-12-15",
-        "startTime": "20:30",
-        "priceLabel": "ASKIDA / 320₺",
-        "score": 103
-      },
-      {
-        "eventId": "dunia-kadikoy-2026-12-15-alt-kat-açık-mikrofon-gece-yarıs",
-        "title": "ALT KAT AÇIK MİKROFON: GECE YARISI STAND-UP",
-        "venueName": "Dunia Kadıköy",
-        "neighborhood": "Kadıköy",
-        "side": "anadolu",
-        "date": "2026-12-15",
-        "startTime": "21:00",
-        "priceLabel": "KAPIDA 180₺",
-        "score": 88
-      },
-      {
         "eventId": "bova-sahne-2026-12-15-mis-sokak-özgür-doğaçlama-quarte",
         "title": "MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET",
         "venueName": "Bova Sahne",
@@ -151,17 +129,39 @@
         "startTime": "21:30",
         "priceLabel": "KAPIDA 280₺",
         "score": 88
+      },
+      {
+        "eventId": "arkaoda-2026-12-15-yerel-frekans-kör-nokta-nisan-ın",
+        "title": "YEREL FREKANS: KÖR NOKTA + NİSAN'IN KEDİLERİ (CANLI)",
+        "venueName": "Arkaoda",
+        "neighborhood": "Kadıköy",
+        "side": "anadolu",
+        "date": "2026-12-15",
+        "startTime": "22:00",
+        "priceLabel": "KAPIDA 250₺",
+        "score": 80.7
+      },
+      {
+        "eventId": "sahika-2026-12-15-nevizade-coldwave-acıd-nıght",
+        "title": "NEVİZADE COLDWAVE & ACID NIGHT",
+        "venueName": "Şahika",
+        "neighborhood": "Beyoğlu",
+        "side": "avrupa",
+        "date": "2026-12-15",
+        "startTime": "23:00",
+        "priceLabel": "KAPIDA 300₺",
+        "score": 84.7
       }
     ],
     "tweets": [
       {
         "index": 1,
         "role": "single",
-        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Biletix yok, kapıda nakit)\n\n▪ 20:00 · DIY PUNK & HARDCORE GECESİ: PASLI… @ The Wall Kadıköy (200₺)\n▪ 20:30 · CAMDAKİ PAS (Tek Perde / Bağımsız… @ Kumbaracı50 (ASKIDA / 320₺)\n\nTam takvim & harita: https://ztrkkgn.github.io/altkat-ist/",
-        "weightedLength": 248,
+        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Biletix yok, kapıda nakit)\n\n▪ 20:00 · DIY PUNK & HARDCORE GECESİ: PASLI… @ The Wall Kadıköy (200₺)\n▪ 21:30 · MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET @ Bova Sahne (280₺)\n\nTam takvim & harita: https://ztrkkgn.github.io/altkat-ist/",
+        "weightedLength": 237,
         "eventIds": [
           "the-wall-kadikoy-2026-12-15-dıy-punk-hardcore-gecesi-paslı-ç",
-          "kumbaraci50-2026-12-15-camdaki-pas-tek-perde-bağımsız-t"
+          "bova-sahne-2026-12-15-mis-sokak-özgür-doğaçlama-quarte"
         ]
       }
     ]
