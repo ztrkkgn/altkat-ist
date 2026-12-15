@@ -180,11 +180,11 @@ export const IstanbulRadarMap: React.FC<IstanbulRadarMapProps> = ({
                 İSTANBUL BOĞAZI
               </text>
               <text
-                x="110"
+                x="75"
                 y="76"
-                className="font-display fill-[var(--ink-muted)] text-[32px] font-black tracking-wider uppercase opacity-50"
+                className="font-display fill-[var(--ink-muted)] text-[30px] font-black tracking-wider uppercase opacity-50"
               >
-                AVRUPA // BEYOĞLU · TOMTOM · GALATA
+                AVRUPA // BEYOĞLU · CİHANGİR · GALATA
               </text>
               <text
                 x="605"

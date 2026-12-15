@@ -614,6 +614,55 @@ Kapıda 300 TL.
 #sahika #industrial #synthwave #beyoglu`
     );
 
+    // --- NEW CIHANGIR & BEYOGLU ELECTRONIC / LISTENING BAR VENUES ---
+    push(
+      'minimuzikhol',
+      'C9MNM23',
+      2.0,
+      `🎛️ CİHANGİR PALAS GECE SEANSI: MINIMAL & DUB TECHNO
+${formatTrDay(now, 0)} — Apartman katında 150 kişilik karanlık dans pisti.
+Kabinde: @kerim_minimal b2b @esra_dub, @mert_vinyl
+23:00 - 05:00
+Kapıda 320 TL — erken gelen içeri girer.
+#minimuzikhol #cihangir #minimal #techno`
+    );
+
+    push(
+      'temple-istanbul',
+      'C9TMP24',
+      3.5,
+      `🔊 MIS SOKAK BODRUM: RAW TECHNO & HARD GROOVE SHOWCASE
+${formatTrDay(now, 1)} — Sıfır flaş, yüksek desibel, yeraltı bodrum katı.
+Line-up: @kaos_raw, @tuna_140, @nina_sub
+23:30 - 05:30
+Kapıda nakit 300 TL.
+#templeistanbul #missokak #rawtechno #rave`
+    );
+
+    push(
+      'tavern-cihangir',
+      'C9TVR25',
+      4.8,
+      `💿 HI-FI LISTENING ROOM: ANADOLU GROOVE & JAPANESE JAZZ VINYL SET
+${formatTrDay(now, 2)} — Cihangir'de tam analog plak dinleme gecesi.
+Kabinde: @analog_secki + @plak_dostu
+20:30 - 01:00
+Giriş ücretsiz (sınırlı kapasite).
+#tavern #cihangir #listeningbar #vinylset`
+    );
+
+    push(
+      'kaktus-cihangir',
+      'C9KKT26',
+      5.1,
+      `🎷 ANALOG NIGHT: PLAKTA SOUL, FUNK & COSMIC JAZZ
+${formatTrDay(now, 3)} — Kaktüs Cihangir'in klasikleşen analog plak akşamı.
+Kabinde: @cihangir_45lik
+20:00 - 23:45
+Giriş ücretsiz!
+#kaktuscihangir #analognight #plakgecesi #cihangir`
+    );
+
     // --- MAINSTREAM SPAM TEST POSTS (must be automatically filtered out by pipeline!) ---
     push(
       'the-wall-kadikoy',

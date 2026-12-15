@@ -5,6 +5,7 @@ export type Neighborhood =
   | 'Moda'
   | 'Hasanpaşa'
   | 'Beyoğlu'
+  | 'Cihangir'
   | 'Tomtom'
   | 'Asmalımescit'
   | 'Karaköy'

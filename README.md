@@ -44,7 +44,11 @@
 | Anadolu | Moda | Moda Sahnesi (Stüdyo) | `@modasahnesi` |
 | Anadolu | Hasanpaşa | Kadıköy Emek Sahnesi | `@kadikoyemek` |
 | Avrupa | Beyoğlu | Bova Sahne | `@bovasahne` |
-| Avrupa | Beyoğlu | Şahika | `@sahikaist` |
+| Avrupa | Beyoğlu | Şahika | `@sahika.ist` |
+| Avrupa | Beyoğlu | Temple Istanbul | `@templeistanbul` |
+| Avrupa | Cihangir | Minimüzikhol | `@minimuzikhol` |
+| Avrupa | Cihangir | Tavern | `@tavern____` |
+| Avrupa | Cihangir | Kaktüs Cihangir | `@kaktuscihangir` |
 | Avrupa | Asmalımescit | Asmalı Sahne | `@asmalisahne` |
 | Avrupa | Beyoğlu | Mekan Artı | `@mekanarti` |
 | Avrupa | Tomtom | NOH Extended | `@nohextended` |

@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-14T23:59:32.227Z",
+  "syncedAt": "2026-12-15T07:06:06.759Z",
   "adapter": "fixture-replay",
-  "totalVenues": 15,
-  "totalPostsScanned": 24,
-  "totalEventsActive": 16,
+  "totalVenues": 19,
+  "totalPostsScanned": 28,
+  "totalEventsActive": 26,
   "mainstreamFilteredOut": 2,
   "posterOcrDetected": 2,
   "averageConfidence": 97,
@@ -16,8 +16,8 @@
       "status": "ok",
       "postsScanned": 2,
       "eventsExtracted": 2,
-      "lastPostAt": "2026-12-14T21:29:32.227Z",
-      "durationMs": 59,
+      "lastPostAt": "2026-12-15T04:36:06.759Z",
+      "durationMs": 61,
       "note": "Canlı akış simülasyonu: 2 IG gönderisi NLP ile tarandı"
     },
     {
@@ -28,8 +28,8 @@
       "status": "ok",
       "postsScanned": 2,
       "eventsExtracted": 2,
-      "lastPostAt": "2026-12-14T16:35:32.227Z",
-      "durationMs": 105,
+      "lastPostAt": "2026-12-14T23:42:06.759Z",
+      "durationMs": 106,
       "note": "Canlı akış simülasyonu: 2 IG gönderisi NLP ile tarandı"
     },
     {
@@ -40,7 +40,7 @@
       "status": "ok",
       "postsScanned": 3,
       "eventsExtracted": 2,
-      "lastPostAt": "2026-12-14T15:53:32.227Z",
+      "lastPostAt": "2026-12-14T23:00:06.759Z",
       "durationMs": 155,
       "note": "Canlı akış simülasyonu: 3 IG gönderisi NLP ile tarandı"
     },
@@ -52,7 +52,7 @@
       "status": "ok",
       "postsScanned": 2,
       "eventsExtracted": 2,
-      "lastPostAt": "2026-12-14T17:59:32.227Z",
+      "lastPostAt": "2026-12-15T01:06:06.759Z",
       "durationMs": 91,
       "note": "Canlı akış simülasyonu: 2 IG gönderisi NLP ile tarandı"
     },
@@ -64,8 +64,8 @@
       "status": "ok",
       "postsScanned": 2,
       "eventsExtracted": 1,
-      "lastPostAt": "2026-12-14T22:11:32.227Z",
-      "durationMs": 112,
+      "lastPostAt": "2026-12-15T05:18:06.759Z",
+      "durationMs": 113,
       "note": "Canlı akış simülasyonu: 2 IG gönderisi NLP ile tarandı"
     },
     {
@@ -76,8 +76,8 @@
       "status": "ok",
       "postsScanned": 1,
       "eventsExtracted": 1,
-      "lastPostAt": "2026-12-14T09:29:32.227Z",
-      "durationMs": 120,
+      "lastPostAt": "2026-12-14T16:36:06.759Z",
+      "durationMs": 119,
       "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
     },
     {
@@ -88,7 +88,7 @@
       "status": "ok",
       "postsScanned": 1,
       "eventsExtracted": 1,
-      "lastPostAt": "2026-12-14T05:41:32.227Z",
+      "lastPostAt": "2026-12-14T12:48:06.759Z",
       "durationMs": 147,
       "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
     },
@@ -100,8 +100,8 @@
       "status": "ok",
       "postsScanned": 1,
       "eventsExtracted": 1,
-      "lastPostAt": "2026-12-14T03:59:32.227Z",
-      "durationMs": 140,
+      "lastPostAt": "2026-12-14T11:06:06.759Z",
+      "durationMs": 141,
       "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
     },
     {
@@ -112,20 +112,20 @@
       "status": "ok",
       "postsScanned": 2,
       "eventsExtracted": 2,
-      "lastPostAt": "2026-12-14T19:59:32.227Z",
-      "durationMs": 71,
+      "lastPostAt": "2026-12-15T03:06:06.759Z",
+      "durationMs": 70,
       "note": "Canlı akış simülasyonu: 2 IG gönderisi NLP ile tarandı"
     },
     {
       "venueId": "sahika",
       "venueName": "Şahika",
-      "handle": "sahikaist",
+      "handle": "sahika.ist",
       "adapter": "fixture-replay",
       "status": "ok",
       "postsScanned": 2,
       "eventsExtracted": 2,
-      "lastPostAt": "2026-12-14T20:53:32.227Z",
-      "durationMs": 42,
+      "lastPostAt": "2026-12-15T04:00:06.759Z",
+      "durationMs": 43,
       "note": "Canlı akış simülasyonu: 2 IG gönderisi NLP ile tarandı"
     },
     {
@@ -136,7 +136,7 @@
       "status": "ok",
       "postsScanned": 1,
       "eventsExtracted": 1,
-      "lastPostAt": "2026-12-14T14:59:32.227Z",
+      "lastPostAt": "2026-12-14T22:06:06.759Z",
       "durationMs": 84,
       "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
     },
@@ -148,7 +148,7 @@
       "status": "ok",
       "postsScanned": 1,
       "eventsExtracted": 1,
-      "lastPostAt": "2026-12-14T06:59:32.227Z",
+      "lastPostAt": "2026-12-14T14:06:06.759Z",
       "durationMs": 70,
       "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
     },
@@ -160,7 +160,7 @@
       "status": "poster-ocr-queued",
       "postsScanned": 2,
       "eventsExtracted": 2,
-      "lastPostAt": "2026-12-14T18:29:32.227Z",
+      "lastPostAt": "2026-12-15T01:36:06.759Z",
       "durationMs": 84,
       "note": "Canlı akış simülasyonu: 2 IG gönderisi NLP ile tarandı"
     },
@@ -172,8 +172,8 @@
       "status": "ok",
       "postsScanned": 1,
       "eventsExtracted": 1,
-      "lastPostAt": "2026-12-14T18:47:32.227Z",
-      "durationMs": 78,
+      "lastPostAt": "2026-12-15T01:54:06.759Z",
+      "durationMs": 77,
       "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
     },
     {
@@ -184,8 +184,56 @@
       "status": "ok",
       "postsScanned": 1,
       "eventsExtracted": 1,
-      "lastPostAt": "2026-12-14T12:47:32.227Z",
-      "durationMs": 112,
+      "lastPostAt": "2026-12-14T19:54:06.759Z",
+      "durationMs": 113,
+      "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
+    },
+    {
+      "venueId": "minimuzikhol",
+      "venueName": "Minimüzikhol",
+      "handle": "minimuzikhol",
+      "adapter": "fixture-replay",
+      "status": "ok",
+      "postsScanned": 1,
+      "eventsExtracted": 1,
+      "lastPostAt": "2026-12-15T05:06:06.759Z",
+      "durationMs": 84,
+      "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
+    },
+    {
+      "venueId": "temple-istanbul",
+      "venueName": "Temple Istanbul",
+      "handle": "templeistanbul",
+      "adapter": "fixture-replay",
+      "status": "ok",
+      "postsScanned": 1,
+      "eventsExtracted": 1,
+      "lastPostAt": "2026-12-15T03:36:06.759Z",
+      "durationMs": 105,
+      "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
+    },
+    {
+      "venueId": "tavern-cihangir",
+      "venueName": "Tavern",
+      "handle": "tavern____",
+      "adapter": "fixture-replay",
+      "status": "ok",
+      "postsScanned": 1,
+      "eventsExtracted": 1,
+      "lastPostAt": "2026-12-15T02:18:06.759Z",
+      "durationMs": 42,
+      "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
+    },
+    {
+      "venueId": "kaktus-cihangir",
+      "venueName": "Kaktüs Cihangir",
+      "handle": "kaktuscihangir",
+      "adapter": "fixture-replay",
+      "status": "ok",
+      "postsScanned": 1,
+      "eventsExtracted": 1,
+      "lastPostAt": "2026-12-15T02:00:06.759Z",
+      "durationMs": 105,
       "note": "Canlı akış simülasyonu: 1 IG gönderisi NLP ile tarandı"
     }
   ]
