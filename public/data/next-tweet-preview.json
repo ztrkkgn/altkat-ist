@@ -1,9 +1,20 @@
 {
   "weekly": {
-    "generatedAt": "2026-12-16T11:38:19.116Z",
+    "generatedAt": "2026-12-16T11:49:48.688Z",
     "mode": "weekly",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
+      {
+        "eventId": "dunia-kadikoy-2026-12-16-this-week-s-lineup-is-locked-loa",
+        "title": "This week’s lineup is locked, loaded, and louder than your weekend pl…",
+        "venueName": "Dunia Kadıköy",
+        "neighborhood": "Kadıköy",
+        "side": "anadolu",
+        "date": "2026-12-16",
+        "startTime": "16:12",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 88.2
+      },
       {
         "eventId": "bova-sahne-2026-12-16-mis-sokak-özgür-doğaçlama-quarte",
         "title": "MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET",
@@ -38,6 +49,17 @@
         "score": 83.1
       },
       {
+        "eventId": "minimuzikhol-2026-12-18-reboot-treats-the-floor-like-a-p",
+        "title": "Reboot treats the floor like a ping-pong table alongside Fuchs & Cerv…",
+        "venueName": "Minimüzikhol",
+        "neighborhood": "Cihangir",
+        "side": "avrupa",
+        "date": "2026-12-18",
+        "startTime": "23:00",
+        "priceLabel": "ÜCRETSİZ",
+        "score": 82
+      },
+      {
         "eventId": "moda-sahnesi-2026-12-20-stüdyo-gece-konseri-saykodelik-b",
         "title": "STÜDYO GECE KONSERİ: SAYKODELİK BALKAN & NOISE FOLK",
         "venueName": "Moda Sahnesi (Stüdyo)",
@@ -47,48 +69,26 @@
         "startTime": "21:30",
         "priceLabel": "ASKIDA / 300₺",
         "score": 88.3
-      },
-      {
-        "eventId": "dunia-kadikoy-2026-12-21-ingilizce-türkçe-spoken-word-şii",
-        "title": "İNGİLİZCE & TÜRKÇE SPOKEN WORD + ŞİİR GECESİ",
-        "venueName": "Dunia Kadıköy",
-        "neighborhood": "Kadıköy",
-        "side": "anadolu",
-        "date": "2026-12-21",
-        "startTime": "20:30",
-        "priceLabel": "KAPIDA 150₺",
-        "score": 80.7
-      },
-      {
-        "eventId": "sahika-2026-12-23-synthwave-ındustrıal-sub-floor",
-        "title": "SYNTHWAVE & INDUSTRIAL SUB-FLOOR",
-        "venueName": "Şahika",
-        "neighborhood": "Beyoğlu",
-        "side": "avrupa",
-        "date": "2026-12-23",
-        "startTime": "23:30",
-        "priceLabel": "KAPIDA 300₺",
-        "score": 81.4
       }
     ],
     "tweets": [
       {
         "index": 1,
         "role": "lead",
-        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta caz & doğaçlama, bağımsız tiyatro, fanzin & film ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET @ Bova Sahne\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
-        "weightedLength": 258,
+        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta caz & doğaçlama, bağımsız tiyatro, fanzin & film ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: This week’s lineup is locked, loaded,… @ Dunia Kadıköy\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
+        "weightedLength": 266,
         "eventIds": [
-          "bova-sahne-2026-12-16-mis-sokak-özgür-doğaçlama-quarte"
+          "dunia-kadikoy-2026-12-16-this-week-s-lineup-is-locked-loa"
         ]
       },
       {
         "index": 2,
         "role": "anadolu",
-        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 17 ARA 20:00 · 16MM YEREL BELGESEL & KISA FİLM S… @ Bina / Bant Mag. Havuz (BAĞIŞ USULÜ)\n▪ 20 ARA 21:30 · STÜDYO GECE KONSERİ: SAYKODELİK B… @ Moda Sahnesi (Stüdyo) (ASKIDA / 300₺)\n\nAvrupa yakası devamında 👇",
-        "weightedLength": 252,
+        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 16 ARA 16:12 · This week’s lineup is locked, loa… @ Dunia Kadıköy (GİRİŞ)\n▪ 17 ARA 20:00 · 16MM YEREL BELGESEL & KISA FİLM S… @ Bina / Bant Mag. Havuz (BAĞIŞ USULÜ)\n\nAvrupa yakası devamında 👇",
+        "weightedLength": 236,
         "eventIds": [
-          "bina-havuz-2026-12-17-16mm-yerel-belgesel-kısa-film-se",
-          "moda-sahnesi-2026-12-20-stüdyo-gece-konseri-saykodelik-b"
+          "dunia-kadikoy-2026-12-16-this-week-s-lineup-is-locked-loa",
+          "bina-havuz-2026-12-17-16mm-yerel-belgesel-kısa-film-se"
         ]
       },
       {
@@ -104,10 +104,32 @@
     ]
   },
   "tonight": {
-    "generatedAt": "2026-12-16T11:38:19.116Z",
+    "generatedAt": "2026-12-16T11:49:48.689Z",
     "mode": "tonight",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
+      {
+        "eventId": "noh-extended-2026-12-16-noh-extended-hıfı-glvre-18th-dec",
+        "title": "— NOH EXTENDED — HIFI — GLVRE — 18TH DECEMBER — 01.00 - 04.00 —",
+        "venueName": "NOH Extended",
+        "neighborhood": "Tomtom",
+        "side": "avrupa",
+        "date": "2026-12-16",
+        "startTime": "01:00",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 78.6
+      },
+      {
+        "eventId": "dunia-kadikoy-2026-12-16-this-week-s-lineup-is-locked-loa",
+        "title": "This week’s lineup is locked, loaded, and louder than your weekend pl…",
+        "venueName": "Dunia Kadıköy",
+        "neighborhood": "Kadıköy",
+        "side": "anadolu",
+        "date": "2026-12-16",
+        "startTime": "16:12",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 88.2
+      },
       {
         "eventId": "the-wall-kadikoy-2026-12-16-dıy-punk-hardcore-gecesi-paslı-ç",
         "title": "DIY PUNK & HARDCORE GECESİ: PASLI ÇİVİ + BETON KAFES + KÖK",
@@ -129,39 +151,17 @@
         "startTime": "21:30",
         "priceLabel": "KAPIDA 280₺",
         "score": 88
-      },
-      {
-        "eventId": "arkaoda-2026-12-16-yerel-frekans-kör-nokta-nisan-ın",
-        "title": "YEREL FREKANS: KÖR NOKTA + NİSAN'IN KEDİLERİ (CANLI)",
-        "venueName": "Arkaoda",
-        "neighborhood": "Kadıköy",
-        "side": "anadolu",
-        "date": "2026-12-16",
-        "startTime": "22:00",
-        "priceLabel": "KAPIDA 250₺",
-        "score": 80.7
-      },
-      {
-        "eventId": "minimuzikhol-2026-12-16-cihangir-palas-gece-seansı-mınım",
-        "title": "CİHANGİR PALAS GECE SEANSI: MINIMAL & DUB TECHNO",
-        "venueName": "Minimüzikhol",
-        "neighborhood": "Cihangir",
-        "side": "avrupa",
-        "date": "2026-12-16",
-        "startTime": "23:00",
-        "priceLabel": "KAPIDA 320₺",
-        "score": 76.4
       }
     ],
     "tweets": [
       {
         "index": 1,
         "role": "single",
-        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 20:00 · DIY PUNK & HARDCORE GECESİ: PASLI… @ The Wall Kadıköy (200₺)\n▪ 21:30 · MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET @ Bova Sahne (280₺)\n\nTam takvim & mekan haritası profildeki linkte.",
-        "weightedLength": 241,
+        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 01:00 · — NOH EXTENDED — HIFI — GLVRE — 1… @ NOH Extended (GİRİŞ)\n▪ 16:12 · This week’s lineup is locked, loa… @ Dunia Kadıköy (GİRİŞ)\n\nTam takvim & mekan haritası profildeki linkte.",
+        "weightedLength": 243,
         "eventIds": [
-          "the-wall-kadikoy-2026-12-16-dıy-punk-hardcore-gecesi-paslı-ç",
-          "bova-sahne-2026-12-16-mis-sokak-özgür-doğaçlama-quarte"
+          "noh-extended-2026-12-16-noh-extended-hıfı-glvre-18th-dec",
+          "dunia-kadikoy-2026-12-16-this-week-s-lineup-is-locked-loa"
         ]
       }
     ]
