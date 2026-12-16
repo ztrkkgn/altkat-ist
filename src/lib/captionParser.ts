@@ -324,12 +324,12 @@ export function extractDateFromCaption(
   const validRef = Number.isNaN(refDate.getTime()) ? new Date() : refDate;
   const refYear = validRef.getFullYear();
 
-  // 1. Explicit "14 Aralık" / "14 Aralık 2026" / "14 Dec"
+  // 1. Explicit "14 Aralık" / "14 Aralık 2026" / "18TH DECEMBER" / "14 Dec"
   const monthNamesPattern = Object.keys(TURKISH_MONTHS)
     .sort((a, b) => b.length - a.length)
     .join('|');
   const namedMonthRegex = new RegExp(
-    `(?:^|[^\\p{L}\\p{N}])(0?[1-9]|[12]\\d|3[01])\\s*(${monthNamesPattern})(?:\\s*(202\\d))?(?=$|[^\\p{L}\\p{N}])`,
+    `(?:^|[^\\p{L}\\p{N}])(0?[1-9]|[12]\\d|3[01])(?:st|nd|rd|th)?\\s*(${monthNamesPattern})(?:\\s*(202\\d))?(?=$|[^\\p{L}\\p{N}])`,
     'iu'
   );
   const namedMatch = lower.match(namedMonthRegex);
@@ -477,14 +477,21 @@ export function extractTimesFromCaption(caption: string): ParsedTimeResult {
     }
   }
 
-  // Fallback "Saat 21.30" or "21.30'da"
+  // Fallback "Saat 21.30" or "21.30'da" (avoid confusing numeric dates like "16.12 / Wednesday" with times)
   if (!startTime) {
     const dotClock = caption.match(
-      /(?:saat\s*[:\-]?\s*|\b)([12]\d)\.([0-5]\d)(?:\s*['’]?(?:da|de|te|ta)\b|\b)/i
+      /(?:saat\s*[:\-]?\s*|\b)([12]\d)\.([0-5]\d)(?:\s*['’]?(?:da|de|te|ta)\b|(?=\s|$))/i
     );
     if (dotClock) {
       const h = Number(dotClock[1]);
-      if (h >= 12 && h <= 23) {
+      const m = Number(dotClock[2]);
+      const matchEnd = (dotClock.index ?? 0) + dotClock[0].length;
+      const trailing = caption.slice(matchEnd, matchEnd + 16);
+      const looksLikeDate =
+        /^\s*[/.]|^\s*(?:\/\s*)?(?:pzt|sal|çar|per|cum|cmt|paz|mon|tue|wed|thu|fri|sat|sun|202\d)/i.test(
+          trailing
+        ) || (m >= 1 && m <= 12 && !/saat/i.test(dotClock[0]) && !/['’](?:da|de|te|ta)/i.test(dotClock[0]));
+      if (h >= 12 && h <= 23 && !looksLikeDate) {
         startTime = normalizeClock(dotClock[1], dotClock[2]);
         signals.push(`Saat: ${startTime}`);
       }

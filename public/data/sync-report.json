@@ -3,10 +3,10 @@
   "adapter": "apify-instagram",
   "totalVenues": 19,
   "totalPostsScanned": 56,
-  "totalEventsActive": 43,
+  "totalEventsActive": 17,
   "mainstreamFilteredOut": 18,
   "posterOcrDetected": 0,
-  "averageConfidence": 87,
+  "averageConfidence": 72,
   "venues": [
     {
       "venueId": "arkaoda",

@@ -170,3 +170,35 @@ test('parseSocialPostToEvent skips casual non-event lifestyle posts from live In
   assert.equal(result.event, null);
   assert.ok(result.rejectedReason?.includes('Etkinlik sinyali yok'));
 });
+
+test('parseSocialPostToEvent parses English ordinal dates and avoids confusing DD.MM dates with clock times', () => {
+  const nohPost: SourcePost = {
+    id: 'test-noh',
+    venueId: 'arkaoda',
+    platform: 'instagram',
+    handle: 'nohextended',
+    postUrl: 'https://www.instagram.com/p/DhAYzHRIUZR/',
+    shortcode: 'DhAYzHRIUZR',
+    postedAt: '2026-12-16T10:28:27.000Z',
+    caption: '— NOH EXTENDED — HIFI — GLVRE — 18TH DECEMBER — 01.00 - 04.00 —',
+  };
+  const res1 = parseSocialPostToEvent(nohPost, MOCK_VENUE);
+  assert.ok(res1.event);
+  assert.equal(res1.event.date, '2026-12-18');
+  assert.equal(res1.event.startTime, '01:00');
+
+  const duniaPost: SourcePost = {
+    id: 'test-dunia',
+    venueId: 'arkaoda',
+    platform: 'instagram',
+    handle: 'duniakadikoy',
+    postUrl: 'https://www.instagram.com/p/Dg7p9ioiss6/',
+    shortcode: 'Dg7p9ioiss6',
+    postedAt: '2026-12-15T19:59:03.000Z',
+    caption: 'This week lineup:\n16.12 / Wednesday\nBASS LANDED - @bass_landed',
+  };
+  const res2 = parseSocialPostToEvent(duniaPost, MOCK_VENUE);
+  assert.ok(res2.event);
+  assert.equal(res2.event.date, '2026-12-16');
+  assert.equal(res2.event.startTime, '21:30');
+});

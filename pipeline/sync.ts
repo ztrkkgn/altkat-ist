@@ -159,7 +159,7 @@ export async function runSync(options: CliOptions = { adapter: 'auto', dryRun: f
   const previousEvents =
     fetchResult.adapterUsed !== 'fixture-replay'
       ? (await readJsonSafe<UndergroundEvent[]>(path.join(OUT_DIR, 'events.json'), [])).filter(
-          (e) => e.date >= todayIso
+          (e) => e.date >= todayIso && !/^C9[A-Z]{3}\d{2}$/.test(e.source.shortcode)
         )
       : [];
 

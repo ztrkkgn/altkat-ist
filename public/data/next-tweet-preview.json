@@ -1,6 +1,6 @@
 {
   "weekly": {
-    "generatedAt": "2026-12-16T11:49:48.688Z",
+    "generatedAt": "2026-12-16T11:54:00.166Z",
     "mode": "weekly",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
@@ -11,42 +11,31 @@
         "neighborhood": "Kadıköy",
         "side": "anadolu",
         "date": "2026-12-16",
-        "startTime": "16:12",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 88.2
-      },
-      {
-        "eventId": "bova-sahne-2026-12-16-mis-sokak-özgür-doğaçlama-quarte",
-        "title": "MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET",
-        "venueName": "Bova Sahne",
-        "neighborhood": "Beyoğlu",
-        "side": "avrupa",
-        "date": "2026-12-16",
         "startTime": "21:30",
-        "priceLabel": "KAPIDA 280₺",
-        "score": 88
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 83.7
       },
       {
-        "eventId": "asmalisahne-2026-12-17-kimsesizlerin-haritası-monolog-b",
-        "title": "KİMSESİZLERİN HARİTASI (Monolog / Bağımsız Tiyatro)",
+        "eventId": "asmalisahne-2026-12-17-çiçu",
+        "title": "ÇİÇU",
         "venueName": "Asmalı Sahne",
         "neighborhood": "Asmalımescit",
         "side": "avrupa",
         "date": "2026-12-17",
-        "startTime": "20:00",
-        "priceLabel": "KAPIDA 260₺",
-        "score": 84
+        "startTime": "21:30",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 74.5
       },
       {
-        "eventId": "bina-havuz-2026-12-17-16mm-yerel-belgesel-kısa-film-se",
-        "title": "16MM YEREL BELGESEL & KISA FİLM SEÇKİSİ + SÖYLEŞİ",
-        "venueName": "Bina / Bant Mag. Havuz",
-        "neighborhood": "Kadıköy",
-        "side": "anadolu",
-        "date": "2026-12-17",
-        "startTime": "20:00",
-        "priceLabel": "BAĞIŞ USULÜ",
-        "score": 83.1
+        "eventId": "noh-extended-2026-12-18-noh-extended-hıfı-glvre-18th-dec",
+        "title": "— NOH EXTENDED — HIFI — GLVRE — 18TH DECEMBER — 01.00 - 04.00 —",
+        "venueName": "NOH Extended",
+        "neighborhood": "Tomtom",
+        "side": "avrupa",
+        "date": "2026-12-18",
+        "startTime": "01:00",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 77.6
       },
       {
         "eventId": "minimuzikhol-2026-12-18-reboot-treats-the-floor-like-a-p",
@@ -60,23 +49,34 @@
         "score": 82
       },
       {
-        "eventId": "moda-sahnesi-2026-12-20-stüdyo-gece-konseri-saykodelik-b",
-        "title": "STÜDYO GECE KONSERİ: SAYKODELİK BALKAN & NOISE FOLK",
-        "venueName": "Moda Sahnesi (Stüdyo)",
-        "neighborhood": "Moda",
+        "eventId": "arkaoda-2026-12-20-20-12-2026-yılbaşı-pazarı",
+        "title": "20.12.2026 🎄YILBAŞI PAZARI",
+        "venueName": "Arkaoda",
+        "neighborhood": "Kadıköy",
         "side": "anadolu",
         "date": "2026-12-20",
+        "startTime": "15:00",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 74.9
+      },
+      {
+        "eventId": "tavern-cihangir-2026-12-22-most-cocktail-bars-announce-them",
+        "title": "Most cocktail bars announce themselves with the sound of ice hitting…",
+        "venueName": "Tavern",
+        "neighborhood": "Cihangir",
+        "side": "avrupa",
+        "date": "2026-12-22",
         "startTime": "21:30",
-        "priceLabel": "ASKIDA / 300₺",
-        "score": 88.3
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 72.4
       }
     ],
     "tweets": [
       {
         "index": 1,
         "role": "lead",
-        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta caz & doğaçlama, bağımsız tiyatro, fanzin & film ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: This week’s lineup is locked, loaded,… @ Dunia Kadıköy\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
-        "weightedLength": 266,
+        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta caz & doğaçlama, bağımsız tiyatro, elektronik ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: This week’s lineup is locked, loaded,… @ Dunia Kadıköy\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
+        "weightedLength": 263,
         "eventIds": [
           "dunia-kadikoy-2026-12-16-this-week-s-lineup-is-locked-loa"
         ]
@@ -84,41 +84,30 @@
       {
         "index": 2,
         "role": "anadolu",
-        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 16 ARA 16:12 · This week’s lineup is locked, loa… @ Dunia Kadıköy (GİRİŞ)\n▪ 17 ARA 20:00 · 16MM YEREL BELGESEL & KISA FİLM S… @ Bina / Bant Mag. Havuz (BAĞIŞ USULÜ)\n\nAvrupa yakası devamında 👇",
-        "weightedLength": 236,
+        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 16 ARA 21:30 · This week’s lineup is locked, loa… @ Dunia Kadıköy (GİRİŞ)\n▪ 20 ARA 15:00 · 20.12.2026 🎄YILBAŞI PAZARI @ Arkaoda (GİRİŞ)\n\nAvrupa yakası devamında 👇",
+        "weightedLength": 208,
         "eventIds": [
           "dunia-kadikoy-2026-12-16-this-week-s-lineup-is-locked-loa",
-          "bina-havuz-2026-12-17-16mm-yerel-belgesel-kısa-film-se"
+          "arkaoda-2026-12-20-20-12-2026-yılbaşı-pazarı"
         ]
       },
       {
         "index": 3,
         "role": "avrupa",
-        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 16 ARA 21:30 · MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET @ Bova Sahne (280₺)\n▪ 17 ARA 20:00 · KİMSESİZLERİN HARİTASI (Monolog /… @ Asmalı Sahne (260₺)\n\nGece rotanı oluştur, takvimine ekle 👉 https://altkatist.xyz",
-        "weightedLength": 250,
+        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 17 ARA 21:30 · ÇİÇU @ Asmalı Sahne (GİRİŞ)\n▪ 18 ARA 01:00 · — NOH EXTENDED — HIFI — GLVRE — 1… @ NOH Extended (GİRİŞ)\n\nGece rotanı oluştur, takvimine ekle 👉 https://altkatist.xyz",
+        "weightedLength": 225,
         "eventIds": [
-          "bova-sahne-2026-12-16-mis-sokak-özgür-doğaçlama-quarte",
-          "asmalisahne-2026-12-17-kimsesizlerin-haritası-monolog-b"
+          "asmalisahne-2026-12-17-çiçu",
+          "noh-extended-2026-12-18-noh-extended-hıfı-glvre-18th-dec"
         ]
       }
     ]
   },
   "tonight": {
-    "generatedAt": "2026-12-16T11:49:48.689Z",
+    "generatedAt": "2026-12-16T11:54:00.166Z",
     "mode": "tonight",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
-      {
-        "eventId": "noh-extended-2026-12-16-noh-extended-hıfı-glvre-18th-dec",
-        "title": "— NOH EXTENDED — HIFI — GLVRE — 18TH DECEMBER — 01.00 - 04.00 —",
-        "venueName": "NOH Extended",
-        "neighborhood": "Tomtom",
-        "side": "avrupa",
-        "date": "2026-12-16",
-        "startTime": "01:00",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 78.6
-      },
       {
         "eventId": "dunia-kadikoy-2026-12-16-this-week-s-lineup-is-locked-loa",
         "title": "This week’s lineup is locked, loaded, and louder than your weekend pl…",
@@ -126,42 +115,31 @@
         "neighborhood": "Kadıköy",
         "side": "anadolu",
         "date": "2026-12-16",
-        "startTime": "16:12",
+        "startTime": "21:30",
         "priceLabel": "KAPIDA GİRİŞ",
-        "score": 88.2
+        "score": 83.7
       },
       {
-        "eventId": "the-wall-kadikoy-2026-12-16-dıy-punk-hardcore-gecesi-paslı-ç",
-        "title": "DIY PUNK & HARDCORE GECESİ: PASLI ÇİVİ + BETON KAFES + KÖK",
-        "venueName": "The Wall Kadıköy",
+        "eventId": "arkaoda-2026-12-16-bugün-arkaoda-yasemin-arın-konse",
+        "title": "bugün #arkaoda —> Yasemin Arın (Konser) & Serpico",
+        "venueName": "Arkaoda",
         "neighborhood": "Kadıköy",
         "side": "anadolu",
         "date": "2026-12-16",
-        "startTime": "20:00",
-        "priceLabel": "KAPIDA 200₺",
-        "score": 84.9
-      },
-      {
-        "eventId": "bova-sahne-2026-12-16-mis-sokak-özgür-doğaçlama-quarte",
-        "title": "MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET",
-        "venueName": "Bova Sahne",
-        "neighborhood": "Beyoğlu",
-        "side": "avrupa",
-        "date": "2026-12-16",
         "startTime": "21:30",
-        "priceLabel": "KAPIDA 280₺",
-        "score": 88
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 71.2
       }
     ],
     "tweets": [
       {
         "index": 1,
         "role": "single",
-        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 01:00 · — NOH EXTENDED — HIFI — GLVRE — 1… @ NOH Extended (GİRİŞ)\n▪ 16:12 · This week’s lineup is locked, loa… @ Dunia Kadıköy (GİRİŞ)\n\nTam takvim & mekan haritası profildeki linkte.",
-        "weightedLength": 243,
+        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 21:30 · This week’s lineup is locked, loa… @ Dunia Kadıköy (GİRİŞ)\n▪ 21:30 · bugün #arkaoda —> Yasemin Arın (K… @ Arkaoda (GİRİŞ)\n\nTam takvim & mekan haritası profildeki linkte.",
+        "weightedLength": 238,
         "eventIds": [
-          "noh-extended-2026-12-16-noh-extended-hıfı-glvre-18th-dec",
-          "dunia-kadikoy-2026-12-16-this-week-s-lineup-is-locked-loa"
+          "dunia-kadikoy-2026-12-16-this-week-s-lineup-is-locked-loa",
+          "arkaoda-2026-12-16-bugün-arkaoda-yasemin-arın-konse"
         ]
       }
     ]
