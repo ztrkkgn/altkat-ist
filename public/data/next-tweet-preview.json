@@ -1,110 +1,110 @@
 {
   "weekly": {
-    "generatedAt": "2026-12-16T10:05:35.731Z",
+    "generatedAt": "2026-12-16T10:39:30.441Z",
     "mode": "weekly",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
       {
-        "eventId": "sahika-2026-12-16-nevizade-coldwave-acıd-nıght",
-        "title": "NEVİZADE COLDWAVE & ACID NIGHT",
-        "venueName": "Şahika",
-        "neighborhood": "Beyoğlu",
-        "side": "avrupa",
-        "date": "2026-12-16",
-        "startTime": "23:00",
-        "priceLabel": "KAPIDA 300₺",
-        "score": 84.7
-      },
-      {
-        "eventId": "postane-istanbul-2026-12-18-risograph-baskı-zine-atölyesi-te",
-        "title": "RİSOGRAPH BASKI & ZİNE ATÖLYESİ + TERAS DİNLETİSİ",
-        "venueName": "Postane İstanbul",
-        "neighborhood": "Galata",
-        "side": "avrupa",
-        "date": "2026-12-18",
-        "startTime": "19:00",
-        "priceLabel": "ÜCRETSİZ",
-        "score": 88.3
-      },
-      {
-        "eventId": "bova-sahne-2026-12-18-pazartesi-açık-caz-jam-sessıon",
-        "title": "PAZARTESİ AÇIK CAZ JAM SESSION",
+        "eventId": "bova-sahne-2026-12-16-mis-sokak-özgür-doğaçlama-quarte",
+        "title": "MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET",
         "venueName": "Bova Sahne",
         "neighborhood": "Beyoğlu",
         "side": "avrupa",
-        "date": "2026-12-18",
-        "startTime": "21:45",
-        "priceLabel": "ÜCRETSİZ",
-        "score": 88.1
+        "date": "2026-12-16",
+        "startTime": "21:30",
+        "priceLabel": "KAPIDA 280₺",
+        "score": 88
       },
       {
-        "eventId": "kadikoy-boa-2026-12-19-son-vapur-kaçtı-yeni-metin-bağım",
-        "title": "SON VAPUR KAÇTI (Yeni Metin / Bağımsız Tiyatro Prömiyer)",
-        "venueName": "Kadıköy Boa Sahne",
-        "neighborhood": "Moda",
-        "side": "anadolu",
-        "date": "2026-12-19",
-        "startTime": "20:30",
-        "priceLabel": "ASKIDA / 290₺",
-        "score": 93.3
+        "eventId": "asmalisahne-2026-12-17-kimsesizlerin-haritası-monolog-b",
+        "title": "KİMSESİZLERİN HARİTASI (Monolog / Bağımsız Tiyatro)",
+        "venueName": "Asmalı Sahne",
+        "neighborhood": "Asmalımescit",
+        "side": "avrupa",
+        "date": "2026-12-17",
+        "startTime": "20:00",
+        "priceLabel": "KAPIDA 260₺",
+        "score": 84
       },
       {
-        "eventId": "arkaoda-2026-12-19-salı-plak-kulübü-anadolu-saykode",
-        "title": "SALI PLAK KULÜBÜ: ANADOLU SAYKODELİK & DUB",
-        "venueName": "Arkaoda",
+        "eventId": "bina-havuz-2026-12-17-16mm-yerel-belgesel-kısa-film-se",
+        "title": "16MM YEREL BELGESEL & KISA FİLM SEÇKİSİ + SÖYLEŞİ",
+        "venueName": "Bina / Bant Mag. Havuz",
         "neighborhood": "Kadıköy",
         "side": "anadolu",
-        "date": "2026-12-19",
-        "startTime": "21:30",
-        "priceLabel": "ÜCRETSİZ",
-        "score": 90
+        "date": "2026-12-17",
+        "startTime": "20:00",
+        "priceLabel": "BAĞIŞ USULÜ",
+        "score": 83.1
       },
       {
-        "eventId": "kadikoy-emek-2026-12-21-betonun-altındaki-bahçe-konuk-to",
-        "title": "BETONUN ALTINDAKİ BAHÇE (Konuk Topluluk / Tek Perde)",
-        "venueName": "Kadıköy Emek Sahnesi",
-        "neighborhood": "Hasanpaşa",
+        "eventId": "moda-sahnesi-2026-12-20-stüdyo-gece-konseri-saykodelik-b",
+        "title": "STÜDYO GECE KONSERİ: SAYKODELİK BALKAN & NOISE FOLK",
+        "venueName": "Moda Sahnesi (Stüdyo)",
+        "neighborhood": "Moda",
+        "side": "anadolu",
+        "date": "2026-12-20",
+        "startTime": "21:30",
+        "priceLabel": "ASKIDA / 300₺",
+        "score": 88.3
+      },
+      {
+        "eventId": "dunia-kadikoy-2026-12-21-ingilizce-türkçe-spoken-word-şii",
+        "title": "İNGİLİZCE & TÜRKÇE SPOKEN WORD + ŞİİR GECESİ",
+        "venueName": "Dunia Kadıköy",
+        "neighborhood": "Kadıköy",
         "side": "anadolu",
         "date": "2026-12-21",
         "startTime": "20:30",
-        "priceLabel": "ASKIDA / 270₺",
-        "score": 93.3
+        "priceLabel": "KAPIDA 150₺",
+        "score": 80.7
+      },
+      {
+        "eventId": "sahika-2026-12-23-synthwave-ındustrıal-sub-floor",
+        "title": "SYNTHWAVE & INDUSTRIAL SUB-FLOOR",
+        "venueName": "Şahika",
+        "neighborhood": "Beyoğlu",
+        "side": "avrupa",
+        "date": "2026-12-23",
+        "startTime": "23:30",
+        "priceLabel": "KAPIDA 300₺",
+        "score": 81.4
       }
     ],
     "tweets": [
       {
         "index": 1,
         "role": "lead",
-        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta elektronik, fanzin & film, caz & doğaçlama ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: NEVİZADE COLDWAVE & ACID NIGHT @ Şahika\nTam program & harita 👉 https://altkatist.xyz 🧵👇",
-        "weightedLength": 259,
+        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta caz & doğaçlama, bağımsız tiyatro, fanzin & film ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET @ Bova Sahne\nTam program & harita 👉 https://altkatist.xyz 🧵👇",
+        "weightedLength": 272,
         "eventIds": [
-          "sahika-2026-12-16-nevizade-coldwave-acıd-nıght"
+          "bova-sahne-2026-12-16-mis-sokak-özgür-doğaçlama-quarte"
         ]
       },
       {
         "index": 2,
         "role": "anadolu",
-        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 19 ARA 20:30 · SON VAPUR KAÇTI (Yeni Metin / Bağ… @ Kadıköy Boa Sahne (ASKIDA / 290₺)\n▪ 19 ARA 21:30 · SALI PLAK KULÜBÜ: ANADOLU SAYKODE… @ Arkaoda (ÜCRETSİZ)\n\nKadıköy & Moda takvimi 👉 https://altkatist.xyz",
-        "weightedLength": 253,
+        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 17 ARA 20:00 · 16MM YEREL BELGESEL & KISA FİLM S… @ Bina / Bant Mag. Havuz (BAĞIŞ USULÜ)\n▪ 20 ARA 21:30 · STÜDYO GECE KONSERİ: SAYKODELİK B… @ Moda Sahnesi (Stüdyo) (ASKIDA / 300₺)\n\nKadıköy & Moda takvimi 👉 https://altkatist.xyz",
+        "weightedLength": 275,
         "eventIds": [
-          "kadikoy-boa-2026-12-19-son-vapur-kaçtı-yeni-metin-bağım",
-          "arkaoda-2026-12-19-salı-plak-kulübü-anadolu-saykode"
+          "bina-havuz-2026-12-17-16mm-yerel-belgesel-kısa-film-se",
+          "moda-sahnesi-2026-12-20-stüdyo-gece-konseri-saykodelik-b"
         ]
       },
       {
         "index": 3,
         "role": "avrupa",
-        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 16 ARA 23:00 · NEVİZADE COLDWAVE & ACID NIGHT @ Şahika (300₺)\n▪ 18 ARA 19:00 · RİSOGRAPH BASKI & ZİNE ATÖLYESİ +… @ Postane İstanbul (ÜCRETSİZ)\n\nGece rotanı oluştur, takvimine ekle 👉 https://altkatist.xyz",
-        "weightedLength": 251,
+        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 16 ARA 21:30 · MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET @ Bova Sahne (280₺)\n▪ 17 ARA 20:00 · KİMSESİZLERİN HARİTASI (Monolog /… @ Asmalı Sahne (260₺)\n\nGece rotanı oluştur, takvimine ekle 👉 https://altkatist.xyz",
+        "weightedLength": 250,
         "eventIds": [
-          "sahika-2026-12-16-nevizade-coldwave-acıd-nıght",
-          "postane-istanbul-2026-12-18-risograph-baskı-zine-atölyesi-te"
+          "bova-sahne-2026-12-16-mis-sokak-özgür-doğaçlama-quarte",
+          "asmalisahne-2026-12-17-kimsesizlerin-haritası-monolog-b"
         ]
       }
     ]
   },
   "tonight": {
-    "generatedAt": "2026-12-16T10:05:35.246Z",
+    "generatedAt": "2026-12-16T10:39:30.441Z",
     "mode": "tonight",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
@@ -142,15 +142,15 @@
         "score": 80.7
       },
       {
-        "eventId": "sahika-2026-12-16-nevizade-coldwave-acıd-nıght",
-        "title": "NEVİZADE COLDWAVE & ACID NIGHT",
-        "venueName": "Şahika",
-        "neighborhood": "Beyoğlu",
+        "eventId": "minimuzikhol-2026-12-16-cihangir-palas-gece-seansı-mınım",
+        "title": "CİHANGİR PALAS GECE SEANSI: MINIMAL & DUB TECHNO",
+        "venueName": "Minimüzikhol",
+        "neighborhood": "Cihangir",
         "side": "avrupa",
         "date": "2026-12-16",
         "startTime": "23:00",
-        "priceLabel": "KAPIDA 300₺",
-        "score": 84.7
+        "priceLabel": "KAPIDA 320₺",
+        "score": 76.4
       }
     ],
     "tweets": [
