@@ -348,6 +348,32 @@ export function extractDateFromCaption(
     };
   }
 
+  // 1b. Turkish shorthand "18.cuma" / "19.cumartesi" (day-of-month + dot + weekday)
+  const weekdayKeysForDot = Object.keys(TURKISH_WEEKDAYS).join('|');
+  const dotWeekdayRegex = new RegExp(
+    `(?:^|[^\\p{L}\\p{N}])(0?[1-9]|[12]\\d|3[01])\\s*\\.\\s*(${weekdayKeysForDot})(?=$|[^\\p{L}\\p{N}])`,
+    'iu'
+  );
+  const dotWeekdayMatch = lower.match(dotWeekdayRegex);
+  if (dotWeekdayMatch) {
+    const day = Number(dotWeekdayMatch[1]);
+    let month = validRef.getMonth() + 1;
+    let year = refYear;
+    if (day < validRef.getDate() - 10) {
+      month += 1;
+      if (month > 12) {
+        month = 1;
+        year += 1;
+      }
+    }
+    const candidate = new Date(year, month - 1, day);
+    return {
+      date: formatDateISO(candidate),
+      signal: `Tarih eşleşmesi: "${dotWeekdayMatch[0].trim()}"`,
+      confidenceBoost: 26,
+    };
+  }
+
   // 2. Numeric DD.MM(.YYYY) or DD/MM(/YYYY) — avoid matching times like 21.30
   const numericRegex =
     /(?:^|[^\d:])(0?[1-9]|[12]\d|3[01])[./-](0?[1-9]|1[0-2])(?:[./-](202\d|\d{2}))?(?!\s*(?:da|de|'da|'de|saat|\d))/g;
@@ -401,12 +427,13 @@ export function extractDateFromCaption(
     };
   }
 
-  // 5. Turkish weekday name (next occurrence from postedAt)
+  // 5. Turkish/English weekday name (ONLY trustworthy if post is recent <= 6 days old)
+  const postAgeDays = Math.abs(Date.now() - validRef.getTime()) / (24 * 60 * 60 * 1000);
   const weekdayKeys = Object.keys(TURKISH_WEEKDAYS).join('|');
   const weekdayMatch = lower.match(
     new RegExp(`(?:^|[^\\p{L}\\p{N}])(${weekdayKeys})(?=$|[^\\p{L}\\p{N}])`, 'iu')
   );
-  if (weekdayMatch) {
+  if (weekdayMatch && postAgeDays <= 6) {
     const targetDay = TURKISH_WEEKDAYS[weekdayMatch[1].toLowerCase()];
     const currentDay = validRef.getDay();
     const diff = (targetDay - currentDay + 7) % 7;
@@ -438,9 +465,9 @@ export function extractTimesFromCaption(caption: string): ParsedTimeResult {
   let startTime: string | undefined;
   let endTime: string | undefined;
 
-  // Doors time: "Kapı açılış: 20:30" / "Kapı 20.30" / "Doors: 21:00"
+  // Doors time: "Kapı açılış: 20:30" / "Kapı 20.30" / "Doors: 21:00" / "Doors open at 23:00"
   const doorsMatch = caption.match(
-    /(?:kapı(?:\s*açılış)?|kapi(?:\s*acilis)?|doors?)\s*[:\-]?\s*([01]?\d|2[0-3])[:.]([0-5]\d)/i
+    /(?:kapı(?:\s*açılış)?|kapi(?:\s*acilis)?|doors?(?:\s+open(?:\s+at)?)?)\s*[:\-]?\s*([01]?\d|2[0-3])[:.]([0-5]\d)/i
   );
   if (doorsMatch) {
     doorsTime = normalizeClock(doorsMatch[1], doorsMatch[2]);
@@ -456,6 +483,23 @@ export function extractTimesFromCaption(caption: string): ParsedTimeResult {
     signals.push(`Sahne/Başlangıç: ${startTime}`);
   }
 
+  // English 12-hour range: "9PM TILL 3AM" / "9:30 PM - 2 AM"
+  if (!startTime) {
+    const ampmRange = caption.match(
+      /\b(1[0-2]|0?[1-9])(?::([0-5]\d))?\s*(am|pm)\s*(?:till|until|to|-|–|—)\s*(1[0-2]|0?[1-9])(?::([0-5]\d))?\s*(am|pm)\b/i
+    );
+    if (ampmRange) {
+      const to24 = (hStr: string, mer: string) => {
+        let h = Number(hStr) % 12;
+        if (mer.toLowerCase() === 'pm') h += 12;
+        return String(h).padStart(2, '0');
+      };
+      startTime = `${to24(ampmRange[1], ampmRange[3])}:${(ampmRange[2] ?? '00').padStart(2, '0')}`;
+      endTime = `${to24(ampmRange[4], ampmRange[6])}:${(ampmRange[5] ?? '00').padStart(2, '0')}`;
+      signals.push(`Saat aralığı: ${startTime}–${endTime}`);
+    }
+  }
+
   // Range: "22:00 - 04:00" or "21.30–02.00"
   const rangeMatch = caption.match(
     /\b([01]?\d|2[0-3])[:.]([0-5]\d)\s*[-–—]\s*([01]?\d|2[0-3])[:.]([0-5]\d)\b/
@@ -464,7 +508,9 @@ export function extractTimesFromCaption(caption: string): ParsedTimeResult {
     if (!startTime) {
       startTime = normalizeClock(rangeMatch[1], rangeMatch[2]);
     }
-    endTime = normalizeClock(rangeMatch[3], rangeMatch[4]);
+    if (!endTime) {
+      endTime = normalizeClock(rangeMatch[3], rangeMatch[4]);
+    }
     signals.push(`Saat aralığı: ${startTime}–${endTime}`);
   }
 
@@ -473,6 +519,18 @@ export function extractTimesFromCaption(caption: string): ParsedTimeResult {
     const colonClock = caption.match(/\b([01]?\d|2[0-3]):([0-5]\d)\b/);
     if (colonClock) {
       startTime = normalizeClock(colonClock[1], colonClock[2]);
+      signals.push(`Saat: ${startTime}`);
+    }
+  }
+
+  // Fallback space-separated clock after month/date: "17 Aralık 20 00" or "saat 20 30"
+  if (!startTime) {
+    const monthPat = Object.keys(TURKISH_MONTHS).join('|');
+    const spacedClock = caption.match(
+      new RegExp(`(?:${monthPat}|saat)\\s+(1\\d|2[0-3])\\s+(00|15|30|45)(?=$|[^\\d])`, 'iu')
+    );
+    if (spacedClock) {
+      startTime = normalizeClock(spacedClock[1], spacedClock[2]);
       signals.push(`Saat: ${startTime}`);
     }
   }
@@ -502,9 +560,10 @@ export function extractTimesFromCaption(caption: string): ParsedTimeResult {
     startTime = doorsTime;
   }
 
+  // Never fabricate a fake time (like 21:30) when the Instagram caption does not specify a time
   return {
     doorsTime,
-    startTime: startTime ?? '21:30',
+    startTime: startTime ?? '',
     endTime,
     signals,
     confidenceBoost: startTime ? 18 : 0,
@@ -843,18 +902,30 @@ export function parseSocialPostToEvent(
     };
   }
 
+  // Strict real-date gate: never fabricate a date from post.postedAt for social posts
+  if (post.platform !== 'community' && !hasExplicitDate) {
+    return {
+      event: null,
+      rejectedReason: 'Açık tarih bilgisi yok (tahmini tarih eklenmedi)',
+    };
+  }
+
   const resolvedDate =
     dateResult.date ??
     fallbackDateIso ??
     formatDateISO(new Date(post.postedAt));
 
-  // Reject old pinned posts from previous months/years if their resolved date is in the past
-  if (post.platform !== 'community' && !hasExplicitDate) {
-    const postAgeDays = (Date.now() - new Date(post.postedAt).getTime()) / (24 * 60 * 60 * 1000);
-    if (postAgeDays > 21) {
+  // Reject stale posts whose event date was way before the post date (e.g. biographical past dates)
+  const postDateIso = formatDateISO(new Date(post.postedAt));
+  if (post.platform !== 'community' && resolvedDate < postDateIso) {
+    const diffDays =
+      (new Date(`${postDateIso}T00:00:00Z`).getTime() -
+        new Date(`${resolvedDate}T00:00:00Z`).getTime()) /
+      (24 * 60 * 60 * 1000);
+    if (diffDays > 1) {
       return {
         event: null,
-        rejectedReason: 'Eski sabitlenmiş gönderi atlandı (>21 gün)',
+        rejectedReason: `Geçmiş/tutarsız tarih (${resolvedDate}) atlandı`,
       };
     }
   }
@@ -934,5 +1005,68 @@ export function parseSocialPostToEvent(
         extractedSignals: signals,
       },
     },
+  };
+}
+
+/**
+ * Parses a social post into 1 or more accurately dated events.
+ * When a venue publishes a structured multi-day weekly schedule
+ * (e.g. "16.12 / Wednesday\nBASS LANDED\n17.12 / Thursday\nHANSVAR"),
+ * splits each dated section cleanly so every event lands on its exact date.
+ */
+export function parseSocialPostToEvents(
+  post: SourcePost,
+  venue: Venue
+): { events: UndergroundEvent[]; rejectedReason?: string } {
+  const text = post.ocrExtractedText ? `${post.ocrExtractedText}\n${post.caption}` : post.caption;
+  const lines = text.split(/\r?\n/).map((l) => l.trim());
+  const dateHeaderRegex = /^(0?[1-9]|[12]\d|3[01])[./](0?[1-9]|1[0-2])(?:\s*[\/\-|]\s*|\s+).+$/i;
+
+  const headerIndices: number[] = [];
+  for (let i = 0; i < lines.length; i += 1) {
+    if (dateHeaderRegex.test(lines[i])) {
+      headerIndices.push(i);
+    }
+  }
+
+  if (headerIndices.length >= 2) {
+    const splitEvents: UndergroundEvent[] = [];
+    for (let idx = 0; idx < headerIndices.length; idx += 1) {
+      const start = headerIndices[idx];
+      const end = idx + 1 < headerIndices.length ? headerIndices[idx + 1] : lines.length;
+      const chunkLines = lines
+        .slice(start, end)
+        .filter((l) => l.length > 0 && !/^[_\-—=]{4,}$/.test(l) && !/^who are you/i.test(l) && !/^#/.test(l) && !/^📍/.test(l));
+      if (chunkLines.length < 2) continue;
+
+      // Put artist line first so it becomes the crisp event title, followed by its exact date line
+      const dateLine = chunkLines[0];
+      const actLines = chunkLines.slice(1).filter((l) => !/^@/.test(l) || l.includes('-'));
+      if (actLines.length === 0) continue;
+
+      const syntheticCaption = `${actLines.join('\n')}\n${dateLine}`;
+      const res = parseSocialPostToEvent(
+        {
+          ...post,
+          id: `${post.id}-d${idx}`,
+          caption: syntheticCaption,
+        },
+        venue
+      );
+      if (res.event) {
+        res.event.source.rawCaption = post.caption;
+        res.event.source.extractedSignals.push('Haftalık programdan gün bazlı ayrıştırıldı');
+        splitEvents.push(res.event);
+      }
+    }
+    if (splitEvents.length > 0) {
+      return { events: splitEvents };
+    }
+  }
+
+  const single = parseSocialPostToEvent(post, venue);
+  return {
+    events: single.event ? [single.event] : [],
+    rejectedReason: single.rejectedReason,
   };
 }

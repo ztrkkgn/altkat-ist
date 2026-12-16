@@ -7,6 +7,7 @@ import {
   extractTimesFromCaption,
   isMainstreamPost,
   parseSocialPostToEvent,
+  parseSocialPostToEvents,
 } from '../../src/lib/captionParser.ts';
 import type { SourcePost, Venue } from '../../src/types/domain.ts';
 
@@ -200,5 +201,55 @@ test('parseSocialPostToEvent parses English ordinal dates and avoids confusing D
   const res2 = parseSocialPostToEvent(duniaPost, MOCK_VENUE);
   assert.ok(res2.event);
   assert.equal(res2.event.date, '2026-12-16');
-  assert.equal(res2.event.startTime, '21:30');
+  assert.equal(res2.event.startTime, '');
+});
+
+test('parseSocialPostToEvent rejects posts without explicit real date and parses 20 00 / 9PM TILL 3AM / 18.cuma', () => {
+  const undatedPost: SourcePost = {
+    id: 'test-nodate',
+    venueId: 'arkaoda',
+    platform: 'instagram',
+    handle: 'arkaoda',
+    postUrl: 'https://www.instagram.com/p/NODATE/',
+    shortcode: 'NODATE',
+    postedAt: '2026-12-16T10:00:00.000Z',
+    caption: 'Harika bir konser gecesiydi, gelen herkese teşekkürler! Kapıda 200 TL.',
+  };
+  const noDateRes = parseSocialPostToEvent(undatedPost, MOCK_VENUE);
+  assert.equal(noDateRes.event, null);
+  assert.ok(noDateRes.rejectedReason?.includes('Açık tarih'));
+
+  const spacedTime = extractTimesFromCaption('ÇİÇU\n17 Aralık 20 00\nAsmalı Sahne');
+  assert.equal(spacedTime.startTime, '20:00');
+
+  const ampmTime = extractTimesFromCaption('29/12 @ŞAHİKA\n9PM TILL 3AM');
+  assert.equal(ampmTime.startTime, '21:00');
+  assert.equal(ampmTime.endTime, '03:00');
+
+  const dotWeekday = extractDateFromCaption('18.cuma #arkaoda -> SIMULATION', '2026-12-14T10:00:00.000Z');
+  assert.equal(dotWeekday.date, '2026-12-18');
+});
+
+test('parseSocialPostToEvents splits multi-day structured weekly lineups accurately', () => {
+  const weeklyPost: SourcePost = {
+    id: 'test-weekly-split',
+    venueId: 'dunia-kadikoy',
+    platform: 'instagram',
+    handle: 'duniakadikoy',
+    postUrl: 'https://www.instagram.com/p/Dg7p9ioiss6/',
+    shortcode: 'Dg7p9ioiss6',
+    postedAt: '2026-12-14T10:00:00.000Z',
+    caption: `This week's lineup:
+16.12 / Wednesday
+BASS LANDED - @bass_landed
+
+17.12 / Thursday
+HANSVAR - @hansvar__`,
+  };
+  const split = parseSocialPostToEvents(weeklyPost, MOCK_VENUE);
+  assert.equal(split.events.length, 2);
+  assert.equal(split.events[0].date, '2026-12-16');
+  assert.ok(split.events[0].title.includes('BASS LANDED'));
+  assert.equal(split.events[1].date, '2026-12-17');
+  assert.ok(split.events[1].title.includes('HANSVAR'));
 });

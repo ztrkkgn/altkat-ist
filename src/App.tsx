@@ -167,11 +167,13 @@ export function App() {
   }, [venues]);
 
   const allEvents = useMemo(() => {
-    return [...customEvents, ...baseEvents].sort((a, b) => {
-      const dc = a.date.localeCompare(b.date);
-      return dc !== 0 ? dc : a.startTime.localeCompare(b.startTime);
-    });
-  }, [baseEvents, customEvents]);
+    return [...customEvents, ...baseEvents]
+      .filter((ev) => ev.date >= todayIso)
+      .sort((a, b) => {
+        const dc = a.date.localeCompare(b.date);
+        return dc !== 0 ? dc : (a.startTime || '99:99').localeCompare(b.startTime || '99:99');
+      });
+  }, [baseEvents, customEvents, todayIso]);
 
   // Anchor "tonight" to todayIso if events exist on todayIso, otherwise earliest active event date
   const effectiveTodayIso = useMemo(() => {
@@ -739,7 +741,7 @@ export function App() {
                                 {/* Time + Category Stencil */}
                                 <div className="flex items-center gap-3 lg:col-span-2 lg:flex-col lg:items-start lg:gap-1">
                                   <div className="font-mono-tech text-2xl leading-none font-bold tracking-tight">
-                                    {ev.startTime}
+                                    {ev.startTime || 'AFİŞTE'}
                                   </div>
                                   <div className="flex flex-wrap items-center gap-1.5">
                                     {ev.doorsTime && ev.doorsTime !== ev.startTime && (

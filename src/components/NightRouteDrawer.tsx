@@ -97,7 +97,8 @@ export const NightRouteDrawer: React.FC<NightRouteDrawerProps> = ({
                         className="min-w-0 flex-1 cursor-pointer text-left"
                       >
                         <div className="font-mono-tech text-[10px] font-bold text-[var(--accent-red)] uppercase">
-                          DURAK 0{index + 1} // {d.dayNum} {d.monthShort} · {ev.startTime}
+                          DURAK 0{index + 1} // {d.dayNum} {d.monthShort}
+                          {ev.startTime ? ` · ${ev.startTime}` : ''}
                         </div>
                         <div className="font-display mt-0.5 truncate text-xl font-black uppercase hover:text-[var(--accent-red)]">
                           {ev.title}

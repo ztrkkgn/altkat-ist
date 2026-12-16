@@ -139,7 +139,9 @@ export const EventDetailDrawer: React.FC<EventDetailDrawerProps> = ({
               </div>
               <div className="mt-1 flex items-center gap-1.5 font-mono-tech text-sm font-bold">
                 <Clock className="h-3.5 w-3.5 text-[var(--accent-red)]" />
-                {event.doorsTime ? `${event.doorsTime} / ${event.startTime}` : event.startTime}
+                {event.doorsTime && event.startTime && event.doorsTime !== event.startTime
+                  ? `${event.doorsTime} / ${event.startTime}`
+                  : event.startTime || 'SAAT AFİŞTE'}
               </div>
             </div>
 

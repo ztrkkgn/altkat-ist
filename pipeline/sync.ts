@@ -7,7 +7,7 @@ import type {
   UndergroundEvent,
   Venue,
 } from '../src/types/domain.ts';
-import { parseSocialPostToEvent } from '../src/lib/captionParser.ts';
+import { parseSocialPostToEvents } from '../src/lib/captionParser.ts';
 import { getIstanbulTodayIso } from '../src/lib/dateUtils.ts';
 import {
   composeDigestThread,
@@ -47,22 +47,62 @@ function parseCliArgs(argv: string[]): CliOptions {
   return { adapter, dryRun };
 }
 
+function normalizeTokens(ev: UndergroundEvent): Set<string> {
+  const raw = `${ev.title} ${ev.lineup.join(' ')}`
+    .toLowerCase()
+    .replace(/[^a-z0-9ğüşöçı]+/g, ' ');
+  return new Set(raw.split(/\s+/).filter((w) => w.length >= 4));
+}
+
 function deduplicateEvents(events: UndergroundEvent[]): UndergroundEvent[] {
-  const map = new Map<string, UndergroundEvent>();
+  const result: UndergroundEvent[] = [];
+
   for (const ev of events) {
-    const key = `${ev.venueId}::${ev.date}::${ev.title
-      .toLowerCase()
-      .replace(/[^a-z0-9ğüşöçı]+/g, '')
-      .slice(0, 28)}`;
-    const existing = map.get(key);
-    if (!existing || ev.confidence > existing.confidence) {
-      map.set(key, ev);
+    const evTokens = normalizeTokens(ev);
+    const dupIdx = result.findIndex((existing) => {
+      if (existing.venueId !== ev.venueId || existing.date !== ev.date) return false;
+      // Same venue + same date + same explicit startTime -> duplicate announcement for the same night
+      if (existing.startTime && ev.startTime && existing.startTime === ev.startTime) {
+        return true;
+      }
+      // Same venue + same date + overlapping title/lineup keyword (e.g. weekly roundup vs dedicated post)
+      const exTokens = normalizeTokens(existing);
+      let overlap = 0;
+      for (const t of evTokens) {
+        if (exTokens.has(t)) overlap += 1;
+      }
+      return overlap >= 1;
+    });
+
+    if (dupIdx === -1) {
+      result.push(ev);
+    } else {
+      const existing = result[dupIdx];
+      // Prefer explicit startTime & higher confidence (dedicated single-event post beats weekly roundup)
+      const existingScore =
+        existing.confidence +
+        (existing.startTime ? 15 : 0) +
+        (existing.priceAmount !== null ? 8 : 0) +
+        (existing.source.extractedSignals.includes('Haftalık programdan gün bazlı ayrıştırıldı')
+          ? -12
+          : 0);
+      const evScore =
+        ev.confidence +
+        (ev.startTime ? 15 : 0) +
+        (ev.priceAmount !== null ? 8 : 0) +
+        (ev.source.extractedSignals.includes('Haftalık programdan gün bazlı ayrıştırıldı')
+          ? -12
+          : 0);
+      if (evScore > existingScore) {
+        result[dupIdx] = ev;
+      }
     }
   }
-  return Array.from(map.values()).sort((a, b) => {
+
+  return result.sort((a, b) => {
     const dateCmp = a.date.localeCompare(b.date);
     if (dateCmp !== 0) return dateCmp;
-    return a.startTime.localeCompare(b.startTime);
+    return (a.startTime || '99:99').localeCompare(b.startTime || '99:99');
   });
 }
 
@@ -102,18 +142,22 @@ export async function runSync(options: CliOptions = { adapter: 'auto', dryRun: f
 
     for (const post of posts) {
       let enrichedPost = post;
-      let parsed = parseSocialPostToEvent(enrichedPost, venue);
+      let parsed = parseSocialPostToEvents(enrichedPost, venue);
 
       // If poster OCR is needed and we have an image URL + GEMINI_API_KEY, run multimodal OCR
-      if (parsed.event?.needsPosterOcr && post.imageUrl && process.env.GEMINI_API_KEY) {
+      if (
+        parsed.events.some((e) => e.needsPosterOcr) &&
+        post.imageUrl &&
+        process.env.GEMINI_API_KEY
+      ) {
         const ocr = await extractPosterTextWithGemini(post.imageUrl, venue.name);
         if (ocr.extractedText) {
           enrichedPost = { ...post, ocrExtractedText: ocr.extractedText };
-          parsed = parseSocialPostToEvent(enrichedPost, venue);
+          parsed = parseSocialPostToEvents(enrichedPost, venue);
         }
       }
 
-      if (!parsed.event) {
+      if (parsed.events.length === 0) {
         if (parsed.rejectedReason) {
           mainstreamFilteredOut += 1;
           console.log(`  [FİLTRE] @${venue.instagramHandle} -> ${parsed.rejectedReason}`);
@@ -121,16 +165,17 @@ export async function runSync(options: CliOptions = { adapter: 'auto', dryRun: f
         continue;
       }
 
-      if (parsed.event.needsPosterOcr) {
-        posterOcrDetected += 1;
-        venueHasPendingOcr = true;
+      for (const ev of parsed.events) {
+        if (ev.needsPosterOcr) {
+          posterOcrDetected += 1;
+          venueHasPendingOcr = true;
+        }
+        if (ev.extractionMethod === 'hybrid') {
+          posterOcrDetected += 1;
+        }
+        extractedEvents.push(ev);
+        venueEventCount += 1;
       }
-      if (parsed.event.extractionMethod === 'hybrid') {
-        posterOcrDetected += 1;
-      }
-
-      extractedEvents.push(parsed.event);
-      venueEventCount += 1;
     }
 
     const lastPostAt =

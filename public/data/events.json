@@ -1,32 +1,27 @@
 [
   {
-    "id": "dunia-kadikoy-2026-12-16-this-week-s-lineup-is-locked-loa",
+    "id": "dunia-kadikoy-2026-12-16-bass-landed-bass-landed",
     "venueId": "dunia-kadikoy",
-    "title": "This week’s lineup is locked, loaded, and louder than your weekend pl…",
-    "subtitle": "_______________________________",
+    "title": "BASS LANDED - @bass_landed",
+    "subtitle": "16.12 / Wednesday",
     "lineup": [
-      "@bass_landed",
-      "@hansvar__",
-      "@aline.trax",
-      "@_das.exe",
-      "@granul.yuku",
-      "@____.maui.____"
+      "@bass_landed"
     ],
     "category": "caz-dogaclama",
     "tags": [
-      "deneysel"
+      "doğaçlama"
     ],
     "date": "2026-12-16",
-    "startTime": "21:30",
+    "startTime": "",
     "entryPolicy": "door-cash",
     "priceLabel": "KAPIDA GİRİŞ",
     "priceAmount": null,
-    "description": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥 _______________________________ 16.12 / Wednesday BASS LANDED - @bass_landed 17.12 / Thursday HANSVAR - @hansvar__ 18.12 / Friday LOW-END EXPERIMENTALISM: A:LINE - @aline.trax DASENFEKT - @_das.exe GRANUL - @granul.yuku MAUI - @____.maui.____ ",
+    "description": "BASS LANDED - @bass_landed 16.12 / Wednesday",
     "undergroundScore": 93,
     "confidence": 62,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
-    "posterTheme": "amber",
+    "posterTheme": "xerox",
     "posterPattern": "waves",
     "source": {
       "platform": "instagram",
@@ -37,7 +32,8 @@
       "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n16.12 / Wednesday\nBASS LANDED - @bass_landed\n\n17.12 / Thursday\nHANSVAR - @hansvar__\n\n18.12 / Friday\nLOW-END EXPERIMENTALISM:\nA:LINE - @aline.trax\nDASENFEKT - @_das.exe\nGRANUL - @granul.yuku\nMAUI - @____.maui.____\nSEMİ - @semidonmez\n\n19.12 / Saturday\nSENEM THE DQ - @senem_the_dq\nTINA & CAGDAS HBO -@nythea__ - @cagdashbo\n\n20.12 / Sunday\nEDDY BLACK - @_eddy.black_\nDJ YASS - @yasinatayilmaz\nYEJADES - @yejades\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
       "extractedSignals": [
         "Sayısal tarih: \"16.12\"",
-        "Kategori: caz-dogaclama (skor 2)"
+        "Kategori: caz-dogaclama (skor 2)",
+        "Haftalık programdan gün bazlı ayrıştırıldı"
       ]
     },
     "isFeatured": true
@@ -52,7 +48,7 @@
       "yeraltı-sahne"
     ],
     "date": "2026-12-16",
-    "startTime": "21:30",
+    "startTime": "",
     "entryPolicy": "door-cash",
     "priceLabel": "KAPIDA GİRİŞ",
     "priceAmount": null,
@@ -87,13 +83,13 @@
       "bağımsız-sahne"
     ],
     "date": "2026-12-17",
-    "startTime": "21:30",
+    "startTime": "20:00",
     "entryPolicy": "door-cash",
     "priceLabel": "KAPIDA GİRİŞ",
     "priceAmount": null,
     "description": "ÇİÇU YEB Tiyatro 17 Aralık 20 00 “İnsanın hiç olmazsa kavga edecek bir kimsesi olmalı, kavga bile birer mutluluk.” 1990, İstanbul. Tophane'de eski bir apartmanın çatı katı. Hayatın gerçekleriyle yüzleşen bir adam ve onun hayatına tanıklık eden bir kadın… Aynı odada, aynı hayatın içinde iki kişi. Ancak yalnızca biri can",
     "undergroundScore": 99,
-    "confidence": 60,
+    "confidence": 78,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
     "posterTheme": "vermilion",
@@ -107,7 +103,46 @@
       "rawCaption": "ÇİÇU\nYEB Tiyatro\n17 Aralık 20 00\n“İnsanın hiç olmazsa kavga edecek bir kimsesi olmalı, kavga bile birer mutluluk.”\n\n1990, İstanbul.\n\nTophane'de eski bir apartmanın çatı katı. Hayatın gerçekleriyle yüzleşen bir adam ve onun hayatına tanıklık eden bir kadın…\n\nAynı odada, aynı hayatın içinde iki kişi. Ancak yalnızca biri canlı.\nPeki, gerçekten hangisi yaşıyor?\n\nBir adamın yalnızlığıyla hesaplaşması, giderek sınırları belirsizleşen bir iddiaya dönüşür. Gerçek ile hayalin, aşk ile saplantının, özgürlük ile tutsaklığın birbirine karıştığı bu odada hiçbir şey göründüğü kadar basit değildir.\n\n24 saat. Bir iddia. Tek kazanan.\n\nPeki, bu iddiayı kim kazanacak?\n\nAziz Nesin'in güçlü kaleminden 1990 İstanbul'una uyarlanan “ÇİÇU”; insanın sevilme, anlaşılma ve bir başkasına ait olma arzusunu trajikomik bir anlatımla sahneye taşırken seyirciyi sıra dışı bir hesaplaşmaya tanıklık etmeye davet ediyor.",
       "extractedSignals": [
         "Tarih eşleşmesi: \"17 aralık\"",
+        "Saat: 20:00",
         "Kategori: bagimsiz-tiyatro (skor 4)"
+      ]
+    }
+  },
+  {
+    "id": "dunia-kadikoy-2026-12-17-hansvar-hansvar",
+    "venueId": "dunia-kadikoy",
+    "title": "HANSVAR - @hansvar__",
+    "subtitle": "17.12 / Thursday",
+    "lineup": [
+      "@hansvar__"
+    ],
+    "category": "caz-dogaclama",
+    "tags": [
+      "doğaçlama"
+    ],
+    "date": "2026-12-17",
+    "startTime": "",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "HANSVAR - @hansvar__ 17.12 / Thursday",
+    "undergroundScore": 93,
+    "confidence": 62,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "cobalt",
+    "posterPattern": "waves",
+    "source": {
+      "platform": "instagram",
+      "handle": "duniakadikoy",
+      "postUrl": "https://www.instagram.com/p/Dg7p9ioiss6/",
+      "shortcode": "Dg7p9ioiss6",
+      "postedAt": "2026-12-14T14:21:22.000Z",
+      "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n16.12 / Wednesday\nBASS LANDED - @bass_landed\n\n17.12 / Thursday\nHANSVAR - @hansvar__\n\n18.12 / Friday\nLOW-END EXPERIMENTALISM:\nA:LINE - @aline.trax\nDASENFEKT - @_das.exe\nGRANUL - @granul.yuku\nMAUI - @____.maui.____\nSEMİ - @semidonmez\n\n19.12 / Saturday\nSENEM THE DQ - @senem_the_dq\nTINA & CAGDAS HBO -@nythea__ - @cagdashbo\n\n20.12 / Sunday\nEDDY BLACK - @_eddy.black_\nDJ YASS - @yasinatayilmaz\nYEJADES - @yejades\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
+      "extractedSignals": [
+        "Sayısal tarih: \"17.12\"",
+        "Kategori: caz-dogaclama (skor 2)",
+        "Haftalık programdan gün bazlı ayrıştırıldı"
       ]
     }
   },
@@ -122,7 +157,7 @@
       "bağımsız-sahne"
     ],
     "date": "2026-12-17",
-    "startTime": "21:30",
+    "startTime": "",
     "entryPolicy": "door-cash",
     "priceLabel": "KAPIDA GİRİŞ",
     "priceAmount": null,
@@ -186,42 +221,6 @@
     }
   },
   {
-    "id": "arkaoda-2026-12-18-18-cuma-arkaoda-sımulatıon-byron",
-    "venueId": "arkaoda",
-    "title": "18.cuma #arkaoda —> SIMULATION // Byron Yeates & Interval",
-    "lineup": [
-      "@jtamul"
-    ],
-    "category": "canli-muzik",
-    "tags": [
-      "yeraltı-sahne"
-    ],
-    "date": "2026-12-18",
-    "startTime": "21:30",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "18.cuma #arkaoda —> SIMULATION // Byron Yeates & Interval Son zamanlardaki etkinlik serileriyle adından söz ettirmeyi başaran Simulation, İstanbul merkezli bir parti kolektifi olarak şehrin kaotik ama bir o kadar da büyüleyici uyumundan ilham alarak farklı mekanlar ve konseptlerde etkinlikler düzenliyor. Simulation, öz",
-    "undergroundScore": 87,
-    "confidence": 53,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "xerox",
-    "posterPattern": "grid",
-    "source": {
-      "platform": "instagram",
-      "handle": "arkaoda",
-      "postUrl": "https://www.instagram.com/p/Dg7XjrwoJs6/",
-      "shortcode": "Dg7XjrwoJs6",
-      "postedAt": "2026-12-14T11:41:45.000Z",
-      "rawCaption": "18.cuma #arkaoda —> SIMULATION // Byron Yeates & Interval\nSon zamanlardaki etkinlik serileriyle adından söz ettirmeyi başaran Simulation, İstanbul merkezli bir parti kolektifi olarak şehrin kaotik ama bir o kadar da büyüleyici uyumundan ilham alarak farklı mekanlar\nve konseptlerde etkinlikler düzenliyor. Simulation, özellikle İstanbul ile bütünleşmiş selector sanatçılarla kurduğu bağ sayesinde, sadece bir parti kolektifi olmanın ötesine geçerek kuruluşundan bu yana kısa sürede kendi kitlesini oluşturmayı başardı.\n\nartwork: @jtamul",
-      "extractedSignals": [
-        "Gün eşleşmesi: \"cuma\"",
-        "Kategori: canli-muzik (skor 3)"
-      ]
-    }
-  },
-  {
     "id": "dunia-kadikoy-2026-12-18-low-end-experimentalism",
     "venueId": "dunia-kadikoy",
     "title": "Low-end Experimentalism",
@@ -267,49 +266,6 @@
     }
   },
   {
-    "id": "minimuzikhol-2026-12-18-reboot-treats-the-floor-like-a-p",
-    "venueId": "minimuzikhol",
-    "title": "Reboot treats the floor like a ping-pong table alongside Fuchs & Cerv…",
-    "subtitle": "Doors open at 23:00.",
-    "lineup": [
-      "@soundslikereboot",
-      "@fuchsonline",
-      "@cervus",
-      "@______baban",
-      "@____fault"
-    ],
-    "category": "elektronik-dj",
-    "tags": [
-      "gece-set"
-    ],
-    "date": "2026-12-18",
-    "startTime": "23:00",
-    "entryPolicy": "free",
-    "priceLabel": "ÜCRETSİZ",
-    "priceAmount": 0,
-    "description": "Reboot treats the floor like a ping-pong table alongside Fuchs & Cervus on Friday, while Fault and Baban pack provisions for a proper overnight expedition on Saturday. No need to rush the first hour or count the last one. Doors open at 23:00. Free entry before midnight. Tickets available at the door only. @soundslikere",
-    "undergroundScore": 90,
-    "confidence": 86,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "acid",
-    "posterPattern": "waves",
-    "source": {
-      "platform": "instagram",
-      "handle": "minimuzikhol",
-      "postUrl": "https://www.instagram.com/p/Dg-LLOriQKa/",
-      "shortcode": "Dg-LLOriQKa",
-      "postedAt": "2026-12-15T13:50:41.000Z",
-      "rawCaption": "Reboot treats the floor like a ping-pong table alongside Fuchs & Cervus on Friday, while Fault and Baban pack provisions for a proper overnight expedition on Saturday. No need to rush the first hour or count the last one.\n\nDoors open at 23:00. \nFree entry before midnight. \nTickets available at the door only.\n\n@soundslikereboot\n@fuchsonline \n@cervus\n@______baban \n@____fault \n\n#MiniMuzikhol #MM18",
-      "extractedSignals": [
-        "Gün eşleşmesi: \"friday\"",
-        "Saat: 23:00",
-        "Giriş: Ücretsiz / Serbest",
-        "Kategori: elektronik-dj (skor 3)"
-      ]
-    }
-  },
-  {
     "id": "minimuzikhol-2026-12-18-reboot-takes-the-booth-for-the-f",
     "venueId": "minimuzikhol",
     "title": "Reboot takes the booth for the first time at MiniMuzikhol.",
@@ -320,6 +276,7 @@
       "gece-set"
     ],
     "date": "2026-12-18",
+    "doorsTime": "23:00",
     "startTime": "23:00",
     "entryPolicy": "free",
     "priceLabel": "ÜCRETSİZ",
@@ -340,9 +297,86 @@
       "rawCaption": "Reboot takes the booth for the first time at MiniMuzikhol. \n\n18 December, Friday\n\nDoors open at 23:00. \nFree entry before midnight. \nTickets available at the door only.\n\n#MiniMuzikhol #MM18",
       "extractedSignals": [
         "Tarih eşleşmesi: \"18 december\"",
+        "Kapı açılış: 23:00",
         "Saat: 23:00",
         "Giriş: Ücretsiz / Serbest",
         "Kategori: elektronik-dj (skor 3)"
+      ]
+    }
+  },
+  {
+    "id": "arkaoda-2026-12-18-18-cuma-arkaoda-sımulatıon-byron",
+    "venueId": "arkaoda",
+    "title": "18.cuma #arkaoda —> SIMULATION // Byron Yeates & Interval",
+    "lineup": [
+      "@jtamul"
+    ],
+    "category": "canli-muzik",
+    "tags": [
+      "yeraltı-sahne"
+    ],
+    "date": "2026-12-18",
+    "startTime": "",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "18.cuma #arkaoda —> SIMULATION // Byron Yeates & Interval Son zamanlardaki etkinlik serileriyle adından söz ettirmeyi başaran Simulation, İstanbul merkezli bir parti kolektifi olarak şehrin kaotik ama bir o kadar da büyüleyici uyumundan ilham alarak farklı mekanlar ve konseptlerde etkinlikler düzenliyor. Simulation, öz",
+    "undergroundScore": 87,
+    "confidence": 63,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "xerox",
+    "posterPattern": "grid",
+    "source": {
+      "platform": "instagram",
+      "handle": "arkaoda",
+      "postUrl": "https://www.instagram.com/p/Dg7XjrwoJs6/",
+      "shortcode": "Dg7XjrwoJs6",
+      "postedAt": "2026-12-14T11:41:45.000Z",
+      "rawCaption": "18.cuma #arkaoda —> SIMULATION // Byron Yeates & Interval\nSon zamanlardaki etkinlik serileriyle adından söz ettirmeyi başaran Simulation, İstanbul merkezli bir parti kolektifi olarak şehrin kaotik ama bir o kadar da büyüleyici uyumundan ilham alarak farklı mekanlar\nve konseptlerde etkinlikler düzenliyor. Simulation, özellikle İstanbul ile bütünleşmiş selector sanatçılarla kurduğu bağ sayesinde, sadece bir parti kolektifi olmanın ötesine geçerek kuruluşundan bu yana kısa sürede kendi kitlesini oluşturmayı başardı.\n\nartwork: @jtamul",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"18.cuma\"",
+        "Kategori: canli-muzik (skor 3)"
+      ]
+    }
+  },
+  {
+    "id": "dunia-kadikoy-2026-12-19-senem-the-dq-senem-the-dq",
+    "venueId": "dunia-kadikoy",
+    "title": "SENEM THE DQ - @senem_the_dq",
+    "subtitle": "TINA & CAGDAS HBO -@nythea__ - @cagdashbo",
+    "lineup": [
+      "@senem_the_dq",
+      "@nythea__",
+      "@cagdashbo"
+    ],
+    "category": "caz-dogaclama",
+    "tags": [
+      "doğaçlama"
+    ],
+    "date": "2026-12-19",
+    "startTime": "",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "SENEM THE DQ - @senem_the_dq TINA & CAGDAS HBO -@nythea__ - @cagdashbo 19.12 / Saturday",
+    "undergroundScore": 93,
+    "confidence": 62,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "xerox",
+    "posterPattern": "grid",
+    "source": {
+      "platform": "instagram",
+      "handle": "duniakadikoy",
+      "postUrl": "https://www.instagram.com/p/Dg7p9ioiss6/",
+      "shortcode": "Dg7p9ioiss6",
+      "postedAt": "2026-12-14T14:21:22.000Z",
+      "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n16.12 / Wednesday\nBASS LANDED - @bass_landed\n\n17.12 / Thursday\nHANSVAR - @hansvar__\n\n18.12 / Friday\nLOW-END EXPERIMENTALISM:\nA:LINE - @aline.trax\nDASENFEKT - @_das.exe\nGRANUL - @granul.yuku\nMAUI - @____.maui.____\nSEMİ - @semidonmez\n\n19.12 / Saturday\nSENEM THE DQ - @senem_the_dq\nTINA & CAGDAS HBO -@nythea__ - @cagdashbo\n\n20.12 / Sunday\nEDDY BLACK - @_eddy.black_\nDJ YASS - @yasinatayilmaz\nYEJADES - @yejades\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
+      "extractedSignals": [
+        "Sayısal tarih: \"19.12\"",
+        "Kategori: caz-dogaclama (skor 2)",
+        "Haftalık programdan gün bazlı ayrıştırıldı"
       ]
     }
   },
@@ -383,6 +417,46 @@
     }
   },
   {
+    "id": "dunia-kadikoy-2026-12-20-eddy-black-eddy-black",
+    "venueId": "dunia-kadikoy",
+    "title": "EDDY BLACK - @_eddy.black_",
+    "subtitle": "DJ YASS - @yasinatayilmaz",
+    "lineup": [
+      "@_eddy.black_",
+      "@yasinatayilmaz",
+      "@yejades"
+    ],
+    "category": "caz-dogaclama",
+    "tags": [
+      "doğaçlama"
+    ],
+    "date": "2026-12-20",
+    "startTime": "",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "EDDY BLACK - @_eddy.black_ DJ YASS - @yasinatayilmaz YEJADES - @yejades 20.12 / Sunday",
+    "undergroundScore": 93,
+    "confidence": 62,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "xerox",
+    "posterPattern": "grid",
+    "source": {
+      "platform": "instagram",
+      "handle": "duniakadikoy",
+      "postUrl": "https://www.instagram.com/p/Dg7p9ioiss6/",
+      "shortcode": "Dg7p9ioiss6",
+      "postedAt": "2026-12-14T14:21:22.000Z",
+      "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n16.12 / Wednesday\nBASS LANDED - @bass_landed\n\n17.12 / Thursday\nHANSVAR - @hansvar__\n\n18.12 / Friday\nLOW-END EXPERIMENTALISM:\nA:LINE - @aline.trax\nDASENFEKT - @_das.exe\nGRANUL - @granul.yuku\nMAUI - @____.maui.____\nSEMİ - @semidonmez\n\n19.12 / Saturday\nSENEM THE DQ - @senem_the_dq\nTINA & CAGDAS HBO -@nythea__ - @cagdashbo\n\n20.12 / Sunday\nEDDY BLACK - @_eddy.black_\nDJ YASS - @yasinatayilmaz\nYEJADES - @yejades\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
+      "extractedSignals": [
+        "Sayısal tarih: \"20.12\"",
+        "Kategori: caz-dogaclama (skor 2)",
+        "Haftalık programdan gün bazlı ayrıştırıldı"
+      ]
+    }
+  },
+  {
     "id": "tavern-cihangir-2026-12-22-most-cocktail-bars-announce-them",
     "venueId": "tavern-cihangir",
     "title": "Most cocktail bars announce themselves with the sound of ice hitting…",
@@ -394,7 +468,7 @@
       "plak-set"
     ],
     "date": "2026-12-22",
-    "startTime": "21:30",
+    "startTime": "",
     "entryPolicy": "door-cash",
     "priceLabel": "KAPIDA GİRİŞ",
     "priceAmount": null,
@@ -430,7 +504,7 @@
       "diy-kültür"
     ],
     "date": "2026-12-25",
-    "startTime": "21:30",
+    "startTime": "",
     "entryPolicy": "door-cash",
     "priceLabel": "KAPIDA GİRİŞ",
     "priceAmount": null,
@@ -506,13 +580,14 @@
       "techno"
     ],
     "date": "2026-12-29",
-    "startTime": "21:30",
+    "startTime": "21:00",
+    "endTime": "03:00",
     "entryPolicy": "door-cash",
     "priceLabel": "KAPIDA GİRİŞ",
     "priceAmount": null,
     "description": "•WELCOME TO FREAKSHOW BASS&TECHNO&GARAGE&DNB&MORE FREAKS OF THE NIGHT: DJ FARK ETMEZ 🎃 @ygtozlu PERRY 🧚 @periolcer ATEŞ 🔥 @atesercnn PUBLIC RESPOND 🧟‍♂️ @vupusvupus COMMIXTUS 🧌 @tuna__guven 29/12 @ŞAHİKA 9PM TILL 3AM SEE YOU THERE",
     "undergroundScore": 87,
-    "confidence": 62,
+    "confidence": 80,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
     "posterTheme": "invert",
@@ -526,6 +601,7 @@
       "rawCaption": "•WELCOME TO FREAKSHOW \nBASS&TECHNO&GARAGE&DNB&MORE\nFREAKS OF THE NIGHT:\nDJ FARK ETMEZ 🎃 @ygtozlu\nPERRY 🧚 @periolcer\nATEŞ 🔥 @atesercnn\nPUBLIC RESPOND 🧟‍♂️ @vupusvupus\nCOMMIXTUS 🧌 @tuna__guven\n\n29/12 @ŞAHİKA\n9PM TILL 3AM\nSEE YOU THERE",
       "extractedSignals": [
         "Sayısal tarih: \"29/12\"",
+        "Saat aralığı: 21:00–03:00",
         "Kategori: canli-muzik (skor 5)"
       ]
     }
@@ -542,7 +618,7 @@
       "gece-set"
     ],
     "date": "2026-12-31",
-    "startTime": "21:30",
+    "startTime": "",
     "entryPolicy": "door-cash",
     "priceLabel": "KAPIDA GİRİŞ",
     "priceAmount": null,

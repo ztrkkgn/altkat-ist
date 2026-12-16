@@ -193,20 +193,28 @@ export function selectStandoutEvents(
 
   return picked.sort((a, b) => {
     const d = a.event.date.localeCompare(b.event.date);
-    return d !== 0 ? d : a.event.startTime.localeCompare(b.event.startTime);
+    return d !== 0
+      ? d
+      : (a.event.startTime || '99:99').localeCompare(b.event.startTime || '99:99');
   });
 }
 
 function formatCompactEventLine(item: RankedEvent, includeDate: boolean): string {
   const { event, venue } = item;
   const d = formatShortPosterDate(event.date);
-  const when = includeDate ? `${d.dayNum} ${d.monthShort} ${event.startTime}` : event.startTime;
+  const when = includeDate
+    ? event.startTime
+      ? `${d.dayNum} ${d.monthShort} ${event.startTime}`
+      : `${d.dayNum} ${d.monthShort}`
+    : event.startTime || `${d.dayNum} ${d.monthShort}`;
   const title = truncateTitle(event.title, 34);
   const price = event.priceLabel
     .replace('KAPIDA ', '')
     .replace('GİŞE ', '')
     .replace('DM LİSTE / ', 'DM ');
-  return `▪ ${when} · ${title} @ ${venue.name} (${price})`;
+  return price && price !== 'GİRİŞ'
+    ? `▪ ${when} · ${title} @ ${venue.name} (${price})`
+    : `▪ ${when} · ${title} @ ${venue.name}`;
 }
 
 function fitLinesWithinLimit(

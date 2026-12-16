@@ -207,7 +207,7 @@ export const RisoPoster: React.FC<RisoPosterProps> = ({
           <span>
             {dateParts.monthShort} · {dateParts.weekdayShort}
           </span>
-          <span className="opacity-70">/ {event.startTime}</span>
+          {event.startTime && <span className="opacity-70">/ {event.startTime}</span>}
         </div>
 
         <div className="flex flex-col items-end gap-1">
