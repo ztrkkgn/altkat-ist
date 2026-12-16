@@ -1,5 +1,5 @@
 {
-  "lastUpdatedAt": "2026-12-16T10:05:36.585Z",
+  "lastUpdatedAt": "2026-12-16T17:54:30.555Z",
   "postedEventIds": [
     "the-wall-kadikoy-2026-12-12-dıy-punk-hardcore-gecesi-paslı-ç",
     "kumbaraci50-2026-12-12-camdaki-pas-tek-perde-bağımsız-t",
@@ -22,9 +22,19 @@
     "bova-sahne-2026-12-18-pazartesi-açık-caz-jam-sessıon",
     "kadikoy-boa-2026-12-19-son-vapur-kaçtı-yeni-metin-bağım",
     "arkaoda-2026-12-19-salı-plak-kulübü-anadolu-saykode",
-    "kadikoy-emek-2026-12-21-betonun-altındaki-bahçe-konuk-to"
+    "kadikoy-emek-2026-12-21-betonun-altındaki-bahçe-konuk-to",
+    "editorial-2027-yilbasi-rehberi-v1"
   ],
   "history": [
+    {
+      "tweetId": "2133259481043611822",
+      "postedAt": "2026-12-16T17:54:30.555Z",
+      "mode": "editorial",
+      "eventIds": [
+        "editorial-2027-yilbasi-rehberi-v1"
+      ],
+      "textPreview": "31 Aralık'ta 8.000₺'lik otel galasına ya da kurumsal menüye sıkışmak istemeyenler için:\n\nANA AKIM DIŞI 2027 YILBAŞI İSTA"
+    },
     {
       "tweetId": "2133141482408435867",
       "postedAt": "2026-12-16T10:05:36.585Z",
