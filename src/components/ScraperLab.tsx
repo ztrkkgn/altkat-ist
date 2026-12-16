@@ -1,12 +1,15 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
   Activity,
   AlertTriangle,
+  AtSign,
   Check,
   CheckCircle2,
   Copy,
   Cpu,
+  Download,
   ExternalLink,
+  Image as ImageIcon,
   Plus,
   Radio,
   Send,
@@ -22,6 +25,10 @@ import {
   selectStandoutEvents,
   type DigestMode,
 } from '../lib/tweetDigest.ts';
+import {
+  exportDigestSummaryPng,
+  generateDigestSummaryDataUrl,
+} from '../lib/risographExport.ts';
 import { RisoPoster } from './RisoPoster.tsx';
 
 interface ScraperLabProps {
@@ -80,7 +87,10 @@ export const ScraperLab: React.FC<ScraperLabProps> = ({
   const [captionInput, setCaptionInput] = useState<string>(SAMPLE_CAPTIONS[0].caption);
   const [publishedFlash, setPublishedFlash] = useState<string | null>(null);
   const [digestMode, setDigestMode] = useState<DigestMode>('weekly');
+  const [tagVenueXHandles, setTagVenueXHandles] = useState(true);
   const [copiedTweetIdx, setCopiedTweetIdx] = useState<number | null>(null);
+  const [posterPreviewUrl, setPosterPreviewUrl] = useState<string | null>(null);
+  const [exportingDigestPng, setExportingDigestPng] = useState(false);
 
   const selectedVenue =
     venues.find((v) => v.id === selectedVenueId) ?? venues[0];
@@ -94,8 +104,32 @@ export const ScraperLab: React.FC<ScraperLabProps> = ({
     return composeDigestThread(ranked, {
       mode: digestMode,
       asThread: digestMode === 'weekly',
+      tagVenueXHandles,
     });
-  }, [digestMode, events, todayIso, venues]);
+  }, [digestMode, events, tagVenueXHandles, todayIso, venues]);
+
+  useEffect(() => {
+    let active = true;
+    generateDigestSummaryDataUrl(liveDigest, venues)
+      .then((url) => {
+        if (active) setPosterPreviewUrl(url);
+      })
+      .catch(() => {
+        if (active) setPosterPreviewUrl(null);
+      });
+    return () => {
+      active = false;
+    };
+  }, [liveDigest, venues]);
+
+  const handleDownloadDigestPng = async () => {
+    setExportingDigestPng(true);
+    try {
+      await exportDigestSummaryPng(liveDigest, venues);
+    } finally {
+      setExportingDigestPng(false);
+    }
+  };
 
   const handleCopyTweet = async (text: string, idx: number) => {
     await navigator.clipboard.writeText(text);
@@ -356,7 +390,7 @@ export const ScraperLab: React.FC<ScraperLabProps> = ({
             <Send className="h-4 w-4 text-[var(--accent-acid)]" />
             X (@ALTKATIST) OTOMATİK DUYURU BOTU · PER 17:00 &amp; CUM 17:00 TRT
           </div>
-          <div className="flex flex-wrap gap-1.5 font-mono-tech text-[11px]">
+          <div className="flex flex-wrap items-center gap-1.5 font-mono-tech text-[11px]">
             {(
               [
                 ['weekly', 'HAFTALIK THREAD (PER)'],
@@ -376,11 +410,33 @@ export const ScraperLab: React.FC<ScraperLabProps> = ({
                 {label}
               </button>
             ))}
+            <button
+              type="button"
+              onClick={() => setTagVenueXHandles((v) => !v)}
+              title="Doğrulanmış X hesabı olan mekanları manuel paylaşımda etiketle"
+              className={`inline-flex cursor-pointer items-center gap-1 border px-2.5 py-1 font-bold uppercase transition ${
+                tagVenueXHandles
+                  ? 'border-[var(--accent-acid)] bg-[var(--accent-acid)] text-[#0A0A09]'
+                  : 'border-[var(--border-strong)] bg-[var(--bg)] text-[var(--ink-muted)] hover:text-[var(--ink)]'
+              }`}
+            >
+              <AtSign className="h-3 w-3" />
+              MEKAN X ETİKETİ
+            </button>
+            <button
+              type="button"
+              onClick={handleDownloadDigestPng}
+              disabled={exportingDigestPng}
+              className="inline-flex cursor-pointer items-center gap-1.5 border border-[var(--paper)] bg-[var(--paper)] px-2.5 py-1 font-bold text-[var(--paper-ink)] uppercase transition hover:border-[var(--accent-acid)] hover:bg-[var(--accent-acid)] hover:text-[#0A0A09] disabled:opacity-60"
+            >
+              <Download className="h-3 w-3" />
+              {exportingDigestPng ? 'PNG HAZIRLANIYOR...' : 'AFİŞ PNG İNDİR (1080×1350)'}
+            </button>
           </div>
         </div>
 
         <div className="grid grid-cols-1 gap-5 p-5 lg:grid-cols-12">
-          <div className="space-y-3 lg:col-span-8">
+          <div className="space-y-3 lg:col-span-7">
             {liveDigest.tweets.map((tw) => (
               <div
                 key={tw.index}
@@ -421,20 +477,42 @@ export const ScraperLab: React.FC<ScraperLabProps> = ({
             ))}
           </div>
 
-          <div className="space-y-3 border border-[var(--border)] bg-[var(--bg-elevated)] p-4 font-mono-tech text-xs lg:col-span-4">
-            <div className="font-bold tracking-wider text-[var(--accent-red)] uppercase">
-              OTOMATİK PAYLAŞIM TAKVİMİ
+          <div className="space-y-4 border border-[var(--border)] bg-[var(--bg-elevated)] p-4 font-mono-tech text-xs lg:col-span-5">
+            <div className="flex items-center justify-between gap-2">
+              <div className="flex items-center gap-1.5 font-bold tracking-wider text-[var(--accent-acid)] uppercase">
+                <ImageIcon className="h-3.5 w-3.5" />
+                BOOKMARK AFİŞİ (1080×1350 PNG)
+              </div>
+              <button
+                type="button"
+                onClick={handleDownloadDigestPng}
+                disabled={exportingDigestPng}
+                className="inline-flex cursor-pointer items-center gap-1 border border-[var(--accent-acid)] bg-[var(--accent-acid)] px-2 py-1 text-[10px] font-bold text-[#0A0A09] uppercase transition hover:opacity-90 disabled:opacity-60"
+              >
+                <Download className="h-3 w-3" />
+                İNDİR
+              </button>
             </div>
+            {posterPreviewUrl && (
+              <div className="overflow-hidden border-2 border-[var(--border-strong)] bg-[#0A0A09]">
+                <img
+                  src={posterPreviewUrl}
+                  alt="ALTKAT Risograph haftalık X özet afişi önizlemesi"
+                  className="block h-auto w-full"
+                />
+              </div>
+            )}
             <p className="text-[11px] leading-relaxed text-[var(--ink-muted)]">
-              <code className="text-[var(--ink)]">.github/workflows/weekly-tweet-digest.yml</code>{' '}
-              dosyası her hafta belirlenen saatlerde güncel etkinlikleri çeker, Anadolu &amp; Avrupa
-              dengeli en dikkat çekici sahneleri seçer ve <strong className="text-[var(--ink)]">@AltKatIst</strong>{' '}
-              hesabından otomatik paylaşır.
+              API medya/link maliyeti ($0) çıkarmadan X&apos;te yüksek kaydetme (bookmark) almak için
+              bu Risograph afişi indirip ilk tweet&apos;e manuel ekleyebilirsin.
             </p>
             <div className="space-y-1.5 border-t border-[var(--border)] pt-3 text-[11px]">
+              <div className="font-bold tracking-wider text-[var(--accent-red)] uppercase">
+                OTOMATİK BOT TAKVİMİ
+              </div>
               <div>
                 <span className="text-[var(--accent-acid)]">●</span>{' '}
-                <strong>Perşembe 17:00 TRT</strong> — Haftalık seçki thread (linksiz, düşük API ücreti)
+                <strong>Perşembe 17:00 TRT</strong> — Haftalık seçki thread (linksiz)
               </div>
               <div>
                 <span className="text-[var(--accent-red)]">●</span>{' '}
@@ -443,12 +521,6 @@ export const ScraperLab: React.FC<ScraperLabProps> = ({
               <div>
                 <span className="text-[var(--ink-muted)]">●</span> Bütçe &amp; veri koruması: Yalnızca canlı veri + max 10 paylaşım/ay
               </div>
-            </div>
-            <div className="border-t border-[var(--border)] pt-3 text-[11px] text-[var(--ink-muted)]">
-              <div className="font-bold text-[var(--ink)]">AKTİF OAUTH 2.0 GITHUB SECRETS:</div>
-              <pre className="mt-1.5 overflow-x-auto bg-[var(--bg)] p-2 text-[10px] text-[var(--accent-acid)]">
-                X_CLIENT_ID{'\n'}X_CLIENT_SECRET{'\n'}X_TOKEN_ENCRYPTION_KEY
-              </pre>
             </div>
           </div>
         </div>

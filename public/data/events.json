@@ -1,15 +1,15 @@
 [
   {
-    "id": "dunia-kadikoy-2026-12-16-bass-landed-bass-landed",
+    "id": "dunia-kadikoy-2026-12-16-bass-landed",
     "venueId": "dunia-kadikoy",
-    "title": "BASS LANDED - @bass_landed",
+    "title": "BASS LANDED",
     "subtitle": "16.12 / Wednesday",
     "lineup": [
       "@bass_landed"
     ],
-    "category": "caz-dogaclama",
+    "category": "elektronik-dj",
     "tags": [
-      "doğaçlama"
+      "gece-set"
     ],
     "date": "2026-12-16",
     "startTime": "",
@@ -21,8 +21,8 @@
     "confidence": 62,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
-    "posterTheme": "xerox",
-    "posterPattern": "waves",
+    "posterTheme": "acid",
+    "posterPattern": "crosshair",
     "source": {
       "platform": "instagram",
       "handle": "duniakadikoy",
@@ -32,16 +32,16 @@
       "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n16.12 / Wednesday\nBASS LANDED - @bass_landed\n\n17.12 / Thursday\nHANSVAR - @hansvar__\n\n18.12 / Friday\nLOW-END EXPERIMENTALISM:\nA:LINE - @aline.trax\nDASENFEKT - @_das.exe\nGRANUL - @granul.yuku\nMAUI - @____.maui.____\nSEMİ - @semidonmez\n\n19.12 / Saturday\nSENEM THE DQ - @senem_the_dq\nTINA & CAGDAS HBO -@nythea__ - @cagdashbo\n\n20.12 / Sunday\nEDDY BLACK - @_eddy.black_\nDJ YASS - @yasinatayilmaz\nYEJADES - @yejades\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
       "extractedSignals": [
         "Sayısal tarih: \"16.12\"",
-        "Kategori: caz-dogaclama (skor 2)",
+        "Kategori: elektronik-dj (skor 4)",
         "Haftalık programdan gün bazlı ayrıştırıldı"
       ]
     },
     "isFeatured": true
   },
   {
-    "id": "arkaoda-2026-12-16-bugün-arkaoda-yasemin-arın-konse",
+    "id": "arkaoda-2026-12-16-yasemin-arın-konser-serpico",
     "venueId": "arkaoda",
-    "title": "bugün #arkaoda —> Yasemin Arın (Konser) & Serpico",
+    "title": "Yasemin Arın (Konser) & Serpico",
     "lineup": [],
     "category": "canli-muzik",
     "tags": [
@@ -57,7 +57,7 @@
     "confidence": 60,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
-    "posterTheme": "xerox",
+    "posterTheme": "invert",
     "posterPattern": "crosshair",
     "source": {
       "platform": "instagram",
@@ -70,7 +70,8 @@
         "Tarih eşleşmesi: \"16 aralık\"",
         "Kategori: canli-muzik (skor 6)"
       ]
-    }
+    },
+    "isFeatured": true
   },
   {
     "id": "asmalisahne-2026-12-17-çiçu",
@@ -109,16 +110,16 @@
     }
   },
   {
-    "id": "dunia-kadikoy-2026-12-17-hansvar-hansvar",
+    "id": "dunia-kadikoy-2026-12-17-hansvar",
     "venueId": "dunia-kadikoy",
-    "title": "HANSVAR - @hansvar__",
+    "title": "HANSVAR",
     "subtitle": "17.12 / Thursday",
     "lineup": [
       "@hansvar__"
     ],
-    "category": "caz-dogaclama",
+    "category": "elektronik-dj",
     "tags": [
-      "doğaçlama"
+      "gece-set"
     ],
     "date": "2026-12-17",
     "startTime": "",
@@ -131,7 +132,7 @@
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
     "posterTheme": "cobalt",
-    "posterPattern": "waves",
+    "posterPattern": "diagonal",
     "source": {
       "platform": "instagram",
       "handle": "duniakadikoy",
@@ -141,15 +142,15 @@
       "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n16.12 / Wednesday\nBASS LANDED - @bass_landed\n\n17.12 / Thursday\nHANSVAR - @hansvar__\n\n18.12 / Friday\nLOW-END EXPERIMENTALISM:\nA:LINE - @aline.trax\nDASENFEKT - @_das.exe\nGRANUL - @granul.yuku\nMAUI - @____.maui.____\nSEMİ - @semidonmez\n\n19.12 / Saturday\nSENEM THE DQ - @senem_the_dq\nTINA & CAGDAS HBO -@nythea__ - @cagdashbo\n\n20.12 / Sunday\nEDDY BLACK - @_eddy.black_\nDJ YASS - @yasinatayilmaz\nYEJADES - @yejades\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
       "extractedSignals": [
         "Sayısal tarih: \"17.12\"",
-        "Kategori: caz-dogaclama (skor 2)",
+        "Kategori: elektronik-dj (skor 6)",
         "Haftalık programdan gün bazlı ayrıştırıldı"
       ]
     }
   },
   {
-    "id": "kumbaraci50-2026-12-17-bu-benim-çantam-bu-benim-17-aral",
+    "id": "kumbaraci50-2026-12-17-bu-benim-çantam-bu-benim",
     "venueId": "kumbaraci50",
-    "title": "Bu Benim Çantam, Bu Benim 17 Aralık’da ilk kez Kumbaracı50’de👜👜👜",
+    "title": "Bu Benim Çantam, Bu Benim",
     "subtitle": "Yazan/ Yöneten: Tunç Şahin",
     "lineup": [],
     "category": "bagimsiz-tiyatro",
@@ -167,7 +168,7 @@
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
     "posterTheme": "amber",
-    "posterPattern": "halftone",
+    "posterPattern": "stripes",
     "source": {
       "platform": "instagram",
       "handle": "kumbaraci50",
@@ -177,18 +178,15 @@
       "rawCaption": "Bu Benim Çantam, Bu Benim 17 Aralık’da ilk kez Kumbaracı50’de👜👜👜\n\nYazan/ Yöneten: Tunç Şahin \nOyuncu: Ayça Bildik",
       "extractedSignals": [
         "Tarih eşleşmesi: \"17 aralık\"",
-        "Kategori: bagimsiz-tiyatro (skor 5)"
+        "Kategori: bagimsiz-tiyatro (skor 2)"
       ]
     }
   },
   {
-    "id": "noh-extended-2026-12-18-noh-extended-hıfı-glvre-18th-dec",
+    "id": "noh-extended-2026-12-18-hıfı-glvre",
     "venueId": "noh-extended",
-    "title": "— NOH EXTENDED — HIFI — GLVRE — 18TH DECEMBER — 01.00 - 04.00 —",
-    "lineup": [
-      "unconventional sounds",
-      "her sets weave together dark sonic layers"
-    ],
+    "title": "HIFI — GLVRE",
+    "lineup": [],
     "category": "elektronik-dj",
     "tags": [
       "techno"
@@ -201,11 +199,11 @@
     "priceAmount": null,
     "description": "— NOH EXTENDED — HIFI — GLVRE — 18TH DECEMBER — 01.00 - 04.00 — — GLVRE is an Istanbul-based dj and producer navigating the darker corners of electronic music. Rooted in electro, her sonic language draws from acid lines, industrial textures and raw, machine-driven rhythms. She creates intense atmospheres that blur the ",
     "undergroundScore": 87,
-    "confidence": 83,
+    "confidence": 78,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
     "posterTheme": "acid",
-    "posterPattern": "crosshair",
+    "posterPattern": "halftone",
     "source": {
       "platform": "instagram",
       "handle": "nohextended",
@@ -216,7 +214,7 @@
       "extractedSignals": [
         "Tarih eşleşmesi: \"18th december\"",
         "Saat aralığı: 01:00–04:00",
-        "Kategori: elektronik-dj (skor 8)"
+        "Kategori: elektronik-dj (skor 12)"
       ]
     }
   },
@@ -230,10 +228,9 @@
       "@ayigalip",
       "@granul.yuku",
       "@____.maui.____",
-      "@semidonmez",
-      "@helo13e7"
+      "@semidonmez"
     ],
-    "category": "caz-dogaclama",
+    "category": "elektronik-dj",
     "tags": [
       "deneysel"
     ],
@@ -248,7 +245,7 @@
     "confidence": 98,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
-    "posterTheme": "xerox",
+    "posterTheme": "vermilion",
     "posterPattern": "stripes",
     "source": {
       "platform": "instagram",
@@ -261,14 +258,14 @@
         "Tarih eşleşmesi: \"18 december\"",
         "Saat aralığı: 22:00–04:00",
         "Giriş ücreti: 400₺",
-        "Kategori: caz-dogaclama (skor 2)"
+        "Kategori: elektronik-dj (skor 6)"
       ]
     }
   },
   {
-    "id": "minimuzikhol-2026-12-18-reboot-takes-the-booth-for-the-f",
+    "id": "minimuzikhol-2026-12-18-reboot-dj-set",
     "venueId": "minimuzikhol",
-    "title": "Reboot takes the booth for the first time at MiniMuzikhol.",
+    "title": "Reboot (DJ Set)",
     "subtitle": "18 December, Friday",
     "lineup": [],
     "category": "elektronik-dj",
@@ -278,16 +275,16 @@
     "date": "2026-12-18",
     "doorsTime": "23:00",
     "startTime": "23:00",
-    "entryPolicy": "free",
-    "priceLabel": "ÜCRETSİZ",
-    "priceAmount": 0,
+    "entryPolicy": "door-cash",
+    "priceLabel": "00:00 ÖNCESİ ÜCRETSİZ",
+    "priceAmount": null,
     "description": "Reboot takes the booth for the first time at MiniMuzikhol. 18 December, Friday Doors open at 23:00. Free entry before midnight. Tickets available at the door only.",
-    "undergroundScore": 90,
+    "undergroundScore": 87,
     "confidence": 93,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
-    "posterTheme": "acid",
-    "posterPattern": "diagonal",
+    "posterTheme": "cobalt",
+    "posterPattern": "halftone",
     "source": {
       "platform": "instagram",
       "handle": "minimuzikhol",
@@ -299,21 +296,19 @@
         "Tarih eşleşmesi: \"18 december\"",
         "Kapı açılış: 23:00",
         "Saat: 23:00",
-        "Giriş: Ücretsiz / Serbest",
-        "Kategori: elektronik-dj (skor 3)"
+        "Giriş: 00:00 öncesi ücretsiz (sonrası kapıda)",
+        "Kategori: elektronik-dj (skor 6)"
       ]
     }
   },
   {
-    "id": "arkaoda-2026-12-18-18-cuma-arkaoda-sımulatıon-byron",
+    "id": "arkaoda-2026-12-18-sımulatıon-byron-yeates-ınterval",
     "venueId": "arkaoda",
-    "title": "18.cuma #arkaoda —> SIMULATION // Byron Yeates & Interval",
-    "lineup": [
-      "@jtamul"
-    ],
-    "category": "canli-muzik",
+    "title": "SIMULATION // Byron Yeates & Interval",
+    "lineup": [],
+    "category": "elektronik-dj",
     "tags": [
-      "yeraltı-sahne"
+      "gece-set"
     ],
     "date": "2026-12-18",
     "startTime": "",
@@ -322,10 +317,10 @@
     "priceAmount": null,
     "description": "18.cuma #arkaoda —> SIMULATION // Byron Yeates & Interval Son zamanlardaki etkinlik serileriyle adından söz ettirmeyi başaran Simulation, İstanbul merkezli bir parti kolektifi olarak şehrin kaotik ama bir o kadar da büyüleyici uyumundan ilham alarak farklı mekanlar ve konseptlerde etkinlikler düzenliyor. Simulation, öz",
     "undergroundScore": 87,
-    "confidence": 63,
+    "confidence": 58,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
-    "posterTheme": "xerox",
+    "posterTheme": "acid",
     "posterPattern": "grid",
     "source": {
       "platform": "instagram",
@@ -336,23 +331,22 @@
       "rawCaption": "18.cuma #arkaoda —> SIMULATION // Byron Yeates & Interval\nSon zamanlardaki etkinlik serileriyle adından söz ettirmeyi başaran Simulation, İstanbul merkezli bir parti kolektifi olarak şehrin kaotik ama bir o kadar da büyüleyici uyumundan ilham alarak farklı mekanlar\nve konseptlerde etkinlikler düzenliyor. Simulation, özellikle İstanbul ile bütünleşmiş selector sanatçılarla kurduğu bağ sayesinde, sadece bir parti kolektifi olmanın ötesine geçerek kuruluşundan bu yana kısa sürede kendi kitlesini oluşturmayı başardı.\n\nartwork: @jtamul",
       "extractedSignals": [
         "Tarih eşleşmesi: \"18.cuma\"",
-        "Kategori: canli-muzik (skor 3)"
+        "Kategori: elektronik-dj (skor 8)"
       ]
     }
   },
   {
-    "id": "dunia-kadikoy-2026-12-19-senem-the-dq-senem-the-dq",
+    "id": "dunia-kadikoy-2026-12-19-senem-the-dq",
     "venueId": "dunia-kadikoy",
-    "title": "SENEM THE DQ - @senem_the_dq",
+    "title": "SENEM THE DQ",
     "subtitle": "TINA & CAGDAS HBO -@nythea__ - @cagdashbo",
     "lineup": [
       "@senem_the_dq",
-      "@nythea__",
       "@cagdashbo"
     ],
-    "category": "caz-dogaclama",
+    "category": "elektronik-dj",
     "tags": [
-      "doğaçlama"
+      "gece-set"
     ],
     "date": "2026-12-19",
     "startTime": "",
@@ -364,8 +358,8 @@
     "confidence": 62,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
-    "posterTheme": "xerox",
-    "posterPattern": "grid",
+    "posterTheme": "vermilion",
+    "posterPattern": "diagonal",
     "source": {
       "platform": "instagram",
       "handle": "duniakadikoy",
@@ -375,19 +369,19 @@
       "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n16.12 / Wednesday\nBASS LANDED - @bass_landed\n\n17.12 / Thursday\nHANSVAR - @hansvar__\n\n18.12 / Friday\nLOW-END EXPERIMENTALISM:\nA:LINE - @aline.trax\nDASENFEKT - @_das.exe\nGRANUL - @granul.yuku\nMAUI - @____.maui.____\nSEMİ - @semidonmez\n\n19.12 / Saturday\nSENEM THE DQ - @senem_the_dq\nTINA & CAGDAS HBO -@nythea__ - @cagdashbo\n\n20.12 / Sunday\nEDDY BLACK - @_eddy.black_\nDJ YASS - @yasinatayilmaz\nYEJADES - @yejades\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
       "extractedSignals": [
         "Sayısal tarih: \"19.12\"",
-        "Kategori: caz-dogaclama (skor 2)",
+        "Kategori: elektronik-dj (skor 6)",
         "Haftalık programdan gün bazlı ayrıştırıldı"
       ]
     }
   },
   {
-    "id": "arkaoda-2026-12-20-20-12-2026-yılbaşı-pazarı",
+    "id": "arkaoda-2026-12-20-yılbaşı-pazarı",
     "venueId": "arkaoda",
-    "title": "20.12.2026 🎄YILBAŞI PAZARI",
+    "title": "YILBAŞI PAZARI",
     "lineup": [],
-    "category": "canli-muzik",
+    "category": "elektronik-dj",
     "tags": [
-      "yeraltı-sahne"
+      "gece-set"
     ],
     "date": "2026-12-20",
     "startTime": "15:00",
@@ -400,8 +394,8 @@
     "confidence": 75,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
-    "posterTheme": "xerox",
-    "posterPattern": "grid",
+    "posterTheme": "acid",
+    "posterPattern": "stripes",
     "source": {
       "platform": "instagram",
       "handle": "arkaoda",
@@ -412,23 +406,23 @@
       "extractedSignals": [
         "Sayısal tarih: \"20.12.2026\"",
         "Saat aralığı: 15:00–21:00",
-        "Kategori: canli-muzik (skor 3)"
+        "Kategori: elektronik-dj (skor 6)"
       ]
     }
   },
   {
-    "id": "dunia-kadikoy-2026-12-20-eddy-black-eddy-black",
+    "id": "dunia-kadikoy-2026-12-20-eddy-black",
     "venueId": "dunia-kadikoy",
-    "title": "EDDY BLACK - @_eddy.black_",
+    "title": "EDDY BLACK",
     "subtitle": "DJ YASS - @yasinatayilmaz",
     "lineup": [
       "@_eddy.black_",
       "@yasinatayilmaz",
       "@yejades"
     ],
-    "category": "caz-dogaclama",
+    "category": "elektronik-dj",
     "tags": [
-      "doğaçlama"
+      "gece-set"
     ],
     "date": "2026-12-20",
     "startTime": "",
@@ -440,8 +434,8 @@
     "confidence": 62,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
-    "posterTheme": "xerox",
-    "posterPattern": "grid",
+    "posterTheme": "vermilion",
+    "posterPattern": "waves",
     "source": {
       "platform": "instagram",
       "handle": "duniakadikoy",
@@ -451,19 +445,17 @@
       "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n16.12 / Wednesday\nBASS LANDED - @bass_landed\n\n17.12 / Thursday\nHANSVAR - @hansvar__\n\n18.12 / Friday\nLOW-END EXPERIMENTALISM:\nA:LINE - @aline.trax\nDASENFEKT - @_das.exe\nGRANUL - @granul.yuku\nMAUI - @____.maui.____\nSEMİ - @semidonmez\n\n19.12 / Saturday\nSENEM THE DQ - @senem_the_dq\nTINA & CAGDAS HBO -@nythea__ - @cagdashbo\n\n20.12 / Sunday\nEDDY BLACK - @_eddy.black_\nDJ YASS - @yasinatayilmaz\nYEJADES - @yejades\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
       "extractedSignals": [
         "Sayısal tarih: \"20.12\"",
-        "Kategori: caz-dogaclama (skor 2)",
+        "Kategori: elektronik-dj (skor 4)",
         "Haftalık programdan gün bazlı ayrıştırıldı"
       ]
     }
   },
   {
-    "id": "tavern-cihangir-2026-12-22-most-cocktail-bars-announce-them",
+    "id": "tavern-cihangir-2026-12-22-bird-from-copenhagen-takeover",
     "venueId": "tavern-cihangir",
-    "title": "Most cocktail bars announce themselves with the sound of ice hitting…",
-    "lineup": [
-      "@tavern.fyi"
-    ],
-    "category": "canli-muzik",
+    "title": "Bird from Copenhagen Takeover",
+    "lineup": [],
+    "category": "elektronik-dj",
     "tags": [
       "plak-set"
     ],
@@ -474,11 +466,11 @@
     "priceAmount": null,
     "description": "Most cocktail bars announce themselves with the sound of ice hitting metal. Bird does the exact opposite. Keeping the stick quiet so the turntable can lead the room, pouring rested drinks straight from the bottle. On Tuesday, December 22, we’re handing the Tavern bar over to Bird from Copenhagen. Ranked #24 on Europe’s",
     "undergroundScore": 93,
-    "confidence": 65,
+    "confidence": 60,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
-    "posterTheme": "invert",
-    "posterPattern": "diagonal",
+    "posterTheme": "vermilion",
+    "posterPattern": "crosshair",
     "source": {
       "platform": "instagram",
       "handle": "tavern____",
@@ -488,14 +480,14 @@
       "rawCaption": "Most cocktail bars announce themselves with the sound of ice hitting metal. Bird does the exact opposite. Keeping the stick quiet so the turntable can lead the room, pouring rested drinks straight from the bottle. \n\nOn Tuesday, December 22, we’re handing the Tavern bar over to Bird from Copenhagen.\nRanked #24 on Europe’s 50 Best Bars and named The Best Bar in Denmark 2026. Known for their vinyl-driven Frederiksberg room and bottled, spirit-forward menu built around Hi Balls, iceless Lo Balls and sharp Negronis.\n\nThey’re bringing a slice of Copenhagen’s counter culture straight to Beyoğlu for one night.\n\nTuesday, 22 December\n\nWalk-ins are always welcome at the bar. Dinner table\nreservations (up to 10 guests) can be made via the link in bio; for groups of 10 or more, drop an email to info@tavern.fyi",
       "extractedSignals": [
         "Tarih eşleşmesi: \"22 december\"",
-        "Kategori: canli-muzik (skor 3)"
+        "Kategori: elektronik-dj (skor 8)"
       ]
     }
   },
   {
-    "id": "postane-istanbul-2026-12-25-creativemornings-istanbul-cm-ist",
+    "id": "postane-istanbul-2026-12-25-creativemornings-istanbul-gönül",
     "venueId": "postane-istanbul",
-    "title": "CreativeMornings İstanbul (@cm_istanbul ), Türkiye'deki Bodrum edisyo…",
+    "title": "CreativeMornings İstanbul: Gönül",
     "lineup": [
       "@cm_istanbul"
     ],
@@ -514,7 +506,7 @@
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
     "posterTheme": "xerox",
-    "posterPattern": "waves",
+    "posterPattern": "crosshair",
     "source": {
       "platform": "instagram",
       "handle": "postaneistanbul",
@@ -529,9 +521,9 @@
     }
   },
   {
-    "id": "kumbaraci50-2026-12-27-2026-nın-son-prömiyeri-k50iştens",
+    "id": "kumbaraci50-2026-12-27-mutfak-söyleşileri-sıradan-korku",
     "venueId": "kumbaraci50",
-    "title": "“2026’nın son prömiyeri K50İştenSonra ekibinden geliyor!“",
+    "title": "Mutfak Söyleşileri / Sıradan Korku Hikâyeleri",
     "lineup": [],
     "category": "bagimsiz-tiyatro",
     "tags": [
@@ -547,8 +539,8 @@
     "confidence": 78,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
-    "posterTheme": "vermilion",
-    "posterPattern": "stripes",
+    "posterTheme": "invert",
+    "posterPattern": "waves",
     "source": {
       "platform": "instagram",
       "handle": "kumbaraci50",
@@ -559,7 +551,7 @@
       "extractedSignals": [
         "Tarih eşleşmesi: \"27 aralık\"",
         "Saat: 20:30",
-        "Kategori: bagimsiz-tiyatro (skor 12)"
+        "Kategori: bagimsiz-tiyatro (skor 9)"
       ]
     }
   },
@@ -575,7 +567,7 @@
       "@vupusvupus",
       "@tuna__guven"
     ],
-    "category": "canli-muzik",
+    "category": "elektronik-dj",
     "tags": [
       "techno"
     ],
@@ -590,7 +582,7 @@
     "confidence": 80,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
-    "posterTheme": "invert",
+    "posterTheme": "vermilion",
     "posterPattern": "halftone",
     "source": {
       "platform": "instagram",
@@ -602,17 +594,15 @@
       "extractedSignals": [
         "Sayısal tarih: \"29/12\"",
         "Saat aralığı: 21:00–03:00",
-        "Kategori: canli-muzik (skor 5)"
+        "Kategori: elektronik-dj (skor 12)"
       ]
     }
   },
   {
-    "id": "sahika-2026-12-31-2026-nın-son-gecesinde-istanbul-",
+    "id": "sahika-2026-12-31-yılbaşı-özel-10-dj-5-b2b-set",
     "venueId": "sahika",
-    "title": "2026’nın son gecesinde, İstanbul’un kulüp sahnesinden en sevdiğimiz i…",
-    "lineup": [
-      "@cocln_"
-    ],
+    "title": "Yılbaşı Özel: 10 DJ · 5 B2B Set",
+    "lineup": [],
     "category": "elektronik-dj",
     "tags": [
       "gece-set"
@@ -624,11 +614,11 @@
     "priceAmount": null,
     "description": "•2026’nın son gecesinde, İstanbul’un kulüp sahnesinden en sevdiğimiz isimleri 5 özel B2B set için bir araya getiriyoruz. 10 DJ, 2 dans pisti, sabaha kadar dans! Arkadaşlarını, sevgililerini ya da gece yarısı öpmek istediğin kişiyi kap gel. Her zamanki yaramazlarımızın hepsi davetli. 31 Aralık gecesinden 2027’nin ilk sa",
     "undergroundScore": 87,
-    "confidence": 65,
+    "confidence": 60,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
-    "posterTheme": "cobalt",
-    "posterPattern": "grid",
+    "posterTheme": "vermilion",
+    "posterPattern": "crosshair",
     "source": {
       "platform": "instagram",
       "handle": "sahika.ist",
@@ -638,7 +628,7 @@
       "rawCaption": "•2026’nın son gecesinde, İstanbul’un kulüp sahnesinden en sevdiğimiz isimleri 5 özel B2B set için bir araya getiriyoruz. 10 DJ, 2 dans pisti, sabaha kadar dans!\n\nArkadaşlarını, sevgililerini ya da gece yarısı öpmek istediğin kişiyi kap gel. Her zamanki yaramazlarımızın hepsi davetli.\n\n31 Aralık gecesinden 2027’nin ilk saatlerine kadar.\nSee you on the dancefloors x\n\nDJ SETS\nJtamul B2B Luna Fosepthicc\n4-I B2B CYBERPUNKUZI\nALIN B2B s1s0\nSpook B2B Hystie\nZPX B2B YesCihanCan\n\n🎟️ Biletler Biletino ve BiletimGo’da - linklere bio’dan ulaşabilirsiniz\n.\n.\n.\nFor the last night of 2026, we’re bringing together 10 DJs for 5 special back-to-back sets, featuring some of our favourite faces from Istanbul’s club scene.\n\nBring your friends, your lovers, or whoever you’d like to kiss at midnight. All the usual troublemakers are invited.\n\nDecember 31st, until the early hours of 2027.\n\nSee you on the dancefloors x\n\nDJ SETS\nJtamul B2B Luna Fosepthicc\n4-I B2B CYBERPUNKUZI\nALIN B2B s1s0\nSpook B2B Hystie\nZPX B2B YesCihanCan\n\nFlyer by @cocln_ \n\n🎟️Tickets available on Biletino & BiletimGo - link in bio.",
       "extractedSignals": [
         "Tarih eşleşmesi: \"31 aralık\"",
-        "Kategori: elektronik-dj (skor 12)"
+        "Kategori: elektronik-dj (skor 25)"
       ]
     }
   },

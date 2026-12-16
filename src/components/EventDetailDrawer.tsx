@@ -1,12 +1,14 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   Bookmark,
   CalendarPlus,
   Check,
   Clock,
+  Download,
   ExternalLink,
   Instagram,
   MapPin,
+  Send,
   ShieldCheck,
   Sparkles,
   X,
@@ -22,6 +24,10 @@ import {
   formatDayGroupHeading,
   formatRelativeHours,
 } from '../lib/dateUtils.ts';
+import {
+  buildEventXShareUrl,
+  exportEventRisoPosterPng,
+} from '../lib/risographExport.ts';
 import { RisoPoster } from './RisoPoster.tsx';
 
 interface EventDetailDrawerProps {
@@ -43,6 +49,8 @@ export const EventDetailDrawer: React.FC<EventDetailDrawerProps> = ({
   onClose,
   venueMap,
 }) => {
+  const [exportingPng, setExportingPng] = useState(false);
+
   useEffect(() => {
     if (!event) return;
     const onKey = (e: KeyboardEvent) => {
@@ -56,11 +64,21 @@ export const EventDetailDrawer: React.FC<EventDetailDrawerProps> = ({
 
   const dayMeta = formatDayGroupHeading(event.date, todayIso);
   const catMeta = CATEGORY_META[event.category];
+  const xShareUrl = buildEventXShareUrl(event, venue);
   const mapsUrl = venue
     ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
         `${venue.name} ${venue.address} İstanbul`
       )}`
     : undefined;
+
+  const handleDownloadPoster = async () => {
+    setExportingPng(true);
+    try {
+      await exportEventRisoPosterPng(event, venue);
+    } finally {
+      setExportingPng(false);
+    }
+  };
 
   return (
     <div
@@ -128,6 +146,29 @@ export const EventDetailDrawer: React.FC<EventDetailDrawerProps> = ({
               className="flex items-center justify-center gap-2 border-2 border-[var(--accent-red)] bg-[var(--accent-red)] px-4 py-2.5 font-mono-tech text-xs font-bold tracking-wider text-[#0A0A09] uppercase transition hover:opacity-90"
             >
               <Instagram className="h-4 w-4" />@{event.source.handle}
+            </a>
+          </div>
+
+          {/* X Viral Share & Risograph PNG Download Bar */}
+          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+            <button
+              type="button"
+              onClick={handleDownloadPoster}
+              disabled={exportingPng}
+              className="flex cursor-pointer items-center justify-center gap-2 border-2 border-[var(--border-strong)] bg-[var(--bg-elevated)] px-4 py-2.5 font-mono-tech text-xs font-bold tracking-wider text-[var(--ink)] uppercase transition hover:border-[var(--accent-acid)] hover:text-[var(--accent-acid)] disabled:opacity-60"
+            >
+              <Download className="h-4 w-4" />
+              {exportingPng ? 'PNG HAZIRLANIYOR...' : 'AFİŞİ PNG İNDİR (1080×1350)'}
+            </button>
+
+            <a
+              href={xShareUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="flex items-center justify-center gap-2 border-2 border-[var(--paper)] bg-[var(--paper)] px-4 py-2.5 font-mono-tech text-xs font-bold tracking-wider text-[var(--paper-ink)] uppercase transition hover:border-[var(--accent-acid)] hover:bg-[var(--accent-acid)] hover:text-[#0A0A09]"
+            >
+              <Send className="h-3.5 w-3.5" />
+              X&apos;TE PAYLAŞ (@ALTKATIST)
             </a>
           </div>
 

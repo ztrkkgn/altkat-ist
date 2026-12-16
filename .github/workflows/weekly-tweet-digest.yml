@@ -9,13 +9,14 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'Paylaşım modu (weekly | tonight)'
+        description: 'Paylaşım modu (weekly | tonight | editorial)'
         required: true
         default: 'weekly'
         type: choice
         options:
           - weekly
           - tonight
+          - editorial
       dry_run:
         description: 'Sadece önizle (X API ile gönderme)'
         required: false
@@ -42,6 +43,7 @@ jobs:
         run: npm ci
 
       - name: Refresh latest events before tweeting
+        if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.mode != 'editorial' }}
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}

@@ -5,7 +5,7 @@ import type {
 } from '../types/domain.ts';
 import { diffDaysIso, formatShortPosterDate } from './dateUtils.ts';
 
-export type DigestMode = 'weekly' | 'tonight';
+export type DigestMode = 'weekly' | 'tonight' | 'editorial';
 
 export interface TweetHistoryEntry {
   tweetId: string;
@@ -84,7 +84,45 @@ function countNonUrlWeight(segment: string): number {
 function truncateTitle(title: string, maxLen: number): string {
   const clean = title.replace(/\s+/g, ' ').trim();
   if (clean.length <= maxLen) return clean;
-  return `${clean.slice(0, maxLen - 1).trim()}…`;
+  const slice = clean.slice(0, maxLen - 1);
+  const lastSpace = slice.lastIndexOf(' ');
+  const trimmed = lastSpace >= Math.floor(maxLen * 0.55) ? slice.slice(0, lastSpace) : slice;
+  return `${trimmed.replace(/[\s,;:\-–—/(]+$/, '').trim()}…`;
+}
+
+/**
+ * Strips IG handles, hashtags, redundant venue names, dates, and messy separators
+ * so automated X posts read like crisp curated listings and never tag random X accounts.
+ */
+export function cleanTitleForTweet(
+  rawTitle: string,
+  venueName: string,
+  maxLen: number
+): string {
+  let clean = rawTitle
+    .replace(/\(\s*@[a-zA-Z0-9._]+\s*\)/g, '')
+    .replace(/\s*[-–—]\s*@[a-zA-Z0-9._]+(?:\s*[-–—]\s*@[a-zA-Z0-9._]+)*/g, '')
+    .replace(/(?:^|\s)@[a-zA-Z0-9._]+/g, ' ')
+    .replace(/(?:^|\s)#[a-zA-Z0-9ğüşöçıĞÜŞÖÇİ_]+/g, ' ')
+    .replace(/^(?:bugün|bugun|bu\s+gece|yarın|yarin|\d{1,2}\.\d{1,2}(?:\.202\d)?|\d{1,2}\.(?:pzt|sal|çar|per|cum|cmt|paz|pazartesi|salı|çarşamba|perşembe|cuma|cumartesi|pazar))\s+/iu, '')
+    .replace(/(?:—>|-->|->|=>)/g, ' ')
+    .replace(/^[•▪▸⚡🔥🎄—–\-\s]+/gu, '')
+    .replace(/[\s—–\-:]+$/g, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+
+  // Strip redundant venue name (e.g. "at MiniMuzikhol", "— NOH EXTENDED —")
+  const escapedVenue = venueName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  clean = clean
+    .replace(new RegExp(`\\b(?:at|@)\\s+${escapedVenue}\\b\\.?`, 'gi'), '')
+    .replace(new RegExp(`^${escapedVenue}\\s*[—–\\-|:]\\s*`, 'i'), '')
+    .replace(/\s*[—–\-]\s*\d{1,2}(?:st|nd|rd|th)?\s*(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|ocak|şubat|mart|nisan|mayıs|haziran|temmuz|ağustos|eylül|ekim|kasım|aralık)\w*/gi, '')
+    .replace(/\s*[—–\-]\s*\d{1,2}[:.]\d{2}\s*[-–—]\s*\d{1,2}[:.]\d{2}/g, '')
+    .replace(/[\s—–\-.,:]+$/g, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+
+  return truncateTitle(clean || rawTitle, maxLen);
 }
 
 export interface RankedEvent {
@@ -199,7 +237,11 @@ export function selectStandoutEvents(
   });
 }
 
-function formatCompactEventLine(item: RankedEvent, includeDate: boolean): string {
+function formatCompactEventLine(
+  item: RankedEvent,
+  includeDate: boolean,
+  tagVenueXHandles = false
+): string {
   const { event, venue } = item;
   const d = formatShortPosterDate(event.date);
   const when = includeDate
@@ -207,27 +249,31 @@ function formatCompactEventLine(item: RankedEvent, includeDate: boolean): string
       ? `${d.dayNum} ${d.monthShort} ${event.startTime}`
       : `${d.dayNum} ${d.monthShort}`
     : event.startTime || `${d.dayNum} ${d.monthShort}`;
-  const title = truncateTitle(event.title, 34);
+  const title = cleanTitleForTweet(event.title, venue.name, 34);
+  const venueLabel =
+    tagVenueXHandles && venue.xHandle ? `@${venue.xHandle}` : venue.name;
   const price = event.priceLabel
     .replace('KAPIDA ', '')
     .replace('GİŞE ', '')
-    .replace('DM LİSTE / ', 'DM ');
+    .replace('DM LİSTE / ', 'DM ')
+    .replace('ÖNCESİ ÜCRETSİZ', 'öncesi ücr.');
   return price && price !== 'GİRİŞ'
-    ? `▪ ${when} · ${title} @ ${venue.name} (${price})`
-    : `▪ ${when} · ${title} @ ${venue.name}`;
+    ? `▪ ${when} · ${title} @ ${venueLabel} (${price})`
+    : `▪ ${when} · ${title} @ ${venueLabel}`;
 }
 
 function fitLinesWithinLimit(
   header: string,
   items: RankedEvent[],
   footer: string,
-  includeDate: boolean
+  includeDate: boolean,
+  tagVenueXHandles = false
 ): { text: string; usedIds: string[] } {
   const keptLines: string[] = [];
   const usedIds: string[] = [];
 
   for (const item of items) {
-    const line = formatCompactEventLine(item, includeDate);
+    const line = formatCompactEventLine(item, includeDate, tagVenueXHandles);
     const candidate = [header, ...keptLines, line, footer].filter(Boolean).join('\n');
     if (computeXWeightedLength(candidate) <= X_MAX_WEIGHTED_CHARS) {
       keptLines.push(line);
@@ -238,7 +284,9 @@ function fitLinesWithinLimit(
   // Fallback with shorter title if even first line was tight
   if (keptLines.length === 0 && items.length > 0) {
     const first = items[0];
-    const shortLine = `▪ ${first.event.startTime} · ${truncateTitle(first.event.title, 22)} @ ${first.venue.name}`;
+    const venueLabel =
+      tagVenueXHandles && first.venue.xHandle ? `@${first.venue.xHandle}` : first.venue.name;
+    const shortLine = `▪ ${first.event.startTime || formatShortPosterDate(first.event.date).dayNum} · ${cleanTitleForTweet(first.event.title, first.venue.name, 22)} @ ${venueLabel}`;
     const candidate = [header, shortLine, footer].filter(Boolean).join('\n');
     if (computeXWeightedLength(candidate) <= X_MAX_WEIGHTED_CHARS) {
       keptLines.push(shortLine);
@@ -259,8 +307,13 @@ const CATEGORY_LOWER_TR: Record<EventCategory, string> = {
   'fanzin-gosterim': 'fanzin & film',
 };
 
-function sanitizeTweetCopy(text: string): string {
-  return text
+function sanitizeTweetCopy(text: string, allowedXHandles: Set<string> = new Set()): string {
+  const withoutUnverifiedHandles = text.replace(
+    /(^|[\s(])@([a-zA-Z0-9._]{2,30})/g,
+    (match, prefix: string, handle: string) =>
+      allowedXHandles.has(handle.toLowerCase()) ? match : prefix
+  );
+  return withoutUnverifiedHandles
     .replace(/https?:\/\/\S+/gi, '')
     .replace(/\b[a-z0-9-]+\.(?:xyz|com|io|org|net|co|tr)\b(?:\/\S*)?/gi, '')
     .replace(/\bbiletix(?:'te|'ten|'e|'i)?\b/gi, 'ana akım bilet siteleri')
@@ -272,7 +325,8 @@ function sanitizeTweetCopy(text: string): string {
 /**
  * Composes an X-ready post or thread strictly respecting the 280-char limit.
  * Strictly URL-free and bare-domain-free so X Pay-Per-Use stays at $0.015/post
- * (avoiding the $0.200 Link Tax) and never mentions mainstream ticketing brands.
+ * (avoiding the $0.200 Link Tax) and never mentions mainstream ticketing brands
+ * or leaks unverified Instagram @handles.
  */
 export function composeDigestThread(
   ranked: RankedEvent[],
@@ -280,15 +334,26 @@ export function composeDigestThread(
     mode: DigestMode;
     siteUrl?: string;
     asThread?: boolean;
+    tagVenueXHandles?: boolean;
   }
 ): DigestPreview {
   const siteUrl = options.siteUrl ?? 'https://altkatist.xyz';
   const asThread = options.asThread ?? options.mode === 'weekly';
+  const tagVenueXHandles = options.tagVenueXHandles ?? false;
+  const allowedXHandles = new Set<string>(['altkatist']);
+  if (tagVenueXHandles) {
+    for (const r of ranked) {
+      if (r.venue.xHandle) {
+        allowedXHandles.add(r.venue.xHandle.toLowerCase());
+      }
+    }
+  }
   const tweets: ComposedTweet[] = [];
 
   if (ranked.length === 0) {
     const text = sanitizeTweetCopy(
-      `ALTKAT // İST yeraltı radarı aktif. İstanbul'un bağımsız bar konserleri ve oda tiyatroları profildeki bağlantıda.`
+      `ALTKAT // İST yeraltı radarı aktif. İstanbul'un bağımsız bar konserleri ve oda tiyatroları profildeki bağlantıda.`,
+      allowedXHandles
     );
     tweets.push({
       index: 1,
@@ -307,9 +372,10 @@ export function composeDigestThread(
       header,
       ranked,
       footer,
-      options.mode === 'weekly'
+      options.mode === 'weekly',
+      tagVenueXHandles
     );
-    const cleanText = sanitizeTweetCopy(built.text);
+    const cleanText = sanitizeTweetCopy(built.text, allowedXHandles);
     tweets.push({
       index: 1,
       role: 'single',
@@ -323,6 +389,10 @@ export function composeDigestThread(
     const avrupa = ranked.filter((r) => r.venue.side === 'avrupa');
 
     const topSpot = ranked[0];
+    const topVenueLabel =
+      tagVenueXHandles && topSpot.venue.xHandle
+        ? `@${topSpot.venue.xHandle}`
+        : topSpot.venue.name;
     const cats = Array.from(new Set(ranked.map((r) => CATEGORY_LOWER_TR[r.event.category])))
       .slice(0, 3)
       .join(', ');
@@ -334,9 +404,10 @@ export function composeDigestThread(
           ``,
           `Bu hafta ${cats} ekseninde öne çıkan ${ranked.length} bağımsız sahne (kapıda nakit & askıda):`,
           ``,
-          `Öne çıkan: ${truncateTitle(topSpot.event.title, maxTitleLen)} @ ${topSpot.venue.name}`,
+          `Öne çıkan: ${cleanTitleForTweet(topSpot.event.title, topSpot.venue.name, maxTitleLen)} @ ${topVenueLabel}`,
           `Kadıköy & Beyoğlu seçkisi aşağıda 🧵👇`,
-        ].join('\n')
+        ].join('\n'),
+        allowedXHandles
       );
 
     let leadText = buildLead(38);
@@ -360,9 +431,10 @@ export function composeDigestThread(
         isFinalTweet
           ? `\nTam program ve mekan haritası profildeki bağlantıda.`
           : `\nAvrupa yakası devamında 👇`,
-        true
+        true,
+        tagVenueXHandles
       );
-      const cleanText = sanitizeTweetCopy(built.text);
+      const cleanText = sanitizeTweetCopy(built.text, allowedXHandles);
       tweets.push({
         index: tweets.length + 1,
         role: 'anadolu',
@@ -377,9 +449,10 @@ export function composeDigestThread(
         `📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n`,
         avrupa,
         `\nGece rotanı oluştur, tam takvim profildeki bağlantıda.`,
-        true
+        true,
+        tagVenueXHandles
       );
-      const cleanText = sanitizeTweetCopy(built.text);
+      const cleanText = sanitizeTweetCopy(built.text, allowedXHandles);
       tweets.push({
         index: tweets.length + 1,
         role: 'avrupa',

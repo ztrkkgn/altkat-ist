@@ -249,7 +249,108 @@ HANSVAR - @hansvar__`,
   const split = parseSocialPostToEvents(weeklyPost, MOCK_VENUE);
   assert.equal(split.events.length, 2);
   assert.equal(split.events[0].date, '2026-12-16');
-  assert.ok(split.events[0].title.includes('BASS LANDED'));
+  assert.equal(split.events[0].title, 'BASS LANDED');
   assert.equal(split.events[1].date, '2026-12-17');
-  assert.ok(split.events[1].title.includes('HANSVAR'));
+  assert.equal(split.events[1].title, 'HANSVAR');
+});
+
+test('extractEntryPolicy handles conditional free entry (before midnight / 00:00 öncesi) without claiming unconditionally free', () => {
+  const en = extractEntryPolicy(
+    'Doors open at 23:00. Free entry before midnight. Tickets available at the door only.'
+  );
+  assert.equal(en.entryPolicy, 'door-cash');
+  assert.equal(en.priceLabel, '00:00 ÖNCESİ ÜCRETSİZ');
+  assert.equal(en.priceAmount, null);
+
+  const tr = extractEntryPolicy("23:30'a kadar giriş ücretsiz, sonrası kapıda 250 TL");
+  assert.equal(tr.entryPolicy, 'door-cash');
+  assert.equal(tr.priceLabel, '23:30 ÖNCESİ ÜCRETSİZ');
+  assert.equal(tr.priceAmount, 250);
+});
+
+test('classifyCategory and editorial title cleanup handle real Istanbul club, theater, and takeover posts cleanly', () => {
+  const nohVenue: Venue = {
+    ...MOCK_VENUE,
+    id: 'noh-extended',
+    name: 'NOH Extended',
+    instagramHandle: 'nohextended',
+    tags: ['elektronik', 'modular'],
+  };
+  const nohRes = parseSocialPostToEvent(
+    {
+      id: 'test-noh-clean',
+      venueId: 'noh-extended',
+      platform: 'instagram',
+      handle: 'nohextended',
+      postUrl: 'https://www.instagram.com/p/DhAYzHRIUZR/',
+      shortcode: 'DhAYzHRIUZR',
+      postedAt: '2026-12-16T10:28:27.000Z',
+      caption:
+        '— NOH EXTENDED — HIFI — GLVRE — 18TH DECEMBER — 01.00 - 04.00 —\nDriven by a fascination with unconventional sounds, her sets weave together dark sonic layers.',
+    },
+    nohVenue
+  );
+  assert.ok(nohRes.event);
+  assert.equal(nohRes.event.title, 'HIFI — GLVRE');
+  assert.equal(nohRes.event.lineup.length, 0);
+
+  const sahikaVenue: Venue = {
+    ...MOCK_VENUE,
+    id: 'sahika',
+    name: 'Şahika',
+    instagramHandle: 'sahika.ist',
+    tags: ['queer', 'darkwave', 'techno', 'elektronik', 'post-punk'],
+  };
+  const sahikaRes = parseSocialPostToEvent(
+    {
+      id: 'test-sahika-dj',
+      venueId: 'sahika',
+      platform: 'instagram',
+      handle: 'sahika.ist',
+      postUrl: 'https://www.instagram.com/p/DhAfjFbgz4a/',
+      shortcode: 'DhAfjFbgz4a',
+      postedAt: '2026-12-16T11:30:15.000Z',
+      caption:
+        '•WELCOME TO FREAKSHOW\nBASS&TECHNO&GARAGE&DNB&MORE\nDJ FARK ETMEZ @ygtozlu\n29/12 @ŞAHİKA\n9PM TILL 3AM',
+    },
+    sahikaVenue
+  );
+  assert.ok(sahikaRes.event);
+  assert.equal(sahikaRes.event.category, 'elektronik-dj');
+  assert.equal(sahikaRes.event.title, 'WELCOME TO FREAKSHOW');
+
+  const arkaodaRes = parseSocialPostToEvent(
+    {
+      id: 'test-arkaoda-prefix',
+      venueId: 'arkaoda',
+      platform: 'instagram',
+      handle: 'arkaoda',
+      postUrl: 'https://www.instagram.com/p/DhAUutjCI-N/',
+      shortcode: 'DhAUutjCI-N',
+      postedAt: '2026-12-16T09:51:50.000Z',
+      caption: 'bugün #arkaoda —> Yasemin Arın (Konser) & Serpico\n16 Aralık’ta arkaoda konserinde.\nartwork: @jtamul',
+    },
+    MOCK_VENUE
+  );
+  assert.ok(arkaodaRes.event);
+  assert.equal(arkaodaRes.event.title, 'Yasemin Arın (Konser) & Serpico');
+  assert.ok(!arkaodaRes.event.lineup.includes('@jtamul'));
+
+  const tavernRes = parseSocialPostToEvent(
+    {
+      id: 'test-tavern-email',
+      venueId: 'tavern-cihangir',
+      platform: 'instagram',
+      handle: 'tavern____',
+      postUrl: 'https://www.instagram.com/p/Dg7w-hOtgZg/',
+      shortcode: 'Dg7w-hOtgZg',
+      postedAt: '2026-12-14T15:26:22.000Z',
+      caption:
+        'Most cocktail bars announce themselves with the sound of ice hitting metal. Bird does the exact opposite. Keeping the stick quiet so the turntable can lead the room.\n\nOn Tuesday, December 22, we’re handing the Tavern bar over to Bird from Copenhagen.\nEmail info@tavern.fyi',
+    },
+    { ...MOCK_VENUE, id: 'tavern-cihangir', name: 'Tavern', instagramHandle: 'tavern____' }
+  );
+  assert.ok(tavernRes.event);
+  assert.equal(tavernRes.event.title, 'Bird from Copenhagen Takeover');
+  assert.ok(!tavernRes.event.lineup.includes('@tavern.fyi'));
 });

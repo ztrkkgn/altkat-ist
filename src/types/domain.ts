@@ -57,6 +57,7 @@ export interface Venue {
   address: string;
   instagramHandle: string;
   secondaryHandle?: string;
+  xHandle?: string;
   rssUrl?: string;
   capacity: number;
   foundedYear: number;

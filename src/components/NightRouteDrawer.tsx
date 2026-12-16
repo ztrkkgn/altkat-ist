@@ -1,7 +1,11 @@
-import React from 'react';
-import { CalendarPlus, Compass, Trash2, X } from 'lucide-react';
+import React, { useState } from 'react';
+import { CalendarPlus, Compass, Download, Send, Trash2, X } from 'lucide-react';
 import type { UndergroundEvent, Venue } from '../types/domain.ts';
 import { downloadEventsIcs, formatShortPosterDate } from '../lib/dateUtils.ts';
+import {
+  buildNightRouteXShareUrl,
+  exportNightRoutePng,
+} from '../lib/risographExport.ts';
 
 interface NightRouteDrawerProps {
   open: boolean;
@@ -20,11 +24,13 @@ export const NightRouteDrawer: React.FC<NightRouteDrawerProps> = ({
   onOpenEvent,
   onClose,
 }) => {
+  const [exportingPng, setExportingPng] = useState(false);
+
   if (!open) return null;
 
   const sorted = [...savedEvents].sort((a, b) => {
     const dc = a.date.localeCompare(b.date);
-    return dc !== 0 ? dc : a.startTime.localeCompare(b.startTime);
+    return dc !== 0 ? dc : (a.startTime || '99:99').localeCompare(b.startTime || '99:99');
   });
 
   const totalCost = sorted.reduce((acc, ev) => acc + (ev.priceAmount ?? 0), 0);
@@ -32,6 +38,16 @@ export const NightRouteDrawer: React.FC<NightRouteDrawerProps> = ({
     sorted.map((ev) => venueMap.get(ev.venueId)?.side).filter(Boolean)
   );
   const crossesBosphorus = sides.size > 1;
+  const xRouteShareUrl = buildNightRouteXShareUrl(sorted, venueMap);
+
+  const handleDownloadRoutePng = async () => {
+    setExportingPng(true);
+    try {
+      await exportNightRoutePng(sorted, venueMap);
+    } finally {
+      setExportingPng(false);
+    }
+  };
 
   return (
     <div
@@ -139,6 +155,26 @@ export const NightRouteDrawer: React.FC<NightRouteDrawerProps> = ({
               <CalendarPlus className="h-4 w-4" />
               TÜM ROTAYI TAKVİME İNDİR (.ICS)
             </button>
+            <div className="grid grid-cols-2 gap-2">
+              <a
+                href={xRouteShareUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center justify-center gap-1.5 border-2 border-[var(--paper)] bg-[var(--paper)] px-3 py-2.5 font-mono-tech text-[11px] font-bold tracking-wider text-[var(--paper-ink)] uppercase transition hover:border-[var(--accent-acid)] hover:bg-[var(--accent-acid)] hover:text-[#0A0A09]"
+              >
+                <Send className="h-3.5 w-3.5" />
+                X&apos;TE PAYLAŞ
+              </a>
+              <button
+                type="button"
+                onClick={handleDownloadRoutePng}
+                disabled={exportingPng}
+                className="flex cursor-pointer items-center justify-center gap-1.5 border-2 border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2.5 font-mono-tech text-[11px] font-bold tracking-wider text-[var(--ink)] uppercase transition hover:border-[var(--accent-acid)] hover:text-[var(--accent-acid)] disabled:opacity-60"
+              >
+                <Download className="h-3.5 w-3.5" />
+                {exportingPng ? 'HAZIRLANIYOR...' : 'ROTA PNG İNDİR'}
+              </button>
+            </div>
           </div>
         )}
       </div>

@@ -1,11 +1,17 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
+  cleanTitleForTweet,
   composeDigestThread,
   computeXWeightedLength,
   selectStandoutEvents,
   X_MAX_WEIGHTED_CHARS,
 } from '../../src/lib/tweetDigest.ts';
+import {
+  buildEventXShareUrl,
+  buildNightRouteXShareUrl,
+  buildSubmitGigXShareUrl,
+} from '../../src/lib/risographExport.ts';
 import {
   buildOAuth1Header,
   decryptRefreshToken,
@@ -221,4 +227,70 @@ test('extractJsonLdEventsFromHtml extracts Schema.org Event objects', () => {
   const events = extractJsonLdEventsFromHtml(html);
   assert.equal(events.length, 1);
   assert.equal(events[0].name, 'Kadıköy Noise Gecesi');
+});
+
+test('cleanTitleForTweet and composeDigestThread strip unverified IG @handles and optionally tag verified venue X handles', () => {
+  assert.equal(
+    cleanTitleForTweet('BASS LANDED - @bass_landed', 'Dunia Kadıköy', 34),
+    'BASS LANDED'
+  );
+  assert.equal(
+    cleanTitleForTweet('bugün #arkaoda —> Yasemin Arın (Konser) & Serpico', 'Arkaoda', 34),
+    'Yasemin Arın (Konser) & Serpico'
+  );
+  assert.equal(
+    cleanTitleForTweet('Reboot takes the booth for the first time at MiniMuzikhol.', 'MiniMuzikhol', 34),
+    'Reboot takes the booth for the…'
+  );
+
+  const venuesWithX: Venue[] = MOCK_VENUES.map((v) =>
+    v.id === 'arkaoda' ? { ...v, xHandle: 'arkaoda' } : v
+  );
+  const ev = makeEvent('e-ig', 'arkaoda', '2026-12-16', 'canli-muzik', 'BASS LANDED - @random_ig_user');
+  const ranked = selectStandoutEvents([ev], venuesWithX, {
+    mode: 'tonight',
+    todayIso: '2026-12-16',
+    maxEvents: 2,
+  });
+
+  const botDigest = composeDigestThread(ranked, { mode: 'tonight', asThread: false });
+  assert.ok(!botDigest.tweets[0].text.includes('@random_ig_user'));
+  assert.ok(botDigest.tweets[0].text.includes('@ Arkaoda'));
+
+  const taggedDigest = composeDigestThread(ranked, {
+    mode: 'tonight',
+    asThread: false,
+    tagVenueXHandles: true,
+  });
+  assert.ok(!taggedDigest.tweets[0].text.includes('@random_ig_user'));
+  assert.ok(taggedDigest.tweets[0].text.includes('@arkaoda'));
+});
+
+test('X share intent builders generate valid <=280-char tweets with @AltKatIst and Bosphorus route warning', () => {
+  const venueMap = new Map<string, Venue>(
+    MOCK_VENUES.map((v) => [
+      v.id,
+      v.id === 'arkaoda' ? { ...v, xHandle: 'arkaoda' } : v.id === 'kumbaraci50' ? { ...v, xHandle: 'Kumbaraci50' } : v,
+    ])
+  );
+  const ev1 = makeEvent('e1', 'arkaoda', '2026-12-18', 'canli-muzik', 'BASS LANDED - @ig_leak');
+  const ev2 = makeEvent('e2', 'kumbaraci50', '2026-12-18', 'bagimsiz-tiyatro', 'Mutfak Söyleşileri');
+
+  const eventUrl = new URL(buildEventXShareUrl(ev1, venueMap.get('arkaoda')));
+  const eventText = eventUrl.searchParams.get('text') ?? '';
+  assert.ok(eventText.includes('@AltKatIst'));
+  assert.ok(eventText.includes('@arkaoda'));
+  assert.ok(!eventText.includes('@ig_leak'));
+  assert.ok(computeXWeightedLength(eventText) <= X_MAX_WEIGHTED_CHARS);
+
+  const routeUrl = new URL(buildNightRouteXShareUrl([ev1, ev2], venueMap));
+  const routeText = routeUrl.searchParams.get('text') ?? '';
+  assert.ok(routeText.includes('@AltKatIst'));
+  assert.ok(routeText.includes('son vapura dikkat'));
+  assert.ok(computeXWeightedLength(routeText) <= X_MAX_WEIGHTED_CHARS);
+
+  const submitUrl = new URL(buildSubmitGigXShareUrl(ev1, venueMap.get('arkaoda')));
+  const submitText = submitUrl.searchParams.get('text') ?? '';
+  assert.ok(submitText.startsWith('@AltKatIst'));
+  assert.ok(computeXWeightedLength(submitText) <= X_MAX_WEIGHTED_CHARS);
 });

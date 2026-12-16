@@ -5,7 +5,9 @@ import type { SyncReport, UndergroundEvent, Venue } from '../src/types/domain.ts
 import { getIstanbulTodayIso } from '../src/lib/dateUtils.ts';
 import {
   composeDigestThread,
+  computeXWeightedLength,
   selectStandoutEvents,
+  X_MAX_WEIGHTED_CHARS,
   type DigestMode,
   type TweetHistoryStore,
 } from '../src/lib/tweetDigest.ts';
@@ -18,7 +20,14 @@ const EVENTS_PATH = path.join(ROOT_DIR, 'public', 'data', 'events.json');
 const VENUES_PATH = path.join(ROOT_DIR, 'public', 'data', 'venues.json');
 const REPORT_PATH = path.join(ROOT_DIR, 'public', 'data', 'sync-report.json');
 const HISTORY_PATH = path.join(ROOT_DIR, 'data', 'tweet-history.json');
+const EDITORIAL_PATH = path.join(ROOT_DIR, 'data', 'editorial-thread.json');
 const PREVIEW_PATH = path.join(ROOT_DIR, 'public', 'data', 'next-tweet-preview.json');
+
+interface EditorialThreadFile {
+  id: string;
+  title: string;
+  tweets: string[];
+}
 
 // Hard monthly safety cap to guarantee X Pay-Per-Use budget can never run away
 const MAX_MONTHLY_TWEET_RUNS = 10;
@@ -43,7 +52,7 @@ function parseArgs(argv: string[]): CliOptions {
     else if (arg === '--thread') asThread = true;
     else if (arg.startsWith('--mode=')) {
       const m = arg.split('=')[1];
-      if (m === 'weekly' || m === 'tonight') mode = m;
+      if (m === 'weekly' || m === 'tonight' || m === 'editorial') mode = m;
     }
   }
 
@@ -63,7 +72,97 @@ async function readJsonSafe<T>(filePath: string, fallback: T): Promise<T> {
   }
 }
 
+export async function runEditorialThread(options: CliOptions) {
+  const todayIso = getIstanbulTodayIso();
+  const [editorial, history] = await Promise.all([
+    readJsonSafe<EditorialThreadFile | null>(EDITORIAL_PATH, null),
+    readJsonSafe<TweetHistoryStore>(HISTORY_PATH, {
+      lastUpdatedAt: null,
+      postedEventIds: [],
+      history: [],
+    }),
+  ]);
+
+  if (!editorial || !Array.isArray(editorial.tweets) || editorial.tweets.length === 0) {
+    throw new Error(`Geçerli bir editöryel thread dosyası bulunamadı: ${EDITORIAL_PATH}`);
+  }
+
+  console.log(`\n[ALTKAT X BOT] Mod: EDITORIAL (${editorial.id}) | Tarih: ${todayIso}`);
+  console.log(`[ALTKAT X BOT] Başlık: ${editorial.title}`);
+  console.log(`[ALTKAT X BOT] Hazırlanan tweet sayısı: ${editorial.tweets.length}\n`);
+
+  for (let i = 0; i < editorial.tweets.length; i += 1) {
+    const text = editorial.tweets[i].trim();
+    const len = computeXWeightedLength(text);
+    console.log(`--- TWEET ${i + 1}/${editorial.tweets.length} [${len}/${X_MAX_WEIGHTED_CHARS}] ---`);
+    console.log(text);
+    console.log('');
+    if (len > X_MAX_WEIGHTED_CHARS) {
+      throw new Error(`Editöryel tweet ${i + 1} 280 karakter sınırını aşıyor (${len}/280).`);
+    }
+    if (/https?:\/\//i.test(text) || /\b[a-z0-9-]+\.(?:xyz|com|io|org|net|co|tr)\b/i.test(text)) {
+      throw new Error(`Editöryel tweet ${i + 1} X Link Tax'ten kaçınmak için URL/domain içermemeli.`);
+    }
+  }
+
+  if (!options.dryRun && history.postedEventIds.includes(editorial.id)) {
+    console.log(`[ALTKAT X BOT] "${editorial.id}" daha önce paylaşıldığı için tekrar gönderilmedi.\n`);
+    return { published: false };
+  }
+
+  const currentMonthPrefix = todayIso.slice(0, 7);
+  const monthlyRuns = history.history.filter((h) =>
+    h.postedAt.startsWith(currentMonthPrefix)
+  ).length;
+  if (!options.dryRun && monthlyRuns >= MAX_MONTHLY_TWEET_RUNS) {
+    console.log(
+      `[ALTKAT X BOT] Aylık bütçe limiti (${monthlyRuns}/${MAX_MONTHLY_TWEET_RUNS}) dolduğu için ek X harcaması durduruldu.\n`
+    );
+    return { published: false };
+  }
+
+  const authConfig = getXAuthConfigFromEnv(ROOT_DIR);
+  if (options.dryRun || !authConfig) {
+    const reason = options.dryRun
+      ? '--dry-run seçili'
+      : 'X OAuth 2.0 veya OAuth 1.0a anahtarları tanımlı değil';
+    console.log(`[ALTKAT X BOT] Editöryel paylaşım atlandı (${reason}).\n`);
+    return { published: false };
+  }
+
+  console.log(`[ALTKAT X BOT] Yetkilendirme modu: ${authConfig.kind.toUpperCase()}`);
+  const posted = await postThreadV2(
+    editorial.tweets.map((t) => t.trim()),
+    authConfig
+  );
+
+  const updatedHistory: TweetHistoryStore = {
+    lastUpdatedAt: new Date().toISOString(),
+    postedEventIds: Array.from(new Set([...history.postedEventIds, editorial.id])).slice(-200),
+    history: [
+      {
+        tweetId: posted[0].id,
+        postedAt: new Date().toISOString(),
+        mode: 'editorial' as const,
+        eventIds: [editorial.id],
+        textPreview: posted[0].text.slice(0, 120),
+      },
+      ...history.history,
+    ].slice(0, 50),
+  };
+
+  await fs.writeFile(HISTORY_PATH, `${JSON.stringify(updatedHistory, null, 2)}\n`, 'utf-8');
+  console.log(`[ALTKAT X BOT] Editöryel flood yayında! İlk tweet: ${posted[0].url}\n`);
+  for (let i = 0; i < posted.length; i += 1) {
+    console.log(`  [${i + 1}/${posted.length}] ${posted[i].url}`);
+  }
+  return { published: true, posted };
+}
+
 export async function runTweetDigest(options: CliOptions) {
+  if (options.mode === 'editorial') {
+    return runEditorialThread(options);
+  }
   const todayIso = getIstanbulTodayIso();
   const [events, venues, report, history] = await Promise.all([
     readJsonSafe<UndergroundEvent[]>(EVENTS_PATH, []),

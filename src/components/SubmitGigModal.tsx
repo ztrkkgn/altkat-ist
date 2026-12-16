@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { Check, Copy, Plus, X } from 'lucide-react';
+import { Check, Copy, Plus, Send, X } from 'lucide-react';
 import {
   CATEGORY_META,
   type EntryPolicyType,
@@ -8,6 +8,7 @@ import {
   type Venue,
 } from '../types/domain.ts';
 import { pickPosterStyle } from '../lib/captionParser.ts';
+import { buildSubmitGigXShareUrl } from '../lib/risographExport.ts';
 import { RisoPoster } from './RisoPoster.tsx';
 
 interface SubmitGigModalProps {
@@ -306,6 +307,15 @@ export const SubmitGigModal: React.FC<SubmitGigModalProps> = ({
                 <Plus className="h-4 w-4" />
                 RADARA ANINDA YAYINLA
               </button>
+              <a
+                href={buildSubmitGigXShareUrl(previewEvent, selectedVenue)}
+                target="_blank"
+                rel="noreferrer"
+                className="flex w-full items-center justify-center gap-2 border-2 border-[var(--paper)] bg-[var(--paper)] px-4 py-2.5 font-mono-tech text-[11px] font-bold tracking-wider text-[var(--paper-ink)] uppercase transition hover:border-[var(--accent-acid)] hover:bg-[var(--accent-acid)] hover:text-[#0A0A09]"
+              >
+                <Send className="h-3.5 w-3.5" />
+                X&apos;TE @ALTKATIST&apos;İ ETİKETLEYİP DÜŞÜR
+              </a>
               <button
                 type="button"
                 onClick={handleCopyJson}

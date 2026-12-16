@@ -1,12 +1,12 @@
 {
   "weekly": {
-    "generatedAt": "2026-12-16T12:45:54.403Z",
+    "generatedAt": "2026-12-16T17:45:54.457Z",
     "mode": "weekly",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
       {
-        "eventId": "dunia-kadikoy-2026-12-16-bass-landed-bass-landed",
-        "title": "BASS LANDED - @bass_landed",
+        "eventId": "dunia-kadikoy-2026-12-16-bass-landed",
+        "title": "BASS LANDED",
         "venueName": "Dunia Kadıköy",
         "neighborhood": "Kadıköy",
         "side": "anadolu",
@@ -14,6 +14,17 @@
         "startTime": "",
         "priceLabel": "KAPIDA GİRİŞ",
         "score": 79.7
+      },
+      {
+        "eventId": "arkaoda-2026-12-16-yasemin-arın-konser-serpico",
+        "title": "Yasemin Arın (Konser) & Serpico",
+        "venueName": "Arkaoda",
+        "neighborhood": "Kadıköy",
+        "side": "anadolu",
+        "date": "2026-12-16",
+        "startTime": "",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 79.2
       },
       {
         "eventId": "asmalisahne-2026-12-17-çiçu",
@@ -27,91 +38,81 @@
         "score": 79
       },
       {
-        "eventId": "noh-extended-2026-12-18-noh-extended-hıfı-glvre-18th-dec",
-        "title": "— NOH EXTENDED — HIFI — GLVRE — 18TH DECEMBER — 01.00 - 04.00 —",
+        "eventId": "kumbaraci50-2026-12-17-bu-benim-çantam-bu-benim",
+        "title": "Bu Benim Çantam, Bu Benim",
+        "venueName": "Kumbaracı50",
+        "neighborhood": "Tomtom",
+        "side": "avrupa",
+        "date": "2026-12-17",
+        "startTime": "",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 71.2
+      },
+      {
+        "eventId": "noh-extended-2026-12-18-hıfı-glvre",
+        "title": "HIFI — GLVRE",
         "venueName": "NOH Extended",
         "neighborhood": "Tomtom",
         "side": "avrupa",
         "date": "2026-12-18",
         "startTime": "01:00",
         "priceLabel": "KAPIDA GİRİŞ",
-        "score": 77.6
+        "score": 72.4
       },
       {
-        "eventId": "minimuzikhol-2026-12-18-reboot-takes-the-booth-for-the-f",
-        "title": "Reboot takes the booth for the first time at MiniMuzikhol.",
-        "venueName": "Minimüzikhol",
-        "neighborhood": "Cihangir",
-        "side": "avrupa",
-        "date": "2026-12-18",
-        "startTime": "23:00",
-        "priceLabel": "ÜCRETSİZ",
-        "score": 79.8
-      },
-      {
-        "eventId": "arkaoda-2026-12-20-20-12-2026-yılbaşı-pazarı",
-        "title": "20.12.2026 🎄YILBAŞI PAZARI",
-        "venueName": "Arkaoda",
-        "neighborhood": "Kadıköy",
-        "side": "anadolu",
-        "date": "2026-12-20",
-        "startTime": "15:00",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 74.9
-      },
-      {
-        "eventId": "tavern-cihangir-2026-12-22-most-cocktail-bars-announce-them",
-        "title": "Most cocktail bars announce themselves with the sound of ice hitting…",
+        "eventId": "tavern-cihangir-2026-12-22-bird-from-copenhagen-takeover",
+        "title": "Bird from Copenhagen Takeover",
         "venueName": "Tavern",
         "neighborhood": "Cihangir",
         "side": "avrupa",
         "date": "2026-12-22",
         "startTime": "",
         "priceLabel": "KAPIDA GİRİŞ",
-        "score": 72.4
+        "score": 71.2
       }
     ],
     "tweets": [
       {
         "index": 1,
         "role": "lead",
-        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta caz & doğaçlama, bağımsız tiyatro, elektronik ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: BASS LANDED - @bass_landed @ Dunia Kadıköy\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
-        "weightedLength": 251,
+        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta elektronik, canlı müzik, bağımsız tiyatro ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: BASS LANDED @ Dunia Kadıköy\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
+        "weightedLength": 232,
         "eventIds": [
-          "dunia-kadikoy-2026-12-16-bass-landed-bass-landed"
+          "dunia-kadikoy-2026-12-16-bass-landed"
         ]
       },
       {
         "index": 2,
         "role": "anadolu",
-        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 16 ARA · BASS LANDED - @bass_landed @ Dunia Kadıköy\n▪ 20 ARA 15:00 · 20.12.2026 🎄YILBAŞI PAZARI @ Arkaoda\n\nAvrupa yakası devamında 👇",
-        "weightedLength": 178,
+        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 16 ARA · BASS LANDED @ Dunia Kadıköy\n▪ 16 ARA · Yasemin Arın (Konser) & Serpico @ Arkaoda\n\nAvrupa yakası devamında 👇",
+        "weightedLength": 161,
         "eventIds": [
-          "dunia-kadikoy-2026-12-16-bass-landed-bass-landed",
-          "arkaoda-2026-12-20-20-12-2026-yılbaşı-pazarı"
+          "dunia-kadikoy-2026-12-16-bass-landed",
+          "arkaoda-2026-12-16-yasemin-arın-konser-serpico"
         ]
       },
       {
         "index": 3,
         "role": "avrupa",
-        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 17 ARA 20:00 · ÇİÇU @ Asmalı Sahne\n▪ 18 ARA 01:00 · — NOH EXTENDED — HIFI — GLVRE — 1… @ NOH Extended\n▪ 18 ARA 23:00 · Reboot takes the booth for the fi… @ Minimüzikhol (ÜCRETSİZ)\n\nGece rotanı oluştur, tam takvim profildeki bağlantıda.",
-        "weightedLength": 279,
+        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 17 ARA 20:00 · ÇİÇU @ Asmalı Sahne\n▪ 17 ARA · Bu Benim Çantam, Bu Benim @ Kumbaracı50\n▪ 18 ARA 01:00 · HIFI — GLVRE @ NOH Extended\n▪ 22 ARA · Bird from Copenhagen Takeover @ Tavern\n\nGece rotanı oluştur, tam takvim profildeki bağlantıda.",
+        "weightedLength": 280,
         "eventIds": [
           "asmalisahne-2026-12-17-çiçu",
-          "noh-extended-2026-12-18-noh-extended-hıfı-glvre-18th-dec",
-          "minimuzikhol-2026-12-18-reboot-takes-the-booth-for-the-f"
+          "kumbaraci50-2026-12-17-bu-benim-çantam-bu-benim",
+          "noh-extended-2026-12-18-hıfı-glvre",
+          "tavern-cihangir-2026-12-22-bird-from-copenhagen-takeover"
         ]
       }
     ]
   },
   "tonight": {
-    "generatedAt": "2026-12-16T12:45:54.404Z",
+    "generatedAt": "2026-12-16T17:45:54.789Z",
     "mode": "tonight",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
       {
-        "eventId": "dunia-kadikoy-2026-12-16-bass-landed-bass-landed",
-        "title": "BASS LANDED - @bass_landed",
+        "eventId": "dunia-kadikoy-2026-12-16-bass-landed",
+        "title": "BASS LANDED",
         "venueName": "Dunia Kadıköy",
         "neighborhood": "Kadıköy",
         "side": "anadolu",
@@ -121,26 +122,26 @@
         "score": 79.7
       },
       {
-        "eventId": "arkaoda-2026-12-16-bugün-arkaoda-yasemin-arın-konse",
-        "title": "bugün #arkaoda —> Yasemin Arın (Konser) & Serpico",
+        "eventId": "arkaoda-2026-12-16-yasemin-arın-konser-serpico",
+        "title": "Yasemin Arın (Konser) & Serpico",
         "venueName": "Arkaoda",
         "neighborhood": "Kadıköy",
         "side": "anadolu",
         "date": "2026-12-16",
         "startTime": "",
         "priceLabel": "KAPIDA GİRİŞ",
-        "score": 71.2
+        "score": 79.2
       }
     ],
     "tweets": [
       {
         "index": 1,
         "role": "single",
-        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 16 ARA · BASS LANDED - @bass_landed @ Dunia Kadıköy\n▪ 16 ARA · bugün #arkaoda —> Yasemin Arın (K… @ Arkaoda\n\nTam takvim ve mekan haritası profildeki bağlantıda.",
-        "weightedLength": 221,
+        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 16 ARA · BASS LANDED @ Dunia Kadıköy\n▪ 16 ARA · Yasemin Arın (Konser) & Serpico @ Arkaoda\n\nTam takvim ve mekan haritası profildeki bağlantıda.",
+        "weightedLength": 203,
         "eventIds": [
-          "dunia-kadikoy-2026-12-16-bass-landed-bass-landed",
-          "arkaoda-2026-12-16-bugün-arkaoda-yasemin-arın-konse"
+          "dunia-kadikoy-2026-12-16-bass-landed",
+          "arkaoda-2026-12-16-yasemin-arın-konser-serpico"
         ]
       }
     ]

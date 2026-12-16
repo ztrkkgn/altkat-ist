@@ -135,6 +135,7 @@ const CATEGORY_KEYWORDS: Record<EventCategory, string[]> = {
   ],
   'elektronik-dj': [
     'dj set',
+    'dj sets',
     'b2b',
     'techno',
     'acid',
@@ -150,10 +151,25 @@ const CATEGORY_KEYWORDS: Record<EventCategory, string[]> = {
     'after',
     'vinyl set',
     'plak gecesi',
+    'plak',
+    'vinyl',
+    'turntable',
     'kabinde',
     'decks',
+    'booth',
+    'dancefloor',
+    'dans pisti',
+    'selector',
+    'parti kolektifi',
     'sub-bass',
+    'low-end',
+    'dnb',
+    'drum and bass',
+    'uk garage',
     'leftfield',
+    'rave',
+    'house',
+    'trance',
   ],
   'caz-dogaclama': [
     'caz',
@@ -586,6 +602,31 @@ export function extractEntryPolicy(caption: string): ParsedEntryResult {
   );
   const parsedAmount = priceMatch ? Number(priceMatch[1]) : null;
 
+  // Conditional free entry (e.g. "Free entry before midnight", "00:00 öncesi ücretsiz", "23:30'a kadar ücretsiz")
+  const conditionalFreeEn = lower.match(
+    /free(?:\s+entry)?\s+(?:before|until|till)\s+(midnight|00[:.]?00|[12]?\d(?:[:.]\d{2})?(?:\s*(?:am|pm))?)/i
+  );
+  const conditionalFreeTr = lower.match(
+    /(gece\s*yarısı(?:ndan)?|gece\s*yarisi(?:ndan)?|00[:.]?00|[12]\d[:.]\d{2})\s*(?:['’]?(?:a|e|dan|den|ya|ye))?\s*(?:kadar|önce(?:si)?|once(?:si)?)\s*(?:giriş\s*)?(?:ücretsiz|ucretsiz|serbest|bedava)/i
+  );
+  const conditionalFreeTrAlt = lower.match(
+    /(?:ücretsiz|ucretsiz|serbest)\s*(?:giriş\s*)?(gece\s*yarısı(?:ndan)?|gece\s*yarisi(?:ndan)?|00[:.]?00|[12]\d[:.]\d{2})\s*(?:['’]?(?:a|e|dan|den|ya|ye))?\s*(?:kadar|önce(?:si)?|once(?:si)?)/i
+  );
+  const conditionalMatch = conditionalFreeEn ?? conditionalFreeTr ?? conditionalFreeTrAlt;
+  if (conditionalMatch) {
+    const rawCutoff = conditionalMatch[1].trim();
+    const cutoffLabel = /midnight|gece\s*yar/i.test(rawCutoff)
+      ? '00:00'
+      : rawCutoff.replace('.', ':').toUpperCase();
+    return {
+      entryPolicy: 'door-cash',
+      priceLabel: `${cutoffLabel} ÖNCESİ ÜCRETSİZ`,
+      priceAmount: parsedAmount,
+      signal: `Giriş: ${cutoffLabel} öncesi ücretsiz (sonrası kapıda)`,
+      confidenceBoost: 15,
+    };
+  }
+
   if (/(?:^|[^\p{L}\p{N}])(ücretsiz|ucretsiz|giriş serbest|giris serbest|free entry|bedava)(?=$|[^\p{L}\p{N}])/iu.test(lower)) {
     return {
       entryPolicy: 'free',
@@ -646,11 +687,42 @@ export function extractEntryPolicy(caption: string): ParsedEntryResult {
   };
 }
 
+const SHORT_BOUNDARY_KEYWORDS = new Set([
+  'dnb',
+  'rave',
+  'club',
+  'live',
+  'gig',
+  'band',
+  'rock',
+  'jazz',
+  'caz',
+  'oyun',
+  'acid',
+  'house',
+  'after',
+  'booth',
+  'decks',
+  'plak',
+  'vinyl',
+]);
+
+function matchesKeyword(haystack: string, kw: string): boolean {
+  if (SHORT_BOUNDARY_KEYWORDS.has(kw)) {
+    const escaped = kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return new RegExp(`(?:^|[^\\p{L}\\p{N}])${escaped}(?=$|[^\\p{L}\\p{N}])`, 'iu').test(haystack);
+  }
+  return haystack.includes(kw);
+}
+
 export function classifyCategory(
   caption: string,
-  venueTags: string[] = []
+  venueTags: string[] = [],
+  contextCaption = ''
 ): { category: EventCategory; tags: string[]; signal: string } {
-  const lower = normalizeTurkishLower(`${caption} ${venueTags.join(' ')}`);
+  const captionLower = normalizeTurkishLower(caption);
+  const contextLower = normalizeTurkishLower(contextCaption);
+  const venueLower = normalizeTurkishLower(venueTags.join(' '));
   const scores: Record<EventCategory, number> = {
     'canli-muzik': 0,
     'bagimsiz-tiyatro': 0,
@@ -660,15 +732,40 @@ export function classifyCategory(
     'fanzin-gosterim': 0,
   };
 
+  let captionHits = 0;
+
   for (const [cat, keywords] of Object.entries(CATEGORY_KEYWORDS) as Array<
     [EventCategory, string[]]
   >) {
     for (const kw of keywords) {
-      if (lower.includes(kw)) {
-        // Weight caption matches higher than venue tags
-        const inCaption = normalizeTurkishLower(caption).includes(kw);
-        scores[cat] += inCaption ? 3 : 1;
+      if (matchesKeyword(captionLower, kw)) {
+        scores[cat] += 3;
+        captionHits += 1;
+      } else if (matchesKeyword(venueLower, kw)) {
+        scores[cat] += 1;
       }
+    }
+  }
+
+  // Standalone DJ / Bass / Electronic signals that frequently appear in Istanbul club captions
+  if (/(?:^|[^\p{L}\p{N}])(?:dj(?:'?ler|’ler|s)?|bass)(?=$|[^\p{L}\p{N}])/iu.test(captionLower)) {
+    scores['elektronik-dj'] += 4;
+    captionHits += 1;
+  }
+
+  // When a multi-day split chunk has only an artist name (e.g. "HANSVAR"), consult outer post context
+  if (captionHits === 0 && contextLower) {
+    for (const [cat, keywords] of Object.entries(CATEGORY_KEYWORDS) as Array<
+      [EventCategory, string[]]
+    >) {
+      for (const kw of keywords) {
+        if (matchesKeyword(contextLower, kw)) {
+          scores[cat] += 2;
+        }
+      }
+    }
+    if (/(?:^|[^\p{L}\p{N}])(?:dj(?:'?ler|’ler|s)?|danc(?:e|ing)|bass)(?=$|[^\p{L}\p{N}])/iu.test(contextLower)) {
+      scores['elektronik-dj'] += 4;
     }
   }
 
@@ -700,9 +797,102 @@ export function classifyCategory(
   };
 }
 
+function truncateAtWordBoundary(text: string, maxLen: number): string {
+  const clean = text.replace(/\s+/g, ' ').trim();
+  if (clean.length <= maxLen) return clean;
+  const slice = clean.slice(0, maxLen - 1);
+  const lastSpace = slice.lastIndexOf(' ');
+  const trimmed = lastSpace >= Math.floor(maxLen * 0.55) ? slice.slice(0, lastSpace) : slice;
+  return `${trimmed.replace(/[\s,;:\-–—/(]+$/, '').trim()}…`;
+}
+
+export function cleanEditorialTitle(
+  rawTitle: string,
+  venueName?: string,
+  venueHandle?: string
+): string {
+  let title = rawTitle
+    .replace(/^[\p{Extended_Pictographic}\u2600-\u27BF•▪▸⚡🔥🎭🎸🎷🎧📍🎟️⏰📅—–\-\s]+/gu, '')
+    .replace(/[\s—–\-]+$/g, '')
+    .trim();
+
+  // Strip leading day/date + hashtag + arrow prefixes (e.g. "bugün #arkaoda —> ...", "18.cuma #arkaoda —> ...")
+  const weekdaysPattern = Object.keys(TURKISH_WEEKDAYS).join('|');
+  title = title
+    .replace(
+      new RegExp(
+        `^(?:bugün|bugun|bu\\s+gece|yarın|yarin|\\d{1,2}\\.\\d{1,2}(?:\\.202\\d)?|\\d{1,2}\\s*\\.\\s*(?:${weekdaysPattern}))\\s+`,
+        'iu'
+      ),
+      ''
+    )
+    .replace(/^#\S+\s*/g, '')
+    .replace(/^(?:—>|-->|->|=>|→)\s*/g, '')
+    .trim();
+
+  // Strip leading/trailing date & clock ranges embedded in separator-style titles
+  // e.g. "— NOH EXTENDED — HIFI — GLVRE — 18TH DECEMBER — 01.00 - 04.00 —"
+  const monthsPattern = Object.keys(TURKISH_MONTHS)
+    .sort((a, b) => b.length - a.length)
+    .join('|');
+  const venueTokens = [venueName, venueHandle?.replace(/^@/, '')]
+    .filter((v): v is string => Boolean(v && v.length >= 3))
+    .map((v) => v.toLowerCase());
+
+  if (/[—–|]/.test(title)) {
+    const parts = title
+      .split(/\s*[—–|]\s*/)
+      .map((p) => p.trim())
+      .filter(Boolean);
+    const filtered = parts.filter((part) => {
+      const low = normalizeTurkishLower(part);
+      if (venueTokens.some((vt) => low === vt || low === `#${vt}`)) return false;
+      if (new RegExp(`^\\d{1,2}(?:st|nd|rd|th)?\\s*(?:${monthsPattern})(?:\\s*202\\d)?$`, 'iu').test(low)) {
+        return false;
+      }
+      if (/^\d{1,2}[:.]\d{2}\s*[-–—]\s*\d{1,2}[:.]\d{2}$/.test(low)) return false;
+      if (/^\d{1,2}[./]\d{1,2}(?:[./]202\d)?$/.test(low)) return false;
+      return true;
+    });
+    if (filtered.length > 0) {
+      title = filtered.join(' — ');
+    }
+  }
+
+  // Strip embedded IG handles & hashtags from display titles (handles stay preserved in lineup[])
+  title = title
+    .replace(/\(\s*@[a-zA-Z0-9._]+\s*\)/g, '')
+    .replace(/\s*[-–—]\s*@[a-zA-Z0-9._]+(?:\s*[-–—]\s*@[a-zA-Z0-9._]+)*/g, '')
+    .replace(/(?:^|\s)@[a-zA-Z0-9._]+/g, ' ')
+    .replace(/(?:^|\s)#[a-zA-Z0-9ğüşöçıĞÜŞÖÇİ_]+/g, ' ')
+    .replace(/\s*(?:—>|-->|->|=>)\s*/g, ' — ')
+    .replace(/\s+([,.:;!?])/g, '$1')
+    .replace(/^[\p{Extended_Pictographic}\u2600-\u27BF•▪▸⚡🔥🎄—–\-\s]+/gu, '')
+    .replace(/[\s—–\-:]+$/g, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+
+  // Strip trailing "17 Aralık’da ilk kez Kumbaracı50’de" venue/date promo suffix if a clear title precedes it
+  const trailingVenueDate = title.match(
+    new RegExp(`^(.{6,}?)\\s+\\d{1,2}\\s+(?:${monthsPattern})['’]?(?:da|de|ta|te)\\b.*$`, 'iu')
+  );
+  if (trailingVenueDate && trailingVenueDate[1].trim().length >= 6) {
+    title = trailingVenueDate[1].trim();
+  }
+
+  // Condense common club phrasing like "Reboot takes the booth for the first time at MiniMuzikhol."
+  const boothMatch = title.match(/^([A-ZÇĞİÖŞÜ0-9][\wÇĞİÖŞÜçğıöşü&.+/\-\s]{1,32}?)\s+takes\s+the\s+booth\b.*$/i);
+  if (boothMatch) {
+    title = `${boothMatch[1].trim()} (DJ Set)`;
+  }
+
+  return title || rawTitle.trim();
+}
+
 export function extractTitleAndLineup(
   caption: string,
-  venueHandle: string
+  venueHandle: string,
+  venueName?: string
 ): { title: string; subtitle?: string; lineup: string[]; description: string } {
   const rawLines = caption
     .split(/\r?\n/)
@@ -722,11 +912,11 @@ export function extractTitleAndLineup(
     .filter((line) => line.length >= 3);
 
   const isTeaserLine = (line: string) =>
-    /(detaylar afişte|detaylar afiste|programımız afişte|programimiz afiste|lineup görselde|kaydır|kaydir)/i.test(
+    /(detaylar afişte|detaylar afiste|programımız afişte|programimiz afiste|lineup görselde|kaydır|kaydir|ekibinden geliyor|son prömiyeri)/i.test(
       line
     );
 
-  let title =
+  let rawChosenTitle =
     candidateLines.find(
       (line) =>
         !isTeaserLine(line) &&
@@ -735,10 +925,40 @@ export function extractTitleAndLineup(
     candidateLines[0] ??
     'Yeraltı Gece Programı';
 
-  // Trim overly long titles gracefully
+  // If chosen line starts with a quoted play/event title (e.g. “Mutfak Söyleşileri / ...” 27 Aralık...), extract it
+  const leadingQuoteMatch = rawChosenTitle.match(/^[“"«]([^”"»]{4,72})[”"»]/);
+  if (leadingQuoteMatch) {
+    rawChosenTitle = leadingQuoteMatch[1].trim();
+  }
+
+  // Handle long atmospheric narrative openers (e.g. Tavern guest takeover, CreativeMornings, or NYE club promo)
+  if (rawChosenTitle.length > 90) {
+    const takeoverMatch = caption.match(
+      /(?:handing\s+.+?\s+over\s+to|welcoming|hosting)\s+([A-ZÇĞİÖŞÜ][^.\n]{2,52})/i
+    );
+    const themeMatch = caption.match(/[‘'“"]([^’'”"]{3,40})[’'”"]\s+teması/i);
+    const b2bSummaryMatch = caption.match(/(\d+\s*özel\s*B2B\s*set|\d+\s*DJ,\s*\d+\s*dans\s*pisti)/i);
+    if (takeoverMatch) {
+      rawChosenTitle = `${takeoverMatch[1].trim()} Takeover`;
+    } else if (/creativemornings/i.test(rawChosenTitle) && themeMatch) {
+      rawChosenTitle = `CreativeMornings İstanbul: ${themeMatch[1].trim()}`;
+    } else if (/31\s*aralık|son\s*gecesinde/i.test(caption) && b2bSummaryMatch) {
+      rawChosenTitle = `Yılbaşı Özel: 10 DJ · 5 B2B Set`;
+    } else if (/[.!?]\s+/.test(rawChosenTitle)) {
+      const firstSentence = rawChosenTitle.split(/(?<=[.!?])\s+/)[0].trim();
+      if (firstSentence.length >= 12 && firstSentence.length <= 76) {
+        rawChosenTitle = firstSentence.replace(/\.$/, '');
+      }
+    }
+  }
+
+  let title = cleanEditorialTitle(rawChosenTitle, venueName, venueHandle);
+
+  // Trim overly long titles strictly at word boundaries
   if (title.length > 72) {
-    const cut = title.split(/[—–|]/)[0].trim();
-    title = cut.length >= 6 && cut.length <= 72 ? cut : `${title.slice(0, 69).trim()}…`;
+    const cut = title.split(/\s*[—–|]\s*/)[0].trim();
+    title =
+      cut.length >= 6 && cut.length <= 72 ? cut : truncateAtWordBoundary(title, 72);
   }
 
   // Extract lineup items
@@ -746,12 +966,15 @@ export function extractTitleAndLineup(
   const normalizedVenueHandle = venueHandle.toLowerCase().replace(/^@/, '');
 
   // Explicit lineup lines ("Line-up: A, B, C" / "Sahne: X + Y" / "w/ Z")
-  // Require colon/dash after Turkish words so words like "sahneye" or "Sahnesi" never falsely match!
+  // Require colon/dash after Turkish words so words like "sahneye" or "Sahnesi" never falsely match,
+  // and only match "w/" or line-leading "with" so English prose ("fascination with unconventional sounds") never leaks!
   for (const line of rawLines) {
     const lineupLineMatch =
       line.match(
         /(?:^|[^\p{L}])(?:line[\s-]?up|kabinde|sahne(?:de)?|oyuncular|konuklar?|feat\.?)\s*[:\-]\s*(.+)/iu
-      ) ?? line.match(/(?:^|[^\p{L}])(?:w\/|with)\s+(.+)/iu);
+      ) ??
+      line.match(/(?:^|[\s|/—–:-])w\/\s+(.+)/iu) ??
+      line.match(/^with\s+(.+)/iu);
     if (lineupLineMatch) {
       const parts = lineupLineMatch[1]
         .split(/[,+/•|&]|\bb2b\b/i)
@@ -769,12 +992,21 @@ export function extractTitleAndLineup(
     }
   }
 
-  // Tagged artist handles (@artist) excluding venue handle
-  const handleMatches = caption.matchAll(/@([a-zA-Z0-9._]{2,30})/g);
-  for (const m of handleMatches) {
-    const handle = m[1].toLowerCase();
-    if (handle !== normalizedVenueHandle && !handle.includes('bilet')) {
-      lineupSet.add(`@${m[1]}`);
+  // Tagged artist handles (@artist) excluding venue handle, email addresses (info@domain.com), and flyer/artwork credits
+  for (const line of rawLines) {
+    if (/(?:flyer|artwork|afiş|afis|tasarım|tasarim|poster|visuals|photo|fotoğraf)\s*(?:by|:|-)?/i.test(line)) {
+      continue;
+    }
+    const handleMatches = line.matchAll(/(?:^|[^a-zA-Z0-9._%+-])@([a-zA-Z0-9._]{2,30})/g);
+    for (const m of handleMatches) {
+      const handle = m[1].toLowerCase();
+      if (
+        handle !== normalizedVenueHandle &&
+        !handle.includes('bilet') &&
+        !/\.(?:com|net|org|fyi|xyz|io|tr)$/.test(handle)
+      ) {
+        lineupSet.add(`@${m[1]}`);
+      }
     }
   }
 
@@ -784,7 +1016,13 @@ export function extractTitleAndLineup(
     const parts = afterColon
       .split(/\+|\bb2b\b/i)
       .map((p) => p.replace(/\(.*?\)/g, '').trim())
-      .filter((p) => p.length >= 2 && p.length <= 36);
+      .filter(
+        (p) =>
+          p.length >= 2 &&
+          p.length <= 36 &&
+          !/^\d+\s*(?:dj|b2b|özel)/i.test(p) &&
+          !/^set$/i.test(p)
+      );
     if (parts.length >= 2) {
       for (const p of parts) lineupSet.add(p);
     }
@@ -856,7 +1094,8 @@ export interface ParsePostResult {
 export function parseSocialPostToEvent(
   post: SourcePost,
   venue: Venue,
-  fallbackDateIso?: string
+  fallbackDateIso?: string,
+  contextCaption = ''
 ): ParsePostResult {
   const combinedText = post.ocrExtractedText
     ? `${post.ocrExtractedText}\n${post.caption}`
@@ -874,10 +1113,11 @@ export function parseSocialPostToEvent(
   const dateResult = extractDateFromCaption(combinedText, post.postedAt);
   const timeResult = extractTimesFromCaption(combinedText);
   const entryResult = extractEntryPolicy(combinedText);
-  const catResult = classifyCategory(combinedText, venue.tags);
+  const catResult = classifyCategory(combinedText, venue.tags, contextCaption);
   const { title, subtitle, lineup, description } = extractTitleAndLineup(
     combinedText,
-    venue.instagramHandle
+    venue.instagramHandle,
+    venue.name
   );
 
   // Reject non-event lifestyle/photo posts (e.g. coffee/cat/greeting photos with no schedule signals)
@@ -1051,7 +1291,9 @@ export function parseSocialPostToEvents(
           id: `${post.id}-d${idx}`,
           caption: syntheticCaption,
         },
-        venue
+        venue,
+        undefined,
+        text
       );
       if (res.event) {
         res.event.source.rawCaption = post.caption;
