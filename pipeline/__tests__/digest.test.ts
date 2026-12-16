@@ -166,6 +166,21 @@ test('composeDigestThread keeps every tweet strictly within 280 X weighted chars
       tw.weightedLength <= X_MAX_WEIGHTED_CHARS,
       `Tweet ${tw.index} exceeded 280 chars: ${tw.weightedLength}`
     );
+    assert.ok(
+      !/github\.(?:io|com)/i.test(tw.text),
+      `Tweet ${tw.index} must not include GitHub links: ${tw.text}`
+    );
+    assert.ok(
+      !/biletix/i.test(tw.text),
+      `Tweet ${tw.index} must not mention Biletix: ${tw.text}`
+    );
+  }
+
+  const tonight = composeDigestThread(ranked, { mode: 'tonight', asThread: false });
+  for (const tw of tonight.tweets) {
+    assert.ok(tw.weightedLength <= X_MAX_WEIGHTED_CHARS);
+    assert.ok(!/github\.(?:io|com)/i.test(tw.text));
+    assert.ok(!/biletix/i.test(tw.text));
   }
 });
 

@@ -1,8 +1,7 @@
-import {
-  CATEGORY_META,
-  type EventCategory,
-  type UndergroundEvent,
-  type Venue,
+import type {
+  EventCategory,
+  UndergroundEvent,
+  Venue,
 } from '../types/domain.ts';
 import { diffDaysIso, formatShortPosterDate } from './dateUtils.ts';
 
@@ -243,8 +242,27 @@ function fitLinesWithinLimit(
   return { text, usedIds };
 }
 
+const CATEGORY_LOWER_TR: Record<EventCategory, string> = {
+  'canli-muzik': 'canlı müzik',
+  'bagimsiz-tiyatro': 'bağımsız tiyatro',
+  'elektronik-dj': 'elektronik',
+  'caz-dogaclama': 'caz & doğaçlama',
+  'open-mic': 'open-mic',
+  'fanzin-gosterim': 'fanzin & film',
+};
+
+function sanitizeTweetCopy(text: string): string {
+  return text
+    .replace(/https?:\/\/[^\s]*github\.(?:io|com)[^\s]*/gi, '')
+    .replace(/\bbiletix(?:'te|'te|'ten|'e|'i)?\b/gi, 'ana akım bilet siteleri')
+    .replace(/[ \t]{2,}/g, ' ')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+}
+
 /**
  * Composes an X-ready post or thread strictly respecting the 280-char limit.
+ * Never includes GitHub links or mainstream ticketing brand names in tweet text.
  */
 export function composeDigestThread(
   ranked: RankedEvent[],
@@ -254,12 +272,14 @@ export function composeDigestThread(
     asThread?: boolean;
   }
 ): DigestPreview {
-  const siteUrl = options.siteUrl ?? 'https://ztrkkgn.github.io/altkat-ist/';
+  const siteUrl = options.siteUrl ?? '';
   const asThread = options.asThread ?? options.mode === 'weekly';
   const tweets: ComposedTweet[] = [];
 
   if (ranked.length === 0) {
-    const text = `ALTKAT // İST radar taraması aktif. Şu an yeni düşen yeraltı afişi bekleniyor — takvimin tamamı burada:\n\n${siteUrl}`;
+    const text = sanitizeTweetCopy(
+      `ALTKAT // İST radar taraması aktif. Şu an yeni düşen yeraltı afişi bekleniyor — güncel takvim profildeki bağlantıda.`
+    );
     tweets.push({
       index: 1,
       role: 'single',
@@ -270,47 +290,46 @@ export function composeDigestThread(
   } else if (!asThread || ranked.length <= 3) {
     const header =
       options.mode === 'tonight'
-        ? `⚡ BU GECE ALTKAT'TA NE VAR? (Biletix yok, kapıda nakit)\n`
+        ? `⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n`
         : `⚡ HAFTANIN YERALTI SEÇKİSİ // ALTKAT İST\n`;
-    const footer = `\nTam takvim & harita: ${siteUrl}`;
+    const footer = `\nTam takvim & mekan haritası profilde. #istanbul #yeraltı`;
     const built = fitLinesWithinLimit(
       header,
       ranked,
       footer,
       options.mode === 'weekly'
     );
+    const cleanText = sanitizeTweetCopy(built.text);
     tweets.push({
       index: 1,
       role: 'single',
-      text: built.text,
-      weightedLength: computeXWeightedLength(built.text),
+      text: cleanText,
+      weightedLength: computeXWeightedLength(cleanText),
       eventIds: built.usedIds,
     });
   } else {
     // Multi-tweet weekly thread:
-    // 1/ Lead hook + standout highlight + link
+    // 1/ Lead hook + standout highlight (no external GitHub links)
     // 2/ Anadolu (Kadıköy / Moda / Hasanpaşa) picks
-    // 3/ Avrupa (Beyoğlu / Tomtom / Galata) picks
+    // 3/ Avrupa (Beyoğlu / Cihangir / Tomtom / Galata) picks
     const anadolu = ranked.filter((r) => r.venue.side === 'anadolu');
     const avrupa = ranked.filter((r) => r.venue.side === 'avrupa');
 
     const topSpot = ranked[0];
-    const cats = Array.from(
-      new Set(
-        ranked.map((r) => CATEGORY_META[r.event.category].shortLabel.toLocaleLowerCase('tr-TR'))
-      )
-    )
+    const cats = Array.from(new Set(ranked.map((r) => CATEGORY_LOWER_TR[r.event.category])))
       .slice(0, 3)
       .join(', ');
 
-    const leadText = [
-      `⚡ HAFTANIN YERALTI RADARI // ALTKAT İST`,
-      ``,
-      `Bu hafta ${cats} ekseninde öne çıkan ${ranked.length} bağımsız sahne (Biletix yok, kapıda nakit & askıda bilet):`,
-      ``,
-      `Öne çıkan: ${truncateTitle(topSpot.event.title, 44)} @ ${topSpot.venue.name}`,
-      `Tam liste: ${siteUrl} 🧵👇`,
-    ].join('\n');
+    const leadText = sanitizeTweetCopy(
+      [
+        `⚡ HAFTANIN YERALTI RADARI // ALTKAT İST`,
+        ``,
+        `Bu hafta ${cats} ekseninde öne çıkan ${ranked.length} bağımsız sahne (kapıda nakit & askıda bilet):`,
+        ``,
+        `Öne çıkan: ${truncateTitle(topSpot.event.title, 44)} @ ${topSpot.venue.name}`,
+        `Yakalar & saatler aşağıda 🧵👇`,
+      ].join('\n')
+    );
 
     tweets.push({
       index: 1,
@@ -324,30 +343,32 @@ export function composeDigestThread(
       const built = fitLinesWithinLimit(
         `📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n`,
         anadolu,
-        `\nDetay & IG kaynakları: ${siteUrl}`,
+        `\nMekan adresleri ve IG kaynakları profildeki takvimde.`,
         true
       );
+      const cleanText = sanitizeTweetCopy(built.text);
       tweets.push({
         index: tweets.length + 1,
         role: 'anadolu',
-        text: built.text,
-        weightedLength: computeXWeightedLength(built.text),
+        text: cleanText,
+        weightedLength: computeXWeightedLength(cleanText),
         eventIds: built.usedIds,
       });
     }
 
     if (avrupa.length > 0) {
       const built = fitLinesWithinLimit(
-        `📍 AVRUPA // BEYOĞLU · TOMTOM · GALATA\n`,
+        `📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n`,
         avrupa,
-        `\nGece rotanı oluştur: ${siteUrl}`,
+        `\nTüm program ve gece rotası profildeki takvimde.`,
         true
       );
+      const cleanText = sanitizeTweetCopy(built.text);
       tweets.push({
         index: tweets.length + 1,
         role: 'avrupa',
-        text: built.text,
-        weightedLength: computeXWeightedLength(built.text),
+        text: cleanText,
+        weightedLength: computeXWeightedLength(cleanText),
         eventIds: built.usedIds,
       });
     }
