@@ -814,10 +814,43 @@ export function parseSocialPostToEvent(
     venue.instagramHandle
   );
 
+  // Reject non-event lifestyle/photo posts (e.g. coffee/cat/greeting photos with no schedule signals)
+  const hasExplicitTime = timeResult.signals.length > 0;
+  const hasExplicitDate = dateResult.date !== null;
+  const hasExplicitPrice = entryResult.signal !== null;
+  const hasEventKeyword =
+    /(?:konser|tiyatro|oyun|prömiyer|promiyer|sahne|dj\s*set|kabinde|open[\s-]?mic|açık mikrofon|stand[\s-]?up|gösterim|fanzin|atölye|jam\s*session|doğaçlama|canlı|live|b2b|kapı\s*açılış|program|line[\s-]?up|gecesi|gece\s*seansı|analog\s*night|listening|vinyl\s*set|plak\s*gecesi|showcase|lansman|söyleşi)/i.test(
+      lower
+    );
+
+  if (
+    post.platform !== 'community' &&
+    !hasExplicitDate &&
+    !hasExplicitTime &&
+    !needsPosterOcr &&
+    !(hasEventKeyword && (hasExplicitPrice || lineup.length > 0))
+  ) {
+    return {
+      event: null,
+      rejectedReason: 'Etkinlik sinyali yok (genel mekan paylaşımı atlandı)',
+    };
+  }
+
   const resolvedDate =
     dateResult.date ??
     fallbackDateIso ??
     formatDateISO(new Date(post.postedAt));
+
+  // Reject old pinned posts from previous months/years if their resolved date is in the past
+  if (post.platform !== 'community' && !hasExplicitDate) {
+    const postAgeDays = (Date.now() - new Date(post.postedAt).getTime()) / (24 * 60 * 60 * 1000);
+    if (postAgeDays > 21) {
+      return {
+        event: null,
+        rejectedReason: 'Eski sabitlenmiş gönderi atlandı (>21 gün)',
+      };
+    }
+  }
 
   const signals: string[] = [];
   if (dateResult.signal) signals.push(dateResult.signal);

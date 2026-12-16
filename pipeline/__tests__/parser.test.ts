@@ -153,3 +153,20 @@ Kapıda 250 TL`,
   assert.equal(result.event.extractionMethod, 'hybrid');
   assert.ok(!result.event.lineup.some((item) => item === 'si' || item.includes('müzisyenlere')));
 });
+
+test('parseSocialPostToEvent skips casual non-event lifestyle posts from live Instagram feeds', () => {
+  const casualPost: SourcePost = {
+    id: 'test-casual',
+    venueId: 'arkaoda',
+    platform: 'instagram',
+    handle: 'arkaoda',
+    postUrl: 'https://www.instagram.com/arkaoda/',
+    shortcode: 'CAT01',
+    postedAt: new Date().toISOString(),
+    caption: 'Bahçede günaydın ☀️ Kahvemiz taze, kedimiz uykuda. #kadikoy #bahce',
+  };
+
+  const result = parseSocialPostToEvent(casualPost, MOCK_VENUE);
+  assert.equal(result.event, null);
+  assert.ok(result.rejectedReason?.includes('Etkinlik sinyali yok'));
+});

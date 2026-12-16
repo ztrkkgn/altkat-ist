@@ -93,8 +93,8 @@ export class ApifyInstagramAdapter implements SocialSourceAdapter {
       body: JSON.stringify({
         directUrls,
         resultsType: 'posts',
-        // Keep within Apify's free $5/mo no-card quota (19 venues × 2 posts × 30d = 1,140 results)
-        resultsLimit: 2,
+        // 4 posts skips up to 3 pinned IG posts; running every 2 days = 19 × 4 × 15 = 1,140/mo (~$3.08 < $5 free Apify credit)
+        resultsLimit: 4,
         addParentData: false,
       }),
     });
