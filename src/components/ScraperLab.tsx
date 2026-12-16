@@ -354,13 +354,13 @@ export const ScraperLab: React.FC<ScraperLabProps> = ({
         <div className="flex flex-wrap items-center justify-between gap-3 border-b-2 border-[var(--border-strong)] bg-[var(--bg-elevated)] px-5 py-3">
           <div className="flex items-center gap-2 font-mono-tech text-xs font-bold uppercase">
             <Send className="h-4 w-4 text-[var(--accent-acid)]" />
-            X (@ALTKATIST) OTOMATİK DUYURU BOTU · PZT/PER 17:00 &amp; CUM/CMT 16:30 TRT
+            X (@ALTKATIST) OTOMATİK DUYURU BOTU · PER 17:00 &amp; CUM 17:00 TRT
           </div>
           <div className="flex flex-wrap gap-1.5 font-mono-tech text-[11px]">
             {(
               [
-                ['weekly', 'HAFTALIK THREAD (PZT/PER)'],
-                ['tonight', 'BU GECE ÖZETİ (CUM/CMT)'],
+                ['weekly', 'HAFTALIK THREAD (PER)'],
+                ['tonight', 'BU GECE ÖZETİ (CUM)'],
               ] as const
             ).map(([m, label]) => (
               <button
@@ -434,15 +434,14 @@ export const ScraperLab: React.FC<ScraperLabProps> = ({
             <div className="space-y-1.5 border-t border-[var(--border)] pt-3 text-[11px]">
               <div>
                 <span className="text-[var(--accent-acid)]">●</span>{' '}
-                <strong>Pzt &amp; Per 17:00 TRT</strong> — Haftalık seçki thread
+                <strong>Perşembe 17:00 TRT</strong> — Haftalık seçki thread (link sadece son tweette)
               </div>
               <div>
                 <span className="text-[var(--accent-red)]">●</span>{' '}
-                <strong>Cum &amp; Cmt 16:30 TRT</strong> — Bu gece radarı
+                <strong>Cuma 17:00 TRT</strong> — Bu gece radarı (linksiz)
               </div>
               <div>
-                <span className="text-[var(--ink-muted)]">●</span> Tekrar koruma:{' '}
-                <code>data/tweet-history.json</code>
+                <span className="text-[var(--ink-muted)]">●</span> Bütçe &amp; veri koruması: Yalnızca canlı veri + max 10 paylaşım/ay
               </div>
             </div>
             <div className="border-t border-[var(--border)] pt-3 text-[11px] text-[var(--ink-muted)]">

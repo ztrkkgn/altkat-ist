@@ -1,6 +1,6 @@
 {
   "weekly": {
-    "generatedAt": "2026-12-16T10:39:30.441Z",
+    "generatedAt": "2026-12-16T11:38:19.116Z",
     "mode": "weekly",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
@@ -75,8 +75,8 @@
       {
         "index": 1,
         "role": "lead",
-        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta caz & doğaçlama, bağımsız tiyatro, fanzin & film ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET @ Bova Sahne\nTam program & harita 👉 https://altkatist.xyz 🧵👇",
-        "weightedLength": 272,
+        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta caz & doğaçlama, bağımsız tiyatro, fanzin & film ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET @ Bova Sahne\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
+        "weightedLength": 258,
         "eventIds": [
           "bova-sahne-2026-12-16-mis-sokak-özgür-doğaçlama-quarte"
         ]
@@ -84,8 +84,8 @@
       {
         "index": 2,
         "role": "anadolu",
-        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 17 ARA 20:00 · 16MM YEREL BELGESEL & KISA FİLM S… @ Bina / Bant Mag. Havuz (BAĞIŞ USULÜ)\n▪ 20 ARA 21:30 · STÜDYO GECE KONSERİ: SAYKODELİK B… @ Moda Sahnesi (Stüdyo) (ASKIDA / 300₺)\n\nKadıköy & Moda takvimi 👉 https://altkatist.xyz",
-        "weightedLength": 275,
+        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 17 ARA 20:00 · 16MM YEREL BELGESEL & KISA FİLM S… @ Bina / Bant Mag. Havuz (BAĞIŞ USULÜ)\n▪ 20 ARA 21:30 · STÜDYO GECE KONSERİ: SAYKODELİK B… @ Moda Sahnesi (Stüdyo) (ASKIDA / 300₺)\n\nAvrupa yakası devamında 👇",
+        "weightedLength": 252,
         "eventIds": [
           "bina-havuz-2026-12-17-16mm-yerel-belgesel-kısa-film-se",
           "moda-sahnesi-2026-12-20-stüdyo-gece-konseri-saykodelik-b"
@@ -104,7 +104,7 @@
     ]
   },
   "tonight": {
-    "generatedAt": "2026-12-16T10:39:30.441Z",
+    "generatedAt": "2026-12-16T11:38:19.116Z",
     "mode": "tonight",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
@@ -157,8 +157,8 @@
       {
         "index": 1,
         "role": "single",
-        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 20:00 · DIY PUNK & HARDCORE GECESİ: PASLI… @ The Wall Kadıköy (200₺)\n▪ 21:30 · MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET @ Bova Sahne (280₺)\n\nBu gece ne var? Canlı radar ve harita 👉 https://altkatist.xyz",
-        "weightedLength": 259,
+        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 20:00 · DIY PUNK & HARDCORE GECESİ: PASLI… @ The Wall Kadıköy (200₺)\n▪ 21:30 · MİS SOKAK ÖZGÜR DOĞAÇLAMA QUARTET @ Bova Sahne (280₺)\n\nTam takvim & mekan haritası profildeki linkte.",
+        "weightedLength": 241,
         "eventIds": [
           "the-wall-kadikoy-2026-12-16-dıy-punk-hardcore-gecesi-paslı-ç",
           "bova-sahne-2026-12-16-mis-sokak-özgür-doğaçlama-quarte"

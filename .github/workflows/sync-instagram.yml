@@ -2,8 +2,8 @@ name: Sync Underground Instagram Calendars
 
 on:
   schedule:
-    # Her 6 saatte bir (İstanbul saatiyle 09:00, 15:00, 21:00, 03:00)
-    - cron: '0 0,6,12,18 * * *'
+    # Günde 1 kez (11:00 TRT / 08:00 UTC) — Apify'nin kredi kartsız $5 ücretsiz kotasına tam sığar ($0/ay)
+    - cron: '0 8 * * *'
   workflow_dispatch:
     inputs:
       adapter:

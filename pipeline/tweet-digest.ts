@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import type { UndergroundEvent, Venue } from '../src/types/domain.ts';
+import type { SyncReport, UndergroundEvent, Venue } from '../src/types/domain.ts';
 import { getIstanbulTodayIso } from '../src/lib/dateUtils.ts';
 import {
   composeDigestThread,
@@ -16,22 +16,29 @@ const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 const EVENTS_PATH = path.join(ROOT_DIR, 'public', 'data', 'events.json');
 const VENUES_PATH = path.join(ROOT_DIR, 'public', 'data', 'venues.json');
+const REPORT_PATH = path.join(ROOT_DIR, 'public', 'data', 'sync-report.json');
 const HISTORY_PATH = path.join(ROOT_DIR, 'data', 'tweet-history.json');
 const PREVIEW_PATH = path.join(ROOT_DIR, 'public', 'data', 'next-tweet-preview.json');
+
+// Hard monthly safety cap to guarantee X Pay-Per-Use budget can never run away
+const MAX_MONTHLY_TWEET_RUNS = 10;
 
 interface CliOptions {
   mode: DigestMode;
   dryRun: boolean;
   asThread: boolean;
+  allowFixture: boolean;
 }
 
 function parseArgs(argv: string[]): CliOptions {
   let mode: DigestMode = 'weekly';
   let dryRun = false;
+  let allowFixture = false;
   let asThread: boolean | undefined;
 
   for (const arg of argv) {
     if (arg === '--dry-run') dryRun = true;
+    else if (arg === '--allow-fixture') allowFixture = true;
     else if (arg === '--single') asThread = false;
     else if (arg === '--thread') asThread = true;
     else if (arg.startsWith('--mode=')) {
@@ -43,6 +50,7 @@ function parseArgs(argv: string[]): CliOptions {
   return {
     mode,
     dryRun,
+    allowFixture,
     asThread: asThread ?? mode === 'weekly',
   };
 }
@@ -57,9 +65,10 @@ async function readJsonSafe<T>(filePath: string, fallback: T): Promise<T> {
 
 export async function runTweetDigest(options: CliOptions) {
   const todayIso = getIstanbulTodayIso();
-  const [events, venues, history] = await Promise.all([
+  const [events, venues, report, history] = await Promise.all([
     readJsonSafe<UndergroundEvent[]>(EVENTS_PATH, []),
     readJsonSafe<Venue[]>(VENUES_PATH, []),
+    readJsonSafe<SyncReport | null>(REPORT_PATH, null),
     readJsonSafe<TweetHistoryStore>(HISTORY_PATH, {
       lastUpdatedAt: null,
       postedEventIds: [],
@@ -96,6 +105,26 @@ export async function runTweetDigest(options: CliOptions) {
     `${JSON.stringify({ ...existingPreview, [options.mode]: digest }, null, 2)}\n`,
     'utf-8'
   );
+
+  // Cost & authenticity safety guard 1: never spend X credits on simulated fixture data
+  if (!options.dryRun && !options.allowFixture && report?.adapter === 'fixture-replay') {
+    console.log(
+      '[ALTKAT X BOT] Bütçe/Veri Koruması: Şu an örnek (fixture-replay) veri aktif olduğu için X API harcaması yapılmadı. Canlı Instagram verisi (APIFY_TOKEN vb.) bağlandığında otomatik tweet atar.\n'
+    );
+    return { published: false, digest };
+  }
+
+  // Cost safety guard 2: enforce hard monthly tweet-run cap
+  const currentMonthPrefix = todayIso.slice(0, 7);
+  const monthlyRuns = history.history.filter((h) =>
+    h.postedAt.startsWith(currentMonthPrefix)
+  ).length;
+  if (!options.dryRun && monthlyRuns >= MAX_MONTHLY_TWEET_RUNS) {
+    console.log(
+      `[ALTKAT X BOT] Aylık bütçe limiti (${monthlyRuns}/${MAX_MONTHLY_TWEET_RUNS}) dolduğu için bu ay ek X harcaması durduruldu.\n`
+    );
+    return { published: false, digest };
+  }
 
   const authConfig = getXAuthConfigFromEnv(ROOT_DIR);
   if (options.dryRun || !authConfig) {

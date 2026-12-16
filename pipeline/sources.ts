@@ -93,7 +93,8 @@ export class ApifyInstagramAdapter implements SocialSourceAdapter {
       body: JSON.stringify({
         directUrls,
         resultsType: 'posts',
-        resultsLimit: 6,
+        // Keep within Apify's free $5/mo no-card quota (19 venues × 2 posts × 30d = 1,140 results)
+        resultsLimit: 2,
         addParentData: false,
       }),
     });

@@ -2,10 +2,10 @@ name: Post Underground Digest to X (@AltKatIst)
 
 on:
   schedule:
-    # Pazartesi ve Perşembe 17:00 TRT (14:00 UTC) — Haftanın Dikkat Çekenleri (thread)
-    - cron: '0 14 * * 1,4'
-    # Cuma ve Cumartesi 16:30 TRT (13:30 UTC) — Bu Gece Şehrin Altkatında
-    - cron: '30 13 * * 5,6'
+    # Perşembe 17:00 TRT (14:00 UTC) — Haftanın Dikkat Çekenleri (Link sadece son tweette -> ~$0.23)
+    - cron: '0 14 * * 4'
+    # Cuma 17:00 TRT (14:00 UTC) — Bu Gece Şehrin Altkatında (Linksiz -> ~$0.015)
+    - cron: '0 14 * * 5'
   workflow_dispatch:
     inputs:
       mode:
@@ -64,7 +64,7 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             MODE="${{ github.event.inputs.mode }}"
             DRY="${{ github.event.inputs.dry_run }}"
-          elif [ "${{ github.event.schedule }}" = "30 13 * * 5,6" ]; then
+          elif [ "${{ github.event.schedule }}" = "0 14 * * 5" ]; then
             MODE="tonight"
             DRY="false"
           else

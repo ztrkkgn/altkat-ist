@@ -293,7 +293,8 @@ export function composeDigestThread(
       options.mode === 'tonight'
         ? `⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n`
         : `⚡ HAFTANIN YERALTI SEÇKİSİ // ALTKAT İST\n`;
-    const footer = `\nBu gece ne var? Canlı radar ve harita 👉 ${siteUrl}`;
+    // Keep single tonight posts URL-free ($0.015 vs $0.20 X Link Tax); link is already in bio
+    const footer = `\nTam takvim & mekan haritası profildeki linkte.`;
     const built = fitLinesWithinLimit(
       header,
       ranked,
@@ -309,10 +310,9 @@ export function composeDigestThread(
       eventIds: built.usedIds,
     });
   } else {
-    // Multi-tweet weekly thread promoting https://altkatist.xyz:
-    // 1/ Lead hook + standout highlight + site promo
-    // 2/ Anadolu (Kadıköy / Moda / Hasanpaşa) picks
-    // 3/ Avrupa (Beyoğlu / Cihangir / Tomtom / Galata) picks
+    // Multi-tweet weekly thread optimized for X Pay-Per-Use Link Tax:
+    // - Tweet 1 & 2: URL-free ($0.015 each + higher X organic reach)
+    // - Final tweet ONLY: promotes https://altkatist.xyz ($0.20 once per thread)
     const anadolu = ranked.filter((r) => r.venue.side === 'anadolu');
     const avrupa = ranked.filter((r) => r.venue.side === 'avrupa');
 
@@ -329,7 +329,7 @@ export function composeDigestThread(
           `Bu hafta ${cats} ekseninde öne çıkan ${ranked.length} bağımsız sahne (kapıda nakit & askıda):`,
           ``,
           `Öne çıkan: ${truncateTitle(topSpot.event.title, maxTitleLen)} @ ${topSpot.venue.name}`,
-          `Tam program & harita 👉 ${siteUrl} 🧵👇`,
+          `Kadıköy & Beyoğlu seçkisi aşağıda 🧵👇`,
         ].join('\n')
       );
 
@@ -347,10 +347,13 @@ export function composeDigestThread(
     });
 
     if (anadolu.length > 0) {
+      const isFinalTweet = avrupa.length === 0;
       const built = fitLinesWithinLimit(
         `📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n`,
         anadolu,
-        `\nKadıköy & Moda takvimi 👉 ${siteUrl}`,
+        isFinalTweet
+          ? `\nTam program & mekan haritası 👉 ${siteUrl}`
+          : `\nAvrupa yakası devamında 👇`,
         true
       );
       const cleanText = sanitizeTweetCopy(built.text);
