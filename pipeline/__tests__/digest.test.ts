@@ -167,6 +167,10 @@ test('composeDigestThread keeps every tweet strictly within 280 X weighted chars
       `Tweet ${tw.index} exceeded 280 chars: ${tw.weightedLength}`
     );
     assert.ok(
+      tw.text.includes('https://altkatist.xyz'),
+      `Tweet ${tw.index} should promote https://altkatist.xyz: ${tw.text}`
+    );
+    assert.ok(
       !/github\.(?:io|com)/i.test(tw.text),
       `Tweet ${tw.index} must not include GitHub links: ${tw.text}`
     );
@@ -179,6 +183,7 @@ test('composeDigestThread keeps every tweet strictly within 280 X weighted chars
   const tonight = composeDigestThread(ranked, { mode: 'tonight', asThread: false });
   for (const tw of tonight.tweets) {
     assert.ok(tw.weightedLength <= X_MAX_WEIGHTED_CHARS);
+    assert.ok(tw.text.includes('https://altkatist.xyz'));
     assert.ok(!/github\.(?:io|com)/i.test(tw.text));
     assert.ok(!/biletix/i.test(tw.text));
   }

@@ -262,7 +262,8 @@ function sanitizeTweetCopy(text: string): string {
 
 /**
  * Composes an X-ready post or thread strictly respecting the 280-char limit.
- * Never includes GitHub links or mainstream ticketing brand names in tweet text.
+ * Promotes https://altkatist.xyz at the end of tweets and never includes
+ * GitHub URLs or mainstream ticketing brand names.
  */
 export function composeDigestThread(
   ranked: RankedEvent[],
@@ -272,13 +273,13 @@ export function composeDigestThread(
     asThread?: boolean;
   }
 ): DigestPreview {
-  const siteUrl = options.siteUrl ?? '';
+  const siteUrl = options.siteUrl ?? 'https://altkatist.xyz';
   const asThread = options.asThread ?? options.mode === 'weekly';
   const tweets: ComposedTweet[] = [];
 
   if (ranked.length === 0) {
     const text = sanitizeTweetCopy(
-      `ALTKAT // İST radar taraması aktif. Şu an yeni düşen yeraltı afişi bekleniyor — güncel takvim profildeki bağlantıda.`
+      `ALTKAT // İST yeraltı radarı aktif. İstanbul'un bağımsız bar konserleri ve oda tiyatroları tek takvimde:\n\n${siteUrl}`
     );
     tweets.push({
       index: 1,
@@ -292,7 +293,7 @@ export function composeDigestThread(
       options.mode === 'tonight'
         ? `⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n`
         : `⚡ HAFTANIN YERALTI SEÇKİSİ // ALTKAT İST\n`;
-    const footer = `\nTam takvim & mekan haritası profilde. #istanbul #yeraltı`;
+    const footer = `\nBu gece ne var? Canlı radar ve harita 👉 ${siteUrl}`;
     const built = fitLinesWithinLimit(
       header,
       ranked,
@@ -308,8 +309,8 @@ export function composeDigestThread(
       eventIds: built.usedIds,
     });
   } else {
-    // Multi-tweet weekly thread:
-    // 1/ Lead hook + standout highlight (no external GitHub links)
+    // Multi-tweet weekly thread promoting https://altkatist.xyz:
+    // 1/ Lead hook + standout highlight + site promo
     // 2/ Anadolu (Kadıköy / Moda / Hasanpaşa) picks
     // 3/ Avrupa (Beyoğlu / Cihangir / Tomtom / Galata) picks
     const anadolu = ranked.filter((r) => r.venue.side === 'anadolu');
@@ -320,16 +321,22 @@ export function composeDigestThread(
       .slice(0, 3)
       .join(', ');
 
-    const leadText = sanitizeTweetCopy(
-      [
-        `⚡ HAFTANIN YERALTI RADARI // ALTKAT İST`,
-        ``,
-        `Bu hafta ${cats} ekseninde öne çıkan ${ranked.length} bağımsız sahne (kapıda nakit & askıda bilet):`,
-        ``,
-        `Öne çıkan: ${truncateTitle(topSpot.event.title, 44)} @ ${topSpot.venue.name}`,
-        `Yakalar & saatler aşağıda 🧵👇`,
-      ].join('\n')
-    );
+    const buildLead = (maxTitleLen: number) =>
+      sanitizeTweetCopy(
+        [
+          `⚡ HAFTANIN YERALTI RADARI // ALTKAT İST`,
+          ``,
+          `Bu hafta ${cats} ekseninde öne çıkan ${ranked.length} bağımsız sahne (kapıda nakit & askıda):`,
+          ``,
+          `Öne çıkan: ${truncateTitle(topSpot.event.title, maxTitleLen)} @ ${topSpot.venue.name}`,
+          `Tam program & harita 👉 ${siteUrl} 🧵👇`,
+        ].join('\n')
+      );
+
+    let leadText = buildLead(38);
+    if (computeXWeightedLength(leadText) > X_MAX_WEIGHTED_CHARS) {
+      leadText = buildLead(24);
+    }
 
     tweets.push({
       index: 1,
@@ -343,7 +350,7 @@ export function composeDigestThread(
       const built = fitLinesWithinLimit(
         `📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n`,
         anadolu,
-        `\nMekan adresleri ve IG kaynakları profildeki takvimde.`,
+        `\nKadıköy & Moda takvimi 👉 ${siteUrl}`,
         true
       );
       const cleanText = sanitizeTweetCopy(built.text);
@@ -360,7 +367,7 @@ export function composeDigestThread(
       const built = fitLinesWithinLimit(
         `📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n`,
         avrupa,
-        `\nTüm program ve gece rotası profildeki takvimde.`,
+        `\nGece rotanı oluştur, takvimine ekle 👉 ${siteUrl}`,
         true
       );
       const cleanText = sanitizeTweetCopy(built.text);
