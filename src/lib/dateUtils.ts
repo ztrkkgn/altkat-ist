@@ -175,7 +175,7 @@ export function downloadEventsIcs(
     );
 
     lines.push('BEGIN:VEVENT');
-    lines.push(`UID:${ev.id}@altkat.ist`);
+    lines.push(`UID:${ev.id}@altkatist.xyz`);
     lines.push(`DTSTAMP:${stamp}`);
     lines.push(`DTSTART;TZID=Europe/Istanbul:${dtStart}`);
     lines.push(`DTEND;TZID=Europe/Istanbul:${dtEnd}`);
