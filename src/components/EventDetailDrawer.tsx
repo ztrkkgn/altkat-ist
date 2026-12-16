@@ -164,7 +164,7 @@ export const EventDetailDrawer: React.FC<EventDetailDrawerProps> = ({
                 {event.undergroundScore}/100
               </div>
               <div className="font-mono-tech text-[10px] text-[var(--ink-muted)]">
-                Biletix dışı bağımsız
+                Ana akım dışı bağımsız
               </div>
             </div>
 

@@ -131,7 +131,7 @@ export const SubmitGigModal: React.FC<SubmitGigModalProps> = ({
               // TOPLULUK & DIY BİLDİRİMİ
             </div>
             <h3 className="font-display text-2xl font-black uppercase">
-              RADARA ETKİNLİK DÜŞÜR (BİLETİX / ANA AKIM HARİÇ)
+              RADARA ETKİNLİK DÜŞÜR (ANA AKIM & ARENA HARİÇ)
             </h3>
           </div>
           <button

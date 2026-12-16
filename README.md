@@ -1,6 +1,6 @@
 # ALTKAT // İST — İstanbul Yeraltı Etkinlik Radarı
 
-> **Biletix'te yok. VIP loca yok. Kapıda nakit ve askıda bilet.**
+> **Ana akım bilet tekellerinde yok. VIP loca yok. Kapıda nakit ve askıda bilet.**
 > Kadıköy, Moda, Beyoğlu, Tomtom, Asmalımescit ve Galata'daki küçük bar konserleri, bağımsız oda tiyatroları, DIY punk geceleri, doğaçlama caz kulüpleri ve fanzin buluşmaları için **Instagram akışlarından otomatik beslenen** alternatif İstanbul etkinlik takvimi.
 >
 > **Canlı Site:** https://ztrkkgn.github.io/altkat-ist/ · **X (Twitter):** [@AltKatIst](https://x.com/AltKatIst)

@@ -279,7 +279,7 @@ export function App() {
       e.entryPolicy === 'suspended-ticket'
   ).length;
 
-  const tickerText = `BU GECE ANADOLU'DA ${kadikoyTonight} · AVRUPA'DA ${beyogluTonight} YERALTI ETKİNLİĞİ  ///  ${venues.length} KÜÇÜK MEKANIN INSTAGRAM AKIŞI CANLI TARANIYOR  ///  BİLETİX YOK · VIP LOCA YOK · KAPIDA NAKİT & ASKIDA BİLET  ///  SON TARAMA: ${
+  const tickerText = `BU GECE ANADOLU'DA ${kadikoyTonight} · AVRUPA'DA ${beyogluTonight} YERALTI ETKİNLİĞİ  ///  ${venues.length} KÜÇÜK MEKANIN INSTAGRAM AKIŞI CANLI TARANIYOR  ///  ANA AKIM DIŞI · VIP LOCA YOK · KAPIDA NAKİT & ASKIDA BİLET  ///  SON TARAMA: ${
     syncReport ? formatRelativeHours(syncReport.syncedAt).toUpperCase() : 'AZ ÖNCE'
   }  ///  ${syncReport?.mainstreamFilteredOut ?? 0} ANA AKIM REKLAMI OTOMATİK ELENDİ  ///  `;
 
@@ -414,7 +414,7 @@ export function App() {
                   <div>
                     <div className="inline-flex items-center gap-2 border border-[var(--accent-red)] bg-[var(--bg-card)] px-2.5 py-1 font-mono-tech text-[11px] font-bold tracking-widest text-[var(--accent-red)] uppercase">
                       <Flame className="h-3.5 w-3.5" />
-                      BİLETİX&apos;TE YOK · KAPIDA NAKİT · INSTAGRAM&apos;DAN OTOMATİK
+                      ANA AKIM DIŞI · KAPIDA NAKİT · INSTAGRAM&apos;DAN OTOMATİK
                     </div>
 
                     <h1 className="font-display mt-4 text-5xl leading-[0.88] font-black tracking-tight uppercase sm:text-7xl">
