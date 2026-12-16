@@ -161,32 +161,26 @@ test('composeDigestThread keeps every tweet strictly within 280 X weighted chars
 
   const thread = composeDigestThread(ranked, { mode: 'weekly', asThread: true });
   assert.ok(thread.tweets.length >= 2);
-  let urlCount = 0;
   for (const tw of thread.tweets) {
     assert.ok(
       tw.weightedLength <= X_MAX_WEIGHTED_CHARS,
       `Tweet ${tw.index} exceeded 280 chars: ${tw.weightedLength}`
     );
-    if (tw.text.includes('https://altkatist.xyz')) {
-      urlCount += 1;
-    }
     assert.ok(
-      !/github\.(?:io|com)/i.test(tw.text),
-      `Tweet ${tw.index} must not include GitHub links: ${tw.text}`
+      !/https?:\/\//i.test(tw.text) && !/\.[a-z]{2,4}\b/i.test(tw.text.replace(/\.\.\./g, '')),
+      `Tweet ${tw.index} must stay completely URL/domain-free to avoid X Link Tax: ${tw.text}`
     );
     assert.ok(
       !/biletix/i.test(tw.text),
       `Tweet ${tw.index} must not mention Biletix: ${tw.text}`
     );
   }
-  assert.equal(urlCount, 1, 'Weekly thread should only include URL on the final tweet to minimize X Link Tax');
-  assert.ok(thread.tweets[thread.tweets.length - 1].text.includes('https://altkatist.xyz'));
 
   const tonight = composeDigestThread(ranked, { mode: 'tonight', asThread: false });
   for (const tw of tonight.tweets) {
     assert.ok(tw.weightedLength <= X_MAX_WEIGHTED_CHARS);
     assert.ok(!/https?:\/\//i.test(tw.text), 'Tonight digest stays URL-free to avoid X Link Tax');
-    assert.ok(!/github\.(?:io|com)/i.test(tw.text));
+    assert.ok(!/\b[a-z0-9-]+\.(?:xyz|com|io|org|net)\b/i.test(tw.text));
     assert.ok(!/biletix/i.test(tw.text));
   }
 });

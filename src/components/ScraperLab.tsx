@@ -434,7 +434,7 @@ export const ScraperLab: React.FC<ScraperLabProps> = ({
             <div className="space-y-1.5 border-t border-[var(--border)] pt-3 text-[11px]">
               <div>
                 <span className="text-[var(--accent-acid)]">●</span>{' '}
-                <strong>Perşembe 17:00 TRT</strong> — Haftalık seçki thread (link sadece son tweette)
+                <strong>Perşembe 17:00 TRT</strong> — Haftalık seçki thread (linksiz, düşük API ücreti)
               </div>
               <div>
                 <span className="text-[var(--accent-red)]">●</span>{' '}

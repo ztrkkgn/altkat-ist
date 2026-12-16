@@ -253,8 +253,9 @@ const CATEGORY_LOWER_TR: Record<EventCategory, string> = {
 
 function sanitizeTweetCopy(text: string): string {
   return text
-    .replace(/https?:\/\/[^\s]*github\.(?:io|com)[^\s]*/gi, '')
-    .replace(/\bbiletix(?:'te|'te|'ten|'e|'i)?\b/gi, 'ana akım bilet siteleri')
+    .replace(/https?:\/\/\S+/gi, '')
+    .replace(/\b[a-z0-9-]+\.(?:xyz|com|io|org|net|co|tr)\b(?:\/\S*)?/gi, '')
+    .replace(/\bbiletix(?:'te|'ten|'e|'i)?\b/gi, 'ana akım bilet siteleri')
     .replace(/[ \t]{2,}/g, ' ')
     .replace(/\n{3,}/g, '\n\n')
     .trim();
@@ -262,8 +263,8 @@ function sanitizeTweetCopy(text: string): string {
 
 /**
  * Composes an X-ready post or thread strictly respecting the 280-char limit.
- * Promotes https://altkatist.xyz at the end of tweets and never includes
- * GitHub URLs or mainstream ticketing brand names.
+ * Strictly URL-free and bare-domain-free so X Pay-Per-Use stays at $0.015/post
+ * (avoiding the $0.200 Link Tax) and never mentions mainstream ticketing brands.
  */
 export function composeDigestThread(
   ranked: RankedEvent[],
@@ -279,7 +280,7 @@ export function composeDigestThread(
 
   if (ranked.length === 0) {
     const text = sanitizeTweetCopy(
-      `ALTKAT // İST yeraltı radarı aktif. İstanbul'un bağımsız bar konserleri ve oda tiyatroları tek takvimde:\n\n${siteUrl}`
+      `ALTKAT // İST yeraltı radarı aktif. İstanbul'un bağımsız bar konserleri ve oda tiyatroları profildeki bağlantıda.`
     );
     tweets.push({
       index: 1,
@@ -293,8 +294,7 @@ export function composeDigestThread(
       options.mode === 'tonight'
         ? `⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n`
         : `⚡ HAFTANIN YERALTI SEÇKİSİ // ALTKAT İST\n`;
-    // Keep single tonight posts URL-free ($0.015 vs $0.20 X Link Tax); link is already in bio
-    const footer = `\nTam takvim & mekan haritası profildeki linkte.`;
+    const footer = `\nTam takvim ve mekan haritası profildeki bağlantıda.`;
     const built = fitLinesWithinLimit(
       header,
       ranked,
@@ -310,9 +310,7 @@ export function composeDigestThread(
       eventIds: built.usedIds,
     });
   } else {
-    // Multi-tweet weekly thread optimized for X Pay-Per-Use Link Tax:
-    // - Tweet 1 & 2: URL-free ($0.015 each + higher X organic reach)
-    // - Final tweet ONLY: promotes https://altkatist.xyz ($0.20 once per thread)
+    // Multi-tweet weekly thread strictly URL-free ($0.015/post -> ~$0.045/thread)
     const anadolu = ranked.filter((r) => r.venue.side === 'anadolu');
     const avrupa = ranked.filter((r) => r.venue.side === 'avrupa');
 
@@ -352,7 +350,7 @@ export function composeDigestThread(
         `📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n`,
         anadolu,
         isFinalTweet
-          ? `\nTam program & mekan haritası 👉 ${siteUrl}`
+          ? `\nTam program ve mekan haritası profildeki bağlantıda.`
           : `\nAvrupa yakası devamında 👇`,
         true
       );
@@ -370,7 +368,7 @@ export function composeDigestThread(
       const built = fitLinesWithinLimit(
         `📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n`,
         avrupa,
-        `\nGece rotanı oluştur, takvimine ekle 👉 ${siteUrl}`,
+        `\nGece rotanı oluştur, tam takvim profildeki bağlantıda.`,
         true
       );
       const cleanText = sanitizeTweetCopy(built.text);

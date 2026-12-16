@@ -2,9 +2,9 @@ name: Post Underground Digest to X (@AltKatIst)
 
 on:
   schedule:
-    # Perşembe 17:00 TRT (14:00 UTC) — Haftanın Dikkat Çekenleri (Link sadece son tweette -> ~$0.23)
+    # Perşembe 17:00 TRT (14:00 UTC) — Haftanın Dikkat Çekenleri (linksiz 3 tweet -> ~$0.045)
     - cron: '0 14 * * 4'
-    # Cuma 17:00 TRT (14:00 UTC) — Bu Gece Şehrin Altkatında (Linksiz -> ~$0.015)
+    # Cuma 17:00 TRT (14:00 UTC) — Bu Gece Şehrin Altkatında (linksiz 1 tweet -> ~$0.015)
     - cron: '0 14 * * 5'
   workflow_dispatch:
     inputs:
