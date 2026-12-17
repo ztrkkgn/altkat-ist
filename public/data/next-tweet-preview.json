@@ -1,6 +1,6 @@
 {
   "weekly": {
-    "generatedAt": "2026-12-17T14:49:51.690Z",
+    "generatedAt": "2026-12-17T18:49:26.058Z",
     "mode": "weekly",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
@@ -14,6 +14,17 @@
         "startTime": "20:00",
         "priceLabel": "KAPIDA GİRİŞ",
         "score": 87
+      },
+      {
+        "eventId": "karga-kadikoy-2026-12-17-perşembe",
+        "title": "Perşembe",
+        "venueName": "Karga & kargART",
+        "neighborhood": "Kadıköy",
+        "side": "anadolu",
+        "date": "2026-12-17",
+        "startTime": "21:30",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 74.6
       },
       {
         "eventId": "dunia-kadikoy-2026-12-17-hansvar",
@@ -36,17 +47,6 @@
         "startTime": "",
         "priceLabel": "GİŞE 800₺",
         "score": 71.8
-      },
-      {
-        "eventId": "kumbaraci50-2026-12-17-bu-benim-çantam-bu-benim",
-        "title": "Bu Benim Çantam, Bu Benim",
-        "venueName": "Kumbaracı50",
-        "neighborhood": "Tomtom",
-        "side": "avrupa",
-        "date": "2026-12-17",
-        "startTime": "",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 71.2
       },
       {
         "eventId": "noh-extended-2026-12-18-hıfı-glvre",
@@ -75,8 +75,8 @@
       {
         "index": 1,
         "role": "lead",
-        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta bağımsız tiyatro, elektronik, caz & doğaçlama ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: ÇİÇU @ Asmalı Sahne\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
-        "weightedLength": 228,
+        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta bağımsız tiyatro, canlı müzik, elektronik ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: ÇİÇU @ Asmalı Sahne\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
+        "weightedLength": 224,
         "eventIds": [
           "asmalisahne-2026-12-17-çiçu"
         ]
@@ -84,9 +84,10 @@
       {
         "index": 2,
         "role": "anadolu",
-        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 17 ARA · HANSVAR @ Dunia Kadıköy\n▪ 20 ARA 15:00 · YILBAŞI PAZARI @ Arkaoda\n\nAvrupa yakası devamında 👇",
-        "weightedLength": 146,
+        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 17 ARA 21:30 · Perşembe @ Karga & kargART\n▪ 17 ARA · HANSVAR @ Dunia Kadıköy\n▪ 20 ARA 15:00 · YILBAŞI PAZARI @ Arkaoda\n\nAvrupa yakası devamında 👇",
+        "weightedLength": 190,
         "eventIds": [
+          "karga-kadikoy-2026-12-17-perşembe",
           "dunia-kadikoy-2026-12-17-hansvar",
           "arkaoda-2026-12-20-yılbaşı-pazarı"
         ]
@@ -94,19 +95,18 @@
       {
         "index": 3,
         "role": "avrupa",
-        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 17 ARA 20:00 · ÇİÇU @ Asmalı Sahne\n▪ 17 ARA · Bu Akşam(tonight) @ Bova Sahne (800₺)\n▪ 17 ARA · Bu Benim Çantam, Bu Benim @ Kumbaracı50\n▪ 18 ARA 01:00 · HIFI — GLVRE @ NOH Extended\n\nGece rotanı oluştur, tam takvim profildeki bağlantıda.",
-        "weightedLength": 279,
+        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 17 ARA 20:00 · ÇİÇU @ Asmalı Sahne\n▪ 17 ARA · Bu Akşam(tonight) @ Bova Sahne (800₺)\n▪ 18 ARA 01:00 · HIFI — GLVRE @ NOH Extended\n\nGece rotanı oluştur, tam takvim profildeki bağlantıda.",
+        "weightedLength": 228,
         "eventIds": [
           "asmalisahne-2026-12-17-çiçu",
           "bova-sahne-2026-12-17-bu-akşam-tonight",
-          "kumbaraci50-2026-12-17-bu-benim-çantam-bu-benim",
           "noh-extended-2026-12-18-hıfı-glvre"
         ]
       }
     ]
   },
   "tonight": {
-    "generatedAt": "2026-12-17T14:49:51.691Z",
+    "generatedAt": "2026-12-17T18:49:25.704Z",
     "mode": "tonight",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
@@ -120,6 +120,17 @@
         "startTime": "20:00",
         "priceLabel": "KAPIDA GİRİŞ",
         "score": 87
+      },
+      {
+        "eventId": "karga-kadikoy-2026-12-17-perşembe",
+        "title": "Perşembe",
+        "venueName": "Karga & kargART",
+        "neighborhood": "Kadıköy",
+        "side": "anadolu",
+        "date": "2026-12-17",
+        "startTime": "21:30",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 74.6
       },
       {
         "eventId": "dunia-kadikoy-2026-12-17-hansvar",
@@ -142,30 +153,19 @@
         "startTime": "",
         "priceLabel": "GİŞE 800₺",
         "score": 71.8
-      },
-      {
-        "eventId": "kumbaraci50-2026-12-17-bu-benim-çantam-bu-benim",
-        "title": "Bu Benim Çantam, Bu Benim",
-        "venueName": "Kumbaracı50",
-        "neighborhood": "Tomtom",
-        "side": "avrupa",
-        "date": "2026-12-17",
-        "startTime": "",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 71.2
       }
     ],
     "tweets": [
       {
         "index": 1,
         "role": "single",
-        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 20:00 · ÇİÇU @ Asmalı Sahne\n▪ 17 ARA · HANSVAR @ Dunia Kadıköy\n▪ 17 ARA · Bu Akşam(tonight) @ Bova Sahne (800₺)\n▪ 17 ARA · Bu Benim Çantam, Bu Benim @ Kumbaracı50\n\nTam takvim ve mekan haritası profildeki bağlantıda.",
-        "weightedLength": 276,
+        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 20:00 · ÇİÇU @ Asmalı Sahne\n▪ 21:30 · Perşembe @ Karga & kargART\n▪ 17 ARA · HANSVAR @ Dunia Kadıköy\n▪ 17 ARA · Bu Akşam(tonight) @ Bova Sahne (800₺)\n\nTam takvim ve mekan haritası profildeki bağlantıda.",
+        "weightedLength": 262,
         "eventIds": [
           "asmalisahne-2026-12-17-çiçu",
+          "karga-kadikoy-2026-12-17-perşembe",
           "dunia-kadikoy-2026-12-17-hansvar",
-          "bova-sahne-2026-12-17-bu-akşam-tonight",
-          "kumbaraci50-2026-12-17-bu-benim-çantam-bu-benim"
+          "bova-sahne-2026-12-17-bu-akşam-tonight"
         ]
       }
     ]

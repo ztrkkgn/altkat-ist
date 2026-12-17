@@ -37,6 +37,43 @@
     "isFeatured": true
   },
   {
+    "id": "karga-kadikoy-2026-12-17-perşembe",
+    "venueId": "karga-kadikoy",
+    "title": "Perşembe",
+    "subtitle": "21:30",
+    "lineup": [],
+    "category": "canli-muzik",
+    "tags": [
+      "yeraltı-sahne"
+    ],
+    "date": "2026-12-17",
+    "startTime": "21:30",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "17.12.2026 Perşembe 21:30 Rugrat",
+    "undergroundScore": 87,
+    "confidence": 75,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "xerox",
+    "posterPattern": "stripes",
+    "source": {
+      "platform": "instagram",
+      "handle": "kargakadikoy",
+      "postUrl": "https://www.instagram.com/p/DhDh-fNxzJi/",
+      "shortcode": "DhDh-fNxzJi",
+      "postedAt": "2026-12-17T15:45:22.000Z",
+      "rawCaption": "#kargakabin\n17.12.2026 Perşembe\n21:30\nRugrat\n\n#karga #kargakadıköy #birlikteveberaber",
+      "extractedSignals": [
+        "Sayısal tarih: \"17.12.2026\"",
+        "Saat: 21:30",
+        "Kategori: canli-muzik (skor 4)"
+      ]
+    },
+    "isFeatured": true
+  },
+  {
     "id": "dunia-kadikoy-2026-12-17-hansvar",
     "venueId": "dunia-kadikoy",
     "title": "HANSVAR",
@@ -143,6 +180,40 @@
         "Göreli tarih: \"bu gece / bugün\"",
         "Giriş ücreti: 800₺",
         "Kategori: caz-dogaclama (skor 14)"
+      ]
+    }
+  },
+  {
+    "id": "the-wall-kadikoy-2026-12-17-herkesin-eğleneceği-bir-şey-var",
+    "venueId": "the-wall-kadikoy",
+    "title": "herkesin eğleneceği bir şey var",
+    "lineup": [],
+    "category": "canli-muzik",
+    "tags": [
+      "yeraltı-sahne"
+    ],
+    "date": "2026-12-17",
+    "startTime": "",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "Bu gece herkesin eğleneceği bir şey var. “Neden bekarsın? Gerçek aşkı buldun mu? Yoksa bu bir illüzyon mu? Evliliğini sürdürebilecek misin? Ya da ortam çok bozdu sen mağaranda iyi misin?” Haydi gel. Hikayeler ve oyunlarla dolu sihirli bir gecede buluşalım. Sadece izlemenin ötesinde istediğin kadar mikrofon aldığın, sah",
+    "undergroundScore": 66,
+    "confidence": 54,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "xerox",
+    "posterPattern": "halftone",
+    "source": {
+      "platform": "instagram",
+      "handle": "thewallsaloon",
+      "postUrl": "https://www.instagram.com/p/DhD11P5R1ba/",
+      "shortcode": "DhD11P5R1ba",
+      "postedAt": "2026-12-17T18:44:27.000Z",
+      "rawCaption": "Bu gece herkesin eğleneceği bir şey var. “Neden bekarsın? Gerçek aşkı buldun mu? Yoksa bu bir illüzyon mu? Evliliğini sürdürebilecek misin? Ya da ortam çok bozdu sen mağaranda iyi misin?” Haydi gel. Hikayeler ve oyunlarla dolu sihirli bir gecede buluşalım.\n \nSadece izlemenin ötesinde istediğin kadar mikrofon aldığın, sahneye çıkıp gösteriye katıldığın, hediyelerle şımardığın, itiraflarla rahatladığın yeni nesil bir gösteriye hazır mısın?\n\nBiletler @bubilet ‘te! \n.\n.\n#özgüruysal #atakanözdoğan #thewallsaloon",
+      "extractedSignals": [
+        "Göreli tarih: \"bu gece / bugün\"",
+        "Kategori: canli-muzik (skor 4)"
       ]
     }
   },
