@@ -1,79 +1,5 @@
 [
   {
-    "id": "dunia-kadikoy-2026-12-16-bass-landed",
-    "venueId": "dunia-kadikoy",
-    "title": "BASS LANDED",
-    "subtitle": "16.12 / Wednesday",
-    "lineup": [
-      "@bass_landed"
-    ],
-    "category": "elektronik-dj",
-    "tags": [
-      "gece-set"
-    ],
-    "date": "2026-12-16",
-    "startTime": "",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "BASS LANDED - @bass_landed 16.12 / Wednesday",
-    "undergroundScore": 93,
-    "confidence": 62,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "acid",
-    "posterPattern": "crosshair",
-    "source": {
-      "platform": "instagram",
-      "handle": "duniakadikoy",
-      "postUrl": "https://www.instagram.com/p/Dg7p9ioiss6/",
-      "shortcode": "Dg7p9ioiss6",
-      "postedAt": "2026-12-14T14:21:22.000Z",
-      "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n16.12 / Wednesday\nBASS LANDED - @bass_landed\n\n17.12 / Thursday\nHANSVAR - @hansvar__\n\n18.12 / Friday\nLOW-END EXPERIMENTALISM:\nA:LINE - @aline.trax\nDASENFEKT - @_das.exe\nGRANUL - @granul.yuku\nMAUI - @____.maui.____\nSEMİ - @semidonmez\n\n19.12 / Saturday\nSENEM THE DQ - @senem_the_dq\nTINA & CAGDAS HBO -@nythea__ - @cagdashbo\n\n20.12 / Sunday\nEDDY BLACK - @_eddy.black_\nDJ YASS - @yasinatayilmaz\nYEJADES - @yejades\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
-      "extractedSignals": [
-        "Sayısal tarih: \"16.12\"",
-        "Kategori: elektronik-dj (skor 4)",
-        "Haftalık programdan gün bazlı ayrıştırıldı"
-      ]
-    },
-    "isFeatured": true
-  },
-  {
-    "id": "arkaoda-2026-12-16-yasemin-arın-konser-serpico",
-    "venueId": "arkaoda",
-    "title": "Yasemin Arın (Konser) & Serpico",
-    "lineup": [],
-    "category": "canli-muzik",
-    "tags": [
-      "yeraltı-sahne"
-    ],
-    "date": "2026-12-16",
-    "startTime": "",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "bugün #arkaoda —> Yasemin Arın (Konser) & Serpico 2018’den beri yazdığı şarkıları içtenlikle seslendiren Yasemin Arın, 16 Aralık’ta 6. geleneksel arkaoda konserinde. Arda Karaburçak (gitar/back vokal), Berke Köymen (davul) ve Kunter Kınacı (bas) eşlik ediyor.",
-    "undergroundScore": 93,
-    "confidence": 60,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "invert",
-    "posterPattern": "crosshair",
-    "source": {
-      "platform": "instagram",
-      "handle": "arkaoda",
-      "postUrl": "https://www.instagram.com/p/DhAUutjCI-N/",
-      "shortcode": "DhAUutjCI-N",
-      "postedAt": "2026-12-16T09:51:50.000Z",
-      "rawCaption": "bugün #arkaoda —> Yasemin Arın (Konser) & Serpico\n2018’den beri yazdığı şarkıları içtenlikle seslendiren Yasemin Arın, 16 Aralık’ta 6. geleneksel arkaoda konserinde. Arda Karaburçak (gitar/back vokal), Berke Köymen (davul) ve Kunter Kınacı (bas) eşlik ediyor.",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"16 aralık\"",
-        "Kategori: canli-muzik (skor 6)"
-      ]
-    },
-    "isFeatured": true
-  },
-  {
     "id": "asmalisahne-2026-12-17-çiçu",
     "venueId": "asmalisahne",
     "title": "ÇİÇU",
@@ -107,7 +33,8 @@
         "Saat: 20:00",
         "Kategori: bagimsiz-tiyatro (skor 4)"
       ]
-    }
+    },
+    "isFeatured": true
   },
   {
     "id": "dunia-kadikoy-2026-12-17-hansvar",
@@ -145,7 +72,8 @@
         "Kategori: elektronik-dj (skor 6)",
         "Haftalık programdan gün bazlı ayrıştırıldı"
       ]
-    }
+    },
+    "isFeatured": true
   },
   {
     "id": "kumbaraci50-2026-12-17-bu-benim-çantam-bu-benim",
@@ -183,6 +111,42 @@
     }
   },
   {
+    "id": "bova-sahne-2026-12-17-bu-akşam-tonight",
+    "venueId": "bova-sahne",
+    "title": "Bu Akşam(tonight)",
+    "lineup": [],
+    "category": "caz-dogaclama",
+    "tags": [
+      "caz",
+      "dogaclama"
+    ],
+    "date": "2026-12-17",
+    "startTime": "",
+    "entryPolicy": "indie-pass",
+    "priceLabel": "GİŞE 800₺",
+    "priceAmount": 800,
+    "description": "Bu Akşam(tonight): Türkiye’nin tecrübeli müzisyenlerinden Tamer Temel (saksafon), Ercüment Orkut (piyano) ve Cem Aksel ‘den (davul) oluşan TÖZ, caz ve çağdaş klasik müziğin kesiştiği performanslar sergileyen bir oluşum, bestelenmiş yapıların ve anlık doğaçlamaların sınırlarını zorlayarak dinleyiciyi derin ve özgün bir ",
+    "undergroundScore": 90,
+    "confidence": 69,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "amber",
+    "posterPattern": "waves",
+    "source": {
+      "platform": "instagram",
+      "handle": "bova_sahne",
+      "postUrl": "https://www.instagram.com/p/DhCoRJyA38J/",
+      "shortcode": "DhCoRJyA38J",
+      "postedAt": "2026-12-17T07:22:45.000Z",
+      "rawCaption": "Bu Akşam(tonight):\n\nTürkiye’nin tecrübeli müzisyenlerinden Tamer Temel (saksafon), Ercüment Orkut (piyano) ve Cem Aksel ‘den (davul) oluşan TÖZ, caz ve çağdaş klasik müziğin kesiştiği performanslar sergileyen bir oluşum,\nbestelenmiş yapıların ve anlık doğaçlamaların sınırlarını zorlayarak dinleyiciyi derin ve özgün bir ses dünyasına davet ediyor.\nCaz, çağdaş müzik ve özgür doğaçlamanın iç içe geçtiği bu özel performansta, anın kırılganlığı ile yapının derinliği buluşuyor.\n\n📍Mekan(place): Bova, Mis Sokak, İstanbul⁣\n\n🎫Giriş(entrance): 800 ₺⁣\nÖğrenci(student 18-25y): 400 ₺⁣ KONTENJAN İLE SINIRLIDIR. \n.⁣\n.⁣\n.⁣\n#bova #jazz #livemusic #istanbul #töztrio",
+      "extractedSignals": [
+        "Göreli tarih: \"bu gece / bugün\"",
+        "Giriş ücreti: 800₺",
+        "Kategori: caz-dogaclama (skor 14)"
+      ]
+    }
+  },
+  {
     "id": "noh-extended-2026-12-18-hıfı-glvre",
     "venueId": "noh-extended",
     "title": "HIFI — GLVRE",
@@ -215,6 +179,42 @@
         "Tarih eşleşmesi: \"18th december\"",
         "Saat aralığı: 01:00–04:00",
         "Kategori: elektronik-dj (skor 12)"
+      ]
+    }
+  },
+  {
+    "id": "the-wall-kadikoy-2026-12-18-rammstein-gecesi-yaklaşıyor",
+    "venueId": "the-wall-kadikoy",
+    "title": "Rammstein gecesi yaklaşıyor. 🔊⚡",
+    "subtitle": "​STAHL (Rammstein Tribute)",
+    "lineup": [],
+    "category": "canli-muzik",
+    "tags": [
+      "yeraltı-sahne"
+    ],
+    "date": "2026-12-18",
+    "startTime": "21:00",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "Rammstein gecesi yaklaşıyor. 🔊⚡ ​STAHL (Rammstein Tribute) 🗓️ 18 Aralık Cuma — 21:00 📍 The Wall Saloon & Performance ​Biletler Biletix’te, yerini şimdiden ayırt.",
+    "undergroundScore": 60,
+    "confidence": 78,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "vermilion",
+    "posterPattern": "grid",
+    "source": {
+      "platform": "instagram",
+      "handle": "thewallsaloon",
+      "postUrl": "https://www.instagram.com/p/Dg-Z6LwRtnZ/",
+      "shortcode": "Dg-Z6LwRtnZ",
+      "postedAt": "2026-12-15T15:58:40.000Z",
+      "rawCaption": "Rammstein gecesi yaklaşıyor. 🔊⚡\n​STAHL (Rammstein Tribute)\n\n🗓️ 18 Aralık Cuma — 21:00\n📍 The Wall Saloon & Performance\n\n​Biletler Biletix’te, yerini şimdiden ayırt.",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"18 aralık\"",
+        "Saat: 21:00",
+        "Kategori: canli-muzik (skor 4)"
       ]
     }
   },
@@ -332,6 +332,43 @@
       "extractedSignals": [
         "Tarih eşleşmesi: \"18.cuma\"",
         "Kategori: elektronik-dj (skor 8)"
+      ]
+    }
+  },
+  {
+    "id": "noh-extended-2026-12-19-19th-december-saturday-fosıl-mas",
+    "venueId": "noh-extended",
+    "title": "19TH DECEMBER SATURDAY — FOSIL — MASTY — OVERTUNE — HIFI — ARTSPACE",
+    "lineup": [],
+    "category": "elektronik-dj",
+    "tags": [
+      "plak-set",
+      "deneysel"
+    ],
+    "date": "2026-12-19",
+    "startTime": "22:00",
+    "endTime": "04:00",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "19TH DECEMBER SATURDAY — NOH EXTENDED — FOSIL — MASTY — OVERTUNE — HIFI — ARTSPACE — 22.00 - 04.00 — FOSIL—E. Berhan Yıldız, known as Fosil, is an Istanbul-based sound designer, producer, DJ, and the founder of Fossss Music. With over eight years of experience as an organizer, he has performed at prominent events like ",
+    "undergroundScore": 87,
+    "confidence": 78,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "vermilion",
+    "posterPattern": "waves",
+    "source": {
+      "platform": "instagram",
+      "handle": "nohextended",
+      "postUrl": "https://www.instagram.com/p/DhBLlNVoD3K/",
+      "shortcode": "DhBLlNVoD3K",
+      "postedAt": "2026-12-16T17:51:33.000Z",
+      "rawCaption": "19TH DECEMBER SATURDAY — NOH EXTENDED — FOSIL — MASTY — OVERTUNE — HIFI — ARTSPACE — 22.00 - 04.00 —\n\nFOSIL—E. Berhan Yıldız, known as Fosil, is an Istanbul-based sound designer, producer, DJ, and the founder of Fossss Music. With over eight years of experience as an organizer, he has performed at prominent events like Sónar Festival and across diverse international cities including Tbilisi, Tokyo, Bangkok, Belgrade, Nagoya, and Da Nang. Since 2015, his practice has been defined by an unconventional sonic language; blending emotional textures, cartoon samples, and atonal textures with off-grid rhythms and broken groove structures. He is also a member of the UK-based label Scuffed Recordings.\n\nMASTY—Based in Istanbul with roots in Ankara, Masty is a producer and DJ carving her profile through the electronic and experimental music scene and more. Known for beat-driven low frequencies, dub-soaked textures, fractured dancefloor grooves, plus adventurous sub-bass journeys, as she seeks to shape ever-evolving soundscapes.\n\nOVERTUNE—founder of the Chic! party series, DJ and vinyl selector with a wide musical range and an international performance history spanning from Moscow to Bangkok. Each of her sets explores a new side of the musical landscape, from familiar club sounds to rare electronic music for intimate spaces.\n\nPoster: @_melisac_",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"19th december\"",
+        "Saat aralığı: 22:00–04:00",
+        "Kategori: elektronik-dj (skor 24)"
       ]
     }
   },
@@ -517,6 +554,76 @@
       "extractedSignals": [
         "Tarih eşleşmesi: \"25 aralık\"",
         "Kategori: fanzin-gosterim (skor 5)"
+      ]
+    }
+  },
+  {
+    "id": "moda-sahnesi-2026-12-26-fransız-edebiyatının-güçlü-sesi-",
+    "venueId": "moda-sahnesi",
+    "title": "Fransız edebiyatının güçlü sesi Édouard Louis’nin çarpıcı romanı “Bir…",
+    "lineup": [],
+    "category": "bagimsiz-tiyatro",
+    "tags": [
+      "bağımsız-sahne"
+    ],
+    "date": "2026-12-26",
+    "startTime": "20:30",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "Fransız edebiyatının güçlü sesi Édouard Louis’nin çarpıcı romanı “Bir Kadının Kavgaları ve Dönüşümleri”, Kemal Aydoğan’ın yönetmenliği ve Onur Ünsal’ın tek kişilik performansıyla sahnede! moda sahnesi 25-26 aralık 20.30 26-27 aralık 16.00 Fişekhane 18 Aralık 20.30 Biletler @biletinial ‘da Yazan: Édouard Louis Çeviren: ",
+    "undergroundScore": 87,
+    "confidence": 78,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "amber",
+    "posterPattern": "stripes",
+    "source": {
+      "platform": "instagram",
+      "handle": "modasahnesi",
+      "postUrl": "https://www.instagram.com/p/DhCzrIZj9HZ/",
+      "shortcode": "DhCzrIZj9HZ",
+      "postedAt": "2026-12-17T09:01:04.000Z",
+      "rawCaption": "Fransız edebiyatının güçlü sesi Édouard Louis’nin çarpıcı romanı “Bir Kadının Kavgaları ve Dönüşümleri”,\nKemal Aydoğan’ın yönetmenliği ve Onur Ünsal’ın tek kişilik performansıyla sahnede!\n\nmoda sahnesi\n25-26 aralık 20.30\n26-27 aralık 16.00\n\nFişekhane\n18 Aralık 20.30\n\nBiletler @biletinial ‘da\n\nYazan: Édouard Louis\nÇeviren: Ayberk Erkay\nYöneten: Kemal Aydoğan\nOynayan: Onur Ünsal\nDekor Tasarımı: Bengi Günay\nKostüm Tasarımı: pcfg\nIşık Tasarımı: İrfan Varlı\nVisual Art: Ecem Dilan Köse\nVokal Koçu: Damla Pehlevan\nAfiş Tasarımı: İlknur Alparslan\nOyun tanıtım videosu: Enes Korkmaz\nOyun fotoğrafları: Orçun Kaya\nmoda sahnesi tv: Halil Serhan Köse\nDekor realizasyon: Osman Damla\nAsistanlar: Mesut Karakulak, Sevda Yeliz Nar\nVisual Art Asistanı: Barış Yılmaz\nTeşekkürler: pcfg",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"-26 aralık\"",
+        "Saat: 20:30",
+        "Kategori: bagimsiz-tiyatro (skor 7)"
+      ]
+    }
+  },
+  {
+    "id": "the-wall-kadikoy-2026-12-26-26-aralık-cumartesi-ikiye-on-kal",
+    "venueId": "the-wall-kadikoy",
+    "title": "26 Aralık Cumartesi İkiye On Kala akustik performansıyla The Wall…",
+    "subtitle": "The Wall Kadıköy",
+    "lineup": [],
+    "category": "canli-muzik",
+    "tags": [
+      "akustik"
+    ],
+    "date": "2026-12-26",
+    "startTime": "",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "26 Aralık Cumartesi İkiye On Kala akustik performansıyla The Wall Kadıköy sahnesinde! Açılış: Bi’duble. 🎶✨ 📍 The Wall Kadıköy 🎟️ Biletler Bubilet ve Aqtivite’de!",
+    "undergroundScore": 60,
+    "confidence": 60,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "invert",
+    "posterPattern": "waves",
+    "source": {
+      "platform": "instagram",
+      "handle": "thewallsaloon",
+      "postUrl": "https://www.instagram.com/p/Dg9RHaVhWy2/",
+      "shortcode": "Dg9RHaVhWy2",
+      "postedAt": "2026-12-15T05:32:19.000Z",
+      "rawCaption": "26 Aralık Cumartesi İkiye On Kala akustik performansıyla The Wall Kadıköy sahnesinde! Açılış: Bi’duble. 🎶✨\n📍 The Wall Kadıköy\n🎟️ Biletler Bubilet ve Aqtivite’de!",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"26 aralık\"",
+        "Kategori: canli-muzik (skor 7)"
       ]
     }
   },

@@ -1,10 +1,10 @@
 {
-  "syncedAt": "2026-12-16T11:49:23.754Z",
+  "syncedAt": "2026-12-17T14:49:27.564Z",
   "adapter": "apify-instagram",
-  "totalVenues": 19,
-  "totalPostsScanned": 56,
-  "totalEventsActive": 19,
-  "mainstreamFilteredOut": 18,
+  "totalVenues": 18,
+  "totalPostsScanned": 60,
+  "totalEventsActive": 22,
+  "mainstreamFilteredOut": 19,
   "posterOcrDetected": 0,
   "averageConfidence": 72,
   "venues": [
@@ -17,7 +17,7 @@
       "postsScanned": 4,
       "eventsExtracted": 4,
       "lastPostAt": "2026-12-16T11:14:33.000Z",
-      "durationMs": 72,
+      "durationMs": 118,
       "note": "Apify IG Scraper: 4 gönderi çekildi"
     },
     {
@@ -29,20 +29,20 @@
       "postsScanned": 3,
       "eventsExtracted": 3,
       "lastPostAt": "2026-12-15T13:01:04.000Z",
-      "durationMs": 107,
+      "durationMs": 106,
       "note": "Apify IG Scraper: 3 gönderi çekildi"
     },
     {
       "venueId": "bina-havuz",
       "venueName": "Bina / Bant Mag. Havuz",
-      "handle": "bina_kadikoy",
+      "handle": "bina.moda",
       "adapter": "apify-instagram",
       "status": "ok",
-      "postsScanned": 0,
-      "eventsExtracted": 0,
-      "lastPostAt": null,
-      "durationMs": 154,
-      "note": "Apify IG Scraper: 0 gönderi çekildi"
+      "postsScanned": 4,
+      "eventsExtracted": 4,
+      "lastPostAt": "2026-12-16T09:57:55.000Z",
+      "durationMs": 156,
+      "note": "Apify IG Scraper: 4 gönderi çekildi"
     },
     {
       "venueId": "dunia-kadikoy",
@@ -50,23 +50,23 @@
       "handle": "duniakadikoy",
       "adapter": "apify-instagram",
       "status": "ok",
-      "postsScanned": 3,
-      "eventsExtracted": 2,
-      "lastPostAt": "2026-12-15T19:59:03.000Z",
-      "durationMs": 95,
-      "note": "Apify IG Scraper: 3 gönderi çekildi"
+      "postsScanned": 4,
+      "eventsExtracted": 1,
+      "lastPostAt": "2026-12-17T12:53:51.000Z",
+      "durationMs": 101,
+      "note": "Apify IG Scraper: 4 gönderi çekildi"
     },
     {
       "venueId": "the-wall-kadikoy",
       "venueName": "The Wall Kadıköy",
-      "handle": "thewallkadikoy",
+      "handle": "thewallsaloon",
       "adapter": "apify-instagram",
       "status": "ok",
-      "postsScanned": 4,
+      "postsScanned": 3,
       "eventsExtracted": 3,
-      "lastPostAt": "2023-10-27T17:41:18.000Z",
-      "durationMs": 113,
-      "note": "Apify IG Scraper: 4 gönderi çekildi"
+      "lastPostAt": "2026-12-15T15:58:40.000Z",
+      "durationMs": 114,
+      "note": "Apify IG Scraper: 3 gönderi çekildi"
     },
     {
       "venueId": "kadikoy-boa",
@@ -77,7 +77,7 @@
       "postsScanned": 4,
       "eventsExtracted": 3,
       "lastPostAt": "2026-09-04T09:00:02.000Z",
-      "durationMs": 121,
+      "durationMs": 123,
       "note": "Apify IG Scraper: 4 gönderi çekildi"
     },
     {
@@ -88,7 +88,7 @@
       "status": "ok",
       "postsScanned": 4,
       "eventsExtracted": 2,
-      "lastPostAt": "2026-12-16T11:00:04.000Z",
+      "lastPostAt": "2026-12-17T09:01:04.000Z",
       "durationMs": 149,
       "note": "Apify IG Scraper: 4 gönderi çekildi"
     },
@@ -101,20 +101,20 @@
       "postsScanned": 2,
       "eventsExtracted": 1,
       "lastPostAt": "2026-08-19T10:54:52.000Z",
-      "durationMs": 140,
+      "durationMs": 141,
       "note": "Apify IG Scraper: 2 gönderi çekildi"
     },
     {
       "venueId": "bova-sahne",
       "venueName": "Bova Sahne",
-      "handle": "bovasahne",
+      "handle": "bova_sahne",
       "adapter": "apify-instagram",
       "status": "ok",
-      "postsScanned": 0,
-      "eventsExtracted": 0,
-      "lastPostAt": null,
-      "durationMs": 70,
-      "note": "Apify IG Scraper: 0 gönderi çekildi"
+      "postsScanned": 4,
+      "eventsExtracted": 4,
+      "lastPostAt": "2026-12-17T07:22:45.000Z",
+      "durationMs": 72,
+      "note": "Apify IG Scraper: 4 gönderi çekildi"
     },
     {
       "venueId": "sahika",
@@ -125,7 +125,7 @@
       "postsScanned": 3,
       "eventsExtracted": 2,
       "lastPostAt": "2026-12-16T11:30:15.000Z",
-      "durationMs": 43,
+      "durationMs": 44,
       "note": "Apify IG Scraper: 3 gönderi çekildi"
     },
     {
@@ -137,19 +137,7 @@
       "postsScanned": 4,
       "eventsExtracted": 4,
       "lastPostAt": "2026-12-13T18:34:28.000Z",
-      "durationMs": 85,
-      "note": "Apify IG Scraper: 4 gönderi çekildi"
-    },
-    {
-      "venueId": "mekan-arti",
-      "venueName": "Mekan Artı",
-      "handle": "mekanarti",
-      "adapter": "apify-instagram",
-      "status": "ok",
-      "postsScanned": 4,
-      "eventsExtracted": 2,
-      "lastPostAt": "2021-08-27T10:29:30.000Z",
-      "durationMs": 72,
+      "durationMs": 86,
       "note": "Apify IG Scraper: 4 gönderi çekildi"
     },
     {
@@ -160,8 +148,8 @@
       "status": "ok",
       "postsScanned": 4,
       "eventsExtracted": 4,
-      "lastPostAt": "2026-12-16T10:28:27.000Z",
-      "durationMs": 85,
+      "lastPostAt": "2026-12-16T17:51:33.000Z",
+      "durationMs": 88,
       "note": "Apify IG Scraper: 4 gönderi çekildi"
     },
     {
@@ -185,7 +173,7 @@
       "postsScanned": 1,
       "eventsExtracted": 1,
       "lastPostAt": "2026-12-16T10:45:57.000Z",
-      "durationMs": 112,
+      "durationMs": 113,
       "note": "Apify IG Scraper: 1 gönderi çekildi"
     },
     {
@@ -195,9 +183,9 @@
       "adapter": "apify-instagram",
       "status": "ok",
       "postsScanned": 4,
-      "eventsExtracted": 4,
+      "eventsExtracted": 2,
       "lastPostAt": "2026-12-15T16:02:42.000Z",
-      "durationMs": 89,
+      "durationMs": 92,
       "note": "Apify IG Scraper: 4 gönderi çekildi"
     },
     {
@@ -232,8 +220,8 @@
       "status": "ok",
       "postsScanned": 4,
       "eventsExtracted": 0,
-      "lastPostAt": "2026-12-15T09:00:03.000Z",
-      "durationMs": 106,
+      "lastPostAt": "2026-12-17T10:30:01.000Z",
+      "durationMs": 107,
       "note": "Apify IG Scraper: 4 gönderi çekildi"
     }
   ]
