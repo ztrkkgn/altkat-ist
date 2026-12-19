@@ -1,410 +1,42 @@
 [
   {
-    "id": "asmalisahne-2026-12-17-çiçu",
-    "venueId": "asmalisahne",
-    "title": "ÇİÇU",
-    "subtitle": "YEB Tiyatro",
-    "lineup": [],
-    "category": "bagimsiz-tiyatro",
-    "tags": [
-      "bağımsız-sahne"
-    ],
-    "date": "2026-12-17",
-    "startTime": "20:00",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "ÇİÇU YEB Tiyatro 17 Aralık 20 00 “İnsanın hiç olmazsa kavga edecek bir kimsesi olmalı, kavga bile birer mutluluk.” 1990, İstanbul. Tophane'de eski bir apartmanın çatı katı. Hayatın gerçekleriyle yüzleşen bir adam ve onun hayatına tanıklık eden bir kadın… Aynı odada, aynı hayatın içinde iki kişi. Ancak yalnızca biri can",
-    "undergroundScore": 99,
-    "confidence": 78,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "vermilion",
-    "posterPattern": "grid",
-    "source": {
-      "platform": "instagram",
-      "handle": "asmalisahne",
-      "postUrl": "https://www.instagram.com/p/Dg5iJkfpvKU/",
-      "shortcode": "Dg5iJkfpvKU",
-      "postedAt": "2026-12-13T18:34:28.000Z",
-      "rawCaption": "ÇİÇU\nYEB Tiyatro\n17 Aralık 20 00\n“İnsanın hiç olmazsa kavga edecek bir kimsesi olmalı, kavga bile birer mutluluk.”\n\n1990, İstanbul.\n\nTophane'de eski bir apartmanın çatı katı. Hayatın gerçekleriyle yüzleşen bir adam ve onun hayatına tanıklık eden bir kadın…\n\nAynı odada, aynı hayatın içinde iki kişi. Ancak yalnızca biri canlı.\nPeki, gerçekten hangisi yaşıyor?\n\nBir adamın yalnızlığıyla hesaplaşması, giderek sınırları belirsizleşen bir iddiaya dönüşür. Gerçek ile hayalin, aşk ile saplantının, özgürlük ile tutsaklığın birbirine karıştığı bu odada hiçbir şey göründüğü kadar basit değildir.\n\n24 saat. Bir iddia. Tek kazanan.\n\nPeki, bu iddiayı kim kazanacak?\n\nAziz Nesin'in güçlü kaleminden 1990 İstanbul'una uyarlanan “ÇİÇU”; insanın sevilme, anlaşılma ve bir başkasına ait olma arzusunu trajikomik bir anlatımla sahneye taşırken seyirciyi sıra dışı bir hesaplaşmaya tanıklık etmeye davet ediyor.",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"17 aralık\"",
-        "Saat: 20:00",
-        "Kategori: bagimsiz-tiyatro (skor 4)"
-      ]
-    },
-    "isFeatured": true
-  },
-  {
-    "id": "karga-kadikoy-2026-12-17-perşembe",
-    "venueId": "karga-kadikoy",
-    "title": "Perşembe",
-    "subtitle": "21:30",
-    "lineup": [],
-    "category": "canli-muzik",
-    "tags": [
-      "yeraltı-sahne"
-    ],
-    "date": "2026-12-17",
-    "startTime": "21:30",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "17.12.2026 Perşembe 21:30 Rugrat",
-    "undergroundScore": 87,
-    "confidence": 75,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "xerox",
-    "posterPattern": "stripes",
-    "source": {
-      "platform": "instagram",
-      "handle": "kargakadikoy",
-      "postUrl": "https://www.instagram.com/p/DhDh-fNxzJi/",
-      "shortcode": "DhDh-fNxzJi",
-      "postedAt": "2026-12-17T15:45:22.000Z",
-      "rawCaption": "#kargakabin\n17.12.2026 Perşembe\n21:30\nRugrat\n\n#karga #kargakadıköy #birlikteveberaber",
-      "extractedSignals": [
-        "Sayısal tarih: \"17.12.2026\"",
-        "Saat: 21:30",
-        "Kategori: canli-muzik (skor 4)"
-      ]
-    },
-    "isFeatured": true
-  },
-  {
-    "id": "dunia-kadikoy-2026-12-17-hansvar",
-    "venueId": "dunia-kadikoy",
-    "title": "HANSVAR",
-    "subtitle": "17.12 / Thursday",
-    "lineup": [
-      "@hansvar__"
-    ],
-    "category": "elektronik-dj",
-    "tags": [
-      "gece-set"
-    ],
-    "date": "2026-12-17",
-    "startTime": "",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "HANSVAR - @hansvar__ 17.12 / Thursday",
-    "undergroundScore": 93,
-    "confidence": 62,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "cobalt",
-    "posterPattern": "diagonal",
-    "source": {
-      "platform": "instagram",
-      "handle": "duniakadikoy",
-      "postUrl": "https://www.instagram.com/p/Dg7p9ioiss6/",
-      "shortcode": "Dg7p9ioiss6",
-      "postedAt": "2026-12-14T14:21:22.000Z",
-      "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n16.12 / Wednesday\nBASS LANDED - @bass_landed\n\n17.12 / Thursday\nHANSVAR - @hansvar__\n\n18.12 / Friday\nLOW-END EXPERIMENTALISM:\nA:LINE - @aline.trax\nDASENFEKT - @_das.exe\nGRANUL - @granul.yuku\nMAUI - @____.maui.____\nSEMİ - @semidonmez\n\n19.12 / Saturday\nSENEM THE DQ - @senem_the_dq\nTINA & CAGDAS HBO -@nythea__ - @cagdashbo\n\n20.12 / Sunday\nEDDY BLACK - @_eddy.black_\nDJ YASS - @yasinatayilmaz\nYEJADES - @yejades\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
-      "extractedSignals": [
-        "Sayısal tarih: \"17.12\"",
-        "Kategori: elektronik-dj (skor 6)",
-        "Haftalık programdan gün bazlı ayrıştırıldı"
-      ]
-    },
-    "isFeatured": true
-  },
-  {
-    "id": "kumbaraci50-2026-12-17-bu-benim-çantam-bu-benim",
-    "venueId": "kumbaraci50",
-    "title": "Bu Benim Çantam, Bu Benim",
-    "subtitle": "Yazan/ Yöneten: Tunç Şahin",
-    "lineup": [],
-    "category": "bagimsiz-tiyatro",
-    "tags": [
-      "bağımsız-sahne"
-    ],
-    "date": "2026-12-17",
-    "startTime": "",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "Bu Benim Çantam, Bu Benim 17 Aralık’da ilk kez Kumbaracı50’de👜👜👜 Yazan/ Yöneten: Tunç Şahin Oyuncu: Ayça Bildik",
-    "undergroundScore": 93,
-    "confidence": 60,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "amber",
-    "posterPattern": "stripes",
-    "source": {
-      "platform": "instagram",
-      "handle": "kumbaraci50",
-      "postUrl": "https://www.instagram.com/p/DgiPFKrNFpf/",
-      "shortcode": "DgiPFKrNFpf",
-      "postedAt": "2026-12-04T17:28:33.000Z",
-      "rawCaption": "Bu Benim Çantam, Bu Benim 17 Aralık’da ilk kez Kumbaracı50’de👜👜👜\n\nYazan/ Yöneten: Tunç Şahin \nOyuncu: Ayça Bildik",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"17 aralık\"",
-        "Kategori: bagimsiz-tiyatro (skor 2)"
-      ]
-    }
-  },
-  {
-    "id": "bova-sahne-2026-12-17-bu-akşam-tonight",
+    "id": "bova-sahne-2026-12-19-bu-akşam-2-süper-konser-birden-t",
     "venueId": "bova-sahne",
-    "title": "Bu Akşam(tonight)",
+    "title": "Bu Akşam 2 Süper Konser Birden (Two super concerts tonight);",
+    "subtitle": "20:00 - BERKAY ATA QUARTET",
     "lineup": [],
     "category": "caz-dogaclama",
     "tags": [
       "caz",
       "dogaclama"
     ],
-    "date": "2026-12-17",
-    "startTime": "",
+    "date": "2026-12-19",
+    "startTime": "20:00",
     "entryPolicy": "indie-pass",
     "priceLabel": "GİŞE 800₺",
     "priceAmount": 800,
-    "description": "Bu Akşam(tonight): Türkiye’nin tecrübeli müzisyenlerinden Tamer Temel (saksafon), Ercüment Orkut (piyano) ve Cem Aksel ‘den (davul) oluşan TÖZ, caz ve çağdaş klasik müziğin kesiştiği performanslar sergileyen bir oluşum, bestelenmiş yapıların ve anlık doğaçlamaların sınırlarını zorlayarak dinleyiciyi derin ve özgün bir ",
+    "description": "Bu Akşam 2 Süper Konser Birden (Two super concerts tonight); ⏰20:00 - BERKAY ATA QUARTET Gitar: Berkay Ata, Piyano: Saim Sarıçalı, Davul: Deniz Özsan, Bas: Güneş Sungur Berkay Ata Quartet, farklı dönemlerden caz standartlarına getirdiği düzenlemelerin yanı sıra grup üyelerinin bestelerinden oluşan bir repertuvar üzerin",
     "undergroundScore": 90,
-    "confidence": 69,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "amber",
-    "posterPattern": "waves",
-    "source": {
-      "platform": "instagram",
-      "handle": "bova_sahne",
-      "postUrl": "https://www.instagram.com/p/DhCoRJyA38J/",
-      "shortcode": "DhCoRJyA38J",
-      "postedAt": "2026-12-17T07:22:45.000Z",
-      "rawCaption": "Bu Akşam(tonight):\n\nTürkiye’nin tecrübeli müzisyenlerinden Tamer Temel (saksafon), Ercüment Orkut (piyano) ve Cem Aksel ‘den (davul) oluşan TÖZ, caz ve çağdaş klasik müziğin kesiştiği performanslar sergileyen bir oluşum,\nbestelenmiş yapıların ve anlık doğaçlamaların sınırlarını zorlayarak dinleyiciyi derin ve özgün bir ses dünyasına davet ediyor.\nCaz, çağdaş müzik ve özgür doğaçlamanın iç içe geçtiği bu özel performansta, anın kırılganlığı ile yapının derinliği buluşuyor.\n\n📍Mekan(place): Bova, Mis Sokak, İstanbul⁣\n\n🎫Giriş(entrance): 800 ₺⁣\nÖğrenci(student 18-25y): 400 ₺⁣ KONTENJAN İLE SINIRLIDIR. \n.⁣\n.⁣\n.⁣\n#bova #jazz #livemusic #istanbul #töztrio",
-      "extractedSignals": [
-        "Göreli tarih: \"bu gece / bugün\"",
-        "Giriş ücreti: 800₺",
-        "Kategori: caz-dogaclama (skor 14)"
-      ]
-    }
-  },
-  {
-    "id": "the-wall-kadikoy-2026-12-17-herkesin-eğleneceği-bir-şey-var",
-    "venueId": "the-wall-kadikoy",
-    "title": "herkesin eğleneceği bir şey var",
-    "lineup": [],
-    "category": "canli-muzik",
-    "tags": [
-      "yeraltı-sahne"
-    ],
-    "date": "2026-12-17",
-    "startTime": "",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "Bu gece herkesin eğleneceği bir şey var. “Neden bekarsın? Gerçek aşkı buldun mu? Yoksa bu bir illüzyon mu? Evliliğini sürdürebilecek misin? Ya da ortam çok bozdu sen mağaranda iyi misin?” Haydi gel. Hikayeler ve oyunlarla dolu sihirli bir gecede buluşalım. Sadece izlemenin ötesinde istediğin kadar mikrofon aldığın, sah",
-    "undergroundScore": 66,
-    "confidence": 54,
+    "confidence": 87,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
     "posterTheme": "xerox",
-    "posterPattern": "halftone",
+    "posterPattern": "grid",
     "source": {
       "platform": "instagram",
-      "handle": "thewallsaloon",
-      "postUrl": "https://www.instagram.com/p/DhD11P5R1ba/",
-      "shortcode": "DhD11P5R1ba",
-      "postedAt": "2026-12-17T18:44:27.000Z",
-      "rawCaption": "Bu gece herkesin eğleneceği bir şey var. “Neden bekarsın? Gerçek aşkı buldun mu? Yoksa bu bir illüzyon mu? Evliliğini sürdürebilecek misin? Ya da ortam çok bozdu sen mağaranda iyi misin?” Haydi gel. Hikayeler ve oyunlarla dolu sihirli bir gecede buluşalım.\n \nSadece izlemenin ötesinde istediğin kadar mikrofon aldığın, sahneye çıkıp gösteriye katıldığın, hediyelerle şımardığın, itiraflarla rahatladığın yeni nesil bir gösteriye hazır mısın?\n\nBiletler @bubilet ‘te! \n.\n.\n#özgüruysal #atakanözdoğan #thewallsaloon",
+      "handle": "bova_sahne",
+      "postUrl": "https://www.instagram.com/p/DhHwsLGiLAv/",
+      "shortcode": "DhHwsLGiLAv",
+      "postedAt": "2026-12-19T07:10:51.000Z",
+      "rawCaption": "Bu Akşam 2 Süper Konser Birden (Two super concerts tonight);\n\n⏰20:00 - BERKAY ATA QUARTET\n\nGitar: Berkay Ata,\nPiyano: Saim Sarıçalı,\nDavul: Deniz Özsan,\nBas: Güneş Sungur\n\nBerkay Ata Quartet, farklı dönemlerden caz standartlarına getirdiği düzenlemelerin yanı sıra grup üyelerinin bestelerinden oluşan bir repertuvar üzerinde çalışmaktadır. Geleneğin sunduğu ortak dili korurken kendi müzikal yönlerini keşfetmeye odaklanan grup, doğaçlama ve kolektif etkileşimi çalışmalarının merkezinde tutmaktadır.\n\n⏰22:30 - ECE GÖKSU “SINGS THE BEATLES”\n\nEce Göksu (v) \nEylül Biçer (g)\nAlper Yılmaz (b)\nMert Can Bilgin (d)\n\nGelmiş geçmiş en özel şarkıların sahibi The Beatles, caz müzisyenlerinin repertuvarlarında yer verdikleri grupların başında gelir. Ece Göksu bu konserde ‘’Yesterday’’, ‘’Come Together’’, ‘’While My Guitar Gently Weeps’’ gibi sevilen The Beatles şarkılarını gitarda Eylül Biçer, basta Alper Yılmaz ve davulda Mert Can Bilgin ’in eşlikleriyle seslendirecek.⁣\n\n📍Mekan(place): Bova, Mis Sokak, İstanbul⁣\n\n🎫Giriş(entrance): 800 ₺⁣\nÖğrenci(student 18-25y): 400 ₺⁣ KONTENJAN İLE SINIRLIDIR. \n.⁣\n.⁣\n.⁣\n#bova #jazz #livemusic #istanbul #beyoğlu",
       "extractedSignals": [
         "Göreli tarih: \"bu gece / bugün\"",
-        "Kategori: canli-muzik (skor 4)"
+        "Saat: 20:00",
+        "Giriş ücreti: 800₺",
+        "Kategori: caz-dogaclama (skor 13)"
       ]
-    }
-  },
-  {
-    "id": "noh-extended-2026-12-18-hıfı-glvre",
-    "venueId": "noh-extended",
-    "title": "HIFI — GLVRE",
-    "lineup": [],
-    "category": "elektronik-dj",
-    "tags": [
-      "techno"
-    ],
-    "date": "2026-12-18",
-    "startTime": "01:00",
-    "endTime": "04:00",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "— NOH EXTENDED — HIFI — GLVRE — 18TH DECEMBER — 01.00 - 04.00 — — GLVRE is an Istanbul-based dj and producer navigating the darker corners of electronic music. Rooted in electro, her sonic language draws from acid lines, industrial textures and raw, machine-driven rhythms. She creates intense atmospheres that blur the ",
-    "undergroundScore": 87,
-    "confidence": 78,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "acid",
-    "posterPattern": "halftone",
-    "source": {
-      "platform": "instagram",
-      "handle": "nohextended",
-      "postUrl": "https://www.instagram.com/p/DhAYzHRIUZR/",
-      "shortcode": "DhAYzHRIUZR",
-      "postedAt": "2026-12-16T10:28:27.000Z",
-      "rawCaption": "— NOH EXTENDED — HIFI — GLVRE — 18TH DECEMBER — 01.00 - 04.00 —\n—\nGLVRE is an Istanbul-based dj and producer navigating the darker corners of electronic music. Rooted in electro, her sonic language draws from acid lines, industrial textures and raw, machine-driven rhythms.\n\nShe creates intense atmospheres that blur the boundaries between the physical and emotional. Driven by a fascination with unconventional sounds, her sets weave together dark sonic layers, taking listeners beyond the ordinary and into a distinctive sonic world of her own.",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"18th december\"",
-        "Saat aralığı: 01:00–04:00",
-        "Kategori: elektronik-dj (skor 12)"
-      ]
-    }
-  },
-  {
-    "id": "the-wall-kadikoy-2026-12-18-rammstein-gecesi-yaklaşıyor",
-    "venueId": "the-wall-kadikoy",
-    "title": "Rammstein gecesi yaklaşıyor. 🔊⚡",
-    "subtitle": "​STAHL (Rammstein Tribute)",
-    "lineup": [],
-    "category": "canli-muzik",
-    "tags": [
-      "yeraltı-sahne"
-    ],
-    "date": "2026-12-18",
-    "startTime": "21:00",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "Rammstein gecesi yaklaşıyor. 🔊⚡ ​STAHL (Rammstein Tribute) 🗓️ 18 Aralık Cuma — 21:00 📍 The Wall Saloon & Performance ​Biletler Biletix’te, yerini şimdiden ayırt.",
-    "undergroundScore": 60,
-    "confidence": 78,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "vermilion",
-    "posterPattern": "grid",
-    "source": {
-      "platform": "instagram",
-      "handle": "thewallsaloon",
-      "postUrl": "https://www.instagram.com/p/Dg-Z6LwRtnZ/",
-      "shortcode": "Dg-Z6LwRtnZ",
-      "postedAt": "2026-12-15T15:58:40.000Z",
-      "rawCaption": "Rammstein gecesi yaklaşıyor. 🔊⚡\n​STAHL (Rammstein Tribute)\n\n🗓️ 18 Aralık Cuma — 21:00\n📍 The Wall Saloon & Performance\n\n​Biletler Biletix’te, yerini şimdiden ayırt.",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"18 aralık\"",
-        "Saat: 21:00",
-        "Kategori: canli-muzik (skor 4)"
-      ]
-    }
-  },
-  {
-    "id": "dunia-kadikoy-2026-12-18-low-end-experimentalism",
-    "venueId": "dunia-kadikoy",
-    "title": "Low-end Experimentalism",
-    "subtitle": "@aline.trax",
-    "lineup": [
-      "@aline.trax",
-      "@ayigalip",
-      "@granul.yuku",
-      "@____.maui.____",
-      "@semidonmez"
-    ],
-    "category": "elektronik-dj",
-    "tags": [
-      "deneysel"
-    ],
-    "date": "2026-12-18",
-    "startTime": "22:00",
-    "endTime": "04:00",
-    "entryPolicy": "indie-pass",
-    "priceLabel": "GİŞE 400₺",
-    "priceAmount": 400,
-    "description": "Low-end Experimentalism @aline.trax @ayigalip @granul.yuku @____.maui.____ @semidonmez Flyer: @helo13e7 22:00 - 04:00 Entrance: 400 TL 📅 18 December 📍 Dunia Kadıköy @duniakadikoy",
-    "undergroundScore": 84,
-    "confidence": 98,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "vermilion",
-    "posterPattern": "stripes",
-    "source": {
-      "platform": "instagram",
-      "handle": "duniakadikoy",
-      "postUrl": "https://www.instagram.com/p/Dg-1MUCC2Qz/",
-      "shortcode": "Dg-1MUCC2Qz",
-      "postedAt": "2026-12-15T19:59:03.000Z",
-      "rawCaption": "Low-end Experimentalism\n\n@aline.trax\n@ayigalip\n@granul.yuku\n@____.maui.____\n@semidonmez\n\nFlyer: @helo13e7\n\n22:00 - 04:00\nEntrance: 400 TL\n\n📅 18 December\n📍 Dunia Kadıköy @duniakadikoy",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"18 december\"",
-        "Saat aralığı: 22:00–04:00",
-        "Giriş ücreti: 400₺",
-        "Kategori: elektronik-dj (skor 6)"
-      ]
-    }
-  },
-  {
-    "id": "minimuzikhol-2026-12-18-reboot-dj-set",
-    "venueId": "minimuzikhol",
-    "title": "Reboot (DJ Set)",
-    "subtitle": "18 December, Friday",
-    "lineup": [],
-    "category": "elektronik-dj",
-    "tags": [
-      "gece-set"
-    ],
-    "date": "2026-12-18",
-    "doorsTime": "23:00",
-    "startTime": "23:00",
-    "entryPolicy": "door-cash",
-    "priceLabel": "00:00 ÖNCESİ ÜCRETSİZ",
-    "priceAmount": null,
-    "description": "Reboot takes the booth for the first time at MiniMuzikhol. 18 December, Friday Doors open at 23:00. Free entry before midnight. Tickets available at the door only.",
-    "undergroundScore": 87,
-    "confidence": 93,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "cobalt",
-    "posterPattern": "halftone",
-    "source": {
-      "platform": "instagram",
-      "handle": "minimuzikhol",
-      "postUrl": "https://www.instagram.com/p/Dgu616KKC9a/",
-      "shortcode": "Dgu616KKC9a",
-      "postedAt": "2026-12-09T15:40:54.000Z",
-      "rawCaption": "Reboot takes the booth for the first time at MiniMuzikhol. \n\n18 December, Friday\n\nDoors open at 23:00. \nFree entry before midnight. \nTickets available at the door only.\n\n#MiniMuzikhol #MM18",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"18 december\"",
-        "Kapı açılış: 23:00",
-        "Saat: 23:00",
-        "Giriş: 00:00 öncesi ücretsiz (sonrası kapıda)",
-        "Kategori: elektronik-dj (skor 6)"
-      ]
-    }
-  },
-  {
-    "id": "arkaoda-2026-12-18-sımulatıon-byron-yeates-ınterval",
-    "venueId": "arkaoda",
-    "title": "SIMULATION // Byron Yeates & Interval",
-    "lineup": [],
-    "category": "elektronik-dj",
-    "tags": [
-      "gece-set"
-    ],
-    "date": "2026-12-18",
-    "startTime": "",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "18.cuma #arkaoda —> SIMULATION // Byron Yeates & Interval Son zamanlardaki etkinlik serileriyle adından söz ettirmeyi başaran Simulation, İstanbul merkezli bir parti kolektifi olarak şehrin kaotik ama bir o kadar da büyüleyici uyumundan ilham alarak farklı mekanlar ve konseptlerde etkinlikler düzenliyor. Simulation, öz",
-    "undergroundScore": 87,
-    "confidence": 58,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "acid",
-    "posterPattern": "grid",
-    "source": {
-      "platform": "instagram",
-      "handle": "arkaoda",
-      "postUrl": "https://www.instagram.com/p/Dg7XjrwoJs6/",
-      "shortcode": "Dg7XjrwoJs6",
-      "postedAt": "2026-12-14T11:41:45.000Z",
-      "rawCaption": "18.cuma #arkaoda —> SIMULATION // Byron Yeates & Interval\nSon zamanlardaki etkinlik serileriyle adından söz ettirmeyi başaran Simulation, İstanbul merkezli bir parti kolektifi olarak şehrin kaotik ama bir o kadar da büyüleyici uyumundan ilham alarak farklı mekanlar\nve konseptlerde etkinlikler düzenliyor. Simulation, özellikle İstanbul ile bütünleşmiş selector sanatçılarla kurduğu bağ sayesinde, sadece bir parti kolektifi olmanın ötesine geçerek kuruluşundan bu yana kısa sürede kendi kitlesini oluşturmayı başardı.\n\nartwork: @jtamul",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"18.cuma\"",
-        "Kategori: elektronik-dj (skor 8)"
-      ]
-    }
+    },
+    "isFeatured": true
   },
   {
     "id": "noh-extended-2026-12-19-19th-december-saturday-fosıl-mas",
@@ -440,6 +72,78 @@
         "Tarih eşleşmesi: \"19th december\"",
         "Saat aralığı: 22:00–04:00",
         "Kategori: elektronik-dj (skor 24)"
+      ]
+    },
+    "isFeatured": true
+  },
+  {
+    "id": "karga-kadikoy-2026-12-19-cumartesi",
+    "venueId": "karga-kadikoy",
+    "title": "Cumartesi",
+    "subtitle": "22:00",
+    "lineup": [],
+    "category": "canli-muzik",
+    "tags": [
+      "yeraltı-sahne"
+    ],
+    "date": "2026-12-19",
+    "startTime": "22:00",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "19.12.2026 Cumartesi 22:00 Müştak & Mehmet",
+    "undergroundScore": 87,
+    "confidence": 75,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "vermilion",
+    "posterPattern": "halftone",
+    "source": {
+      "platform": "instagram",
+      "handle": "kargakadikoy",
+      "postUrl": "https://www.instagram.com/p/DhITG9yRnpF/",
+      "shortcode": "DhITG9yRnpF",
+      "postedAt": "2026-12-19T12:11:39.000Z",
+      "rawCaption": "#kargakabin\n19.12.2026 Cumartesi\n22:00\nMüştak & Mehmet\n\n#karga #kargakadıköy #birlikteveberaber",
+      "extractedSignals": [
+        "Sayısal tarih: \"19.12.2026\"",
+        "Saat: 22:00",
+        "Kategori: canli-muzik (skor 4)"
+      ]
+    }
+  },
+  {
+    "id": "bina-havuz-2026-12-19-22-00-venus-exotica-dj-set",
+    "venueId": "bina-havuz",
+    "title": "22:00 🌞 Venus Exotica [dj set]",
+    "lineup": [],
+    "category": "elektronik-dj",
+    "tags": [
+      "gece-set"
+    ],
+    "date": "2026-12-19",
+    "startTime": "22:00",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "Bugün 22:00 🌞 Venus Exotica [dj set]",
+    "undergroundScore": 87,
+    "confidence": 72,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "acid",
+    "posterPattern": "diagonal",
+    "source": {
+      "platform": "instagram",
+      "handle": "bina.moda",
+      "postUrl": "https://www.instagram.com/p/DhIGLmetWpf/",
+      "shortcode": "DhIGLmetWpf",
+      "postedAt": "2026-12-19T10:18:55.000Z",
+      "rawCaption": "Bugün 22:00 🌞 Venus Exotica [dj set]\n\n#VenusExotica #BantMagHavuz #BantMag #Bina #BinaModa",
+      "extractedSignals": [
+        "Göreli tarih: \"bu gece / bugün\"",
+        "Saat: 22:00",
+        "Kategori: elektronik-dj (skor 8)"
       ]
     }
   },
@@ -483,6 +187,41 @@
     }
   },
   {
+    "id": "arkaoda-2026-12-19-glvre",
+    "venueId": "arkaoda",
+    "title": "GLVRE",
+    "lineup": [],
+    "category": "elektronik-dj",
+    "tags": [
+      "darkwave",
+      "techno"
+    ],
+    "date": "2026-12-19",
+    "startTime": "",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "bugün #arkaoda —> GLVRE İstanbullu elektronik müzik sanatçısı GLVRE, electro, acid, industrial ve EBM’le karanlık, yoğun atmosferler kuruyor. Yeraltı sahnesinde sıkça çalıyor; enerjik, akıcı setleri electro/bas, prodüksiyonları duygusal, kasvetli ve gizemli sesler arasında dolaşıyor.",
+    "undergroundScore": 93,
+    "confidence": 54,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "acid",
+    "posterPattern": "grid",
+    "source": {
+      "platform": "instagram",
+      "handle": "arkaoda",
+      "postUrl": "https://www.instagram.com/p/DhIFv5BITzV/",
+      "shortcode": "DhIFv5BITzV",
+      "postedAt": "2026-12-19T10:15:32.000Z",
+      "rawCaption": "bugün #arkaoda —> GLVRE\nİstanbullu elektronik müzik sanatçısı GLVRE, electro, acid, industrial ve EBM’le karanlık, yoğun atmosferler kuruyor. Yeraltı sahnesinde sıkça çalıyor; enerjik, akıcı setleri electro/bas, prodüksiyonları duygusal, kasvetli ve gizemli sesler arasında dolaşıyor.",
+      "extractedSignals": [
+        "Göreli tarih: \"bu gece / bugün\"",
+        "Kategori: elektronik-dj (skor 10)"
+      ]
+    }
+  },
+  {
     "id": "arkaoda-2026-12-20-yılbaşı-pazarı",
     "venueId": "arkaoda",
     "title": "YILBAŞI PAZARI",
@@ -515,6 +254,42 @@
         "Sayısal tarih: \"20.12.2026\"",
         "Saat aralığı: 15:00–21:00",
         "Kategori: elektronik-dj (skor 6)"
+      ]
+    }
+  },
+  {
+    "id": "moda-sahnesi-2026-12-20-yeton-neziray-ın-yazdığı-senem-c",
+    "venueId": "moda-sahnesi",
+    "title": "Yeton Neziray’ın yazdığı, Senem Cevher’in çevirdiği ve Kemal…",
+    "lineup": [],
+    "category": "bagimsiz-tiyatro",
+    "tags": [
+      "bağımsız-sahne"
+    ],
+    "date": "2026-12-20",
+    "startTime": "16:00",
+    "endTime": "19:30",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "Yeton Neziray’ın yazdığı, Senem Cevher’in çevirdiği ve Kemal Aydoğan’ın yönettiği moda sahnesi’nin 2026–2027 sezonundaki yeni oyunu ÖRTBAS! Toplumsal konuları mizahi bir dille ele alan Arnavut asıllı Kosovalı yazar Yeton Neziray, bu oyununda seyirciyi sahnenin karşısına değil, kulise davet ediyor. Bir rejisöre yöneltil",
+    "undergroundScore": 93,
+    "confidence": 78,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "vermilion",
+    "posterPattern": "stripes",
+    "source": {
+      "platform": "instagram",
+      "handle": "modasahnesi",
+      "postUrl": "https://www.instagram.com/p/DhH9OuMltdz/",
+      "shortcode": "DhH9OuMltdz",
+      "postedAt": "2026-12-19T09:00:26.000Z",
+      "rawCaption": "Yeton Neziray’ın yazdığı, Senem Cevher’in çevirdiği ve Kemal Aydoğan’ın yönettiği moda sahnesi’nin 2026–2027 sezonundaki yeni oyunu ÖRTBAS!\n\nToplumsal konuları mizahi bir dille ele alan Arnavut asıllı Kosovalı yazar Yeton Neziray, bu oyununda seyirciyi sahnenin karşısına değil, kulise davet ediyor.\nBir rejisöre yöneltilen suçlama üzerine tiyatroya gelen Müfettiş, sorguya başlar. Ancak suçlamanın ne olduğunu uzun süre açıklamaz. Bilgiyi elinde tutarak sorgunun yönünü belirlemeye çalışan Müfettiş ile karşısında direnen Rejisör arasında gerilimli bir mücadele yaşanır.\nDevlet otoritesi ile tiyatro dünyasının ayrıcalıkları karşı karşıya gelir; sınıfsal gerilim ve önyargılar giderek belirginleşir.\n\n20 Aralık 16.00-19.30 (indirimli)\n\nKünye\nYazar: Yeton Neziray\nÇeviren: Senem Cevher\nYöneten: Kemal Aydoğan\nSahne tasarımı: Bengi Günay\nIşık Tasarımı: İrfan Varlı\nOynayanlar:\nMüfettiş: Timur Acar\nRejisör: Çetin Kaya\nRozi: Gamze Akça Özcan\nOyun Fotoğrafları: Orçun kaya\nmoda sahnesi tv sorumlusu: Halil Serhan Köse\nAsistanlar: Öykü Eraslan, Yaren Esin, Mesut Karakulak\nStajyer: Deniz Subaşı",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"20 aralık\"",
+        "Saat aralığı: 16:00–19:30",
+        "Kategori: bagimsiz-tiyatro (skor 6)"
       ]
     }
   },
@@ -811,6 +586,76 @@
     }
   },
   {
+    "id": "the-wall-kadikoy-2026-12-31-yeni-yıla-kadıköy-de-tek-gece-ik",
+    "venueId": "the-wall-kadikoy",
+    "title": "Yeni yıla Kadıköy’de tek gece, iki farklı atmosferle girmeye hazır…",
+    "lineup": [],
+    "category": "canli-muzik",
+    "tags": [
+      "yeraltı-sahne"
+    ],
+    "date": "2026-12-31",
+    "startTime": "",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "Yeni yıla Kadıköy’de tek gece, iki farklı atmosferle girmeye hazır mısın? 🎄🍸 31 Aralık gecesi The Wall Saloon & Performance’da yılın en keyifli kaçamağı başlıyor! İster alt katta nostaljinin ritmine kapıl, ister üst katta yabancı pop-rock ile coşkuyu zirveye taşı. 📍 Konum: Kadıköy 🔻 Alt Kat: 90’lar Parti 🔺 Üst Kat",
+    "undergroundScore": 60,
+    "confidence": 60,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "invert",
+    "posterPattern": "crosshair",
+    "source": {
+      "platform": "instagram",
+      "handle": "thewallsaloon",
+      "postUrl": "https://www.instagram.com/p/DhIJYbXhMLp/",
+      "shortcode": "DhIJYbXhMLp",
+      "postedAt": "2026-12-19T10:56:51.000Z",
+      "rawCaption": "Yeni yıla Kadıköy’de tek gece, iki farklı atmosferle girmeye hazır mısın? 🎄🍸\n31 Aralık gecesi The Wall Saloon & Performance’da yılın en keyifli kaçamağı başlıyor! İster alt katta nostaljinin ritmine kapıl, ister üst katta yabancı pop-rock ile coşkuyu zirveye taşı.\n📍 Konum: Kadıköy\n🔻 Alt Kat: 90’lar Parti\n🔺 Üst Kat: Yabancı Pop-Rock\n🥂 Üstelik biletlerde 1 içecek dahil!\n🎟️ Biletler Biletix’te!\n📞 Rezervasyon ve Bilgi: 0 505 605 52 59",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"31 aralık\"",
+        "Kategori: canli-muzik (skor 7)"
+      ]
+    }
+  },
+  {
+    "id": "moda-sahnesi-2027-01-11-bluescat",
+    "venueId": "moda-sahnesi",
+    "title": "blueScat",
+    "subtitle": "11 Ocak 20:30 (indirimli)",
+    "lineup": [],
+    "category": "canli-muzik",
+    "tags": [
+      "yeraltı-sahne"
+    ],
+    "date": "2027-01-11",
+    "startTime": "20:30",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "blueScat 11 Ocak 20:30 (indirimli) 🎟️ Biletler @biletinial‘da. Bir kadın ve bir erkek! Bir çok katlı rezidansta bir asansör. Dairelerine doğru çıkıyorlar. Asansör ara katların birinde aniden arızalanıyor. Bu birbirini hiç tanımayan kadın ve erkek kurtarılmayı beklemeye başlar. Kurtarılmayı beklerken zihinleri hiç durm",
+    "undergroundScore": 87,
+    "confidence": 78,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "vermilion",
+    "posterPattern": "grid",
+    "source": {
+      "platform": "instagram",
+      "handle": "modasahnesi",
+      "postUrl": "https://www.instagram.com/p/DhFYf0niA71/",
+      "shortcode": "DhFYf0niA71",
+      "postedAt": "2026-12-18T09:01:32.000Z",
+      "rawCaption": "blueScat\n11 Ocak 20:30 (indirimli)\n\n🎟️ Biletler @biletinial‘da.\n\nBir kadın ve bir erkek! Bir çok katlı rezidansta bir asansör. Dairelerine doğru çıkıyorlar. Asansör ara katların birinde aniden arızalanıyor. Bu birbirini hiç tanımayan kadın ve erkek kurtarılmayı beklemeye başlar. Kurtarılmayı beklerken zihinleri hiç durmadan dünyayı konuşmaya devam eder.\n\nBira Fabrikası, Dıkşın: Büyük Şans (Bigshoot), Ağaçların Kokusu adlı oyunları moda sahnesi’nde oynanan Fildişi sahilli yazar Koffi Kwahule bluescat oyununda bir kadın ile bir erkeği buluşturur. Bir mekân ve zamana sıkışmış bu kadın ve erkek birbirlerine zorunludurlar. Ancak bu sonsuza kadar sürecek bir zorunluk da değildir. Bir imdat freni trenin aniden durmasını her an sağlayabilir. Bir el, bir ağız korkuları her an sonlandırabilir!\n\nYazan: Koffi Kwahule\nÇeviren: Cemile Özyakan\nYöneten: Kemal Aydoğan\nSahne Tasarımı: Bengi Günay\nIşık Tasarımı: İrfan Varlı\nKostüm Tasarımı: PCFG\nKoreografi: Dilan Yoğun\nGörsel Tasarım: Cansu Köksal-Osman Kürşad Tuncer\nAfiş Tasarım: İlknur Alparslan\nFotoğraflar: Orçun Kaya\nmoda sahnesi TV: Halil Serhan Köse\nAsistanlar: Mesut Karakulak-Öykü Eraslan-Yaren Esin\nKoreografi Asistanı: Ece Çamlı\n\nOynayanlar:\nEzgi Çelik – Caner Cindoruk\n+18",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"11 ocak\"",
+        "Saat: 20:30",
+        "Kategori: canli-muzik (skor 1)"
+      ]
+    }
+  },
+  {
     "id": "moda-sahnesi-2027-01-13-babamı-kim-öldürdü",
     "venueId": "moda-sahnesi",
     "title": "Babamı Kim Öldürdü",
@@ -883,6 +728,42 @@
         "Tarih eşleşmesi: \"18 ocak\"",
         "Saat: 20:30",
         "Kategori: bagimsiz-tiyatro (skor 7)"
+      ]
+    }
+  },
+  {
+    "id": "asmalisahne-2027-01-18-nezaketle",
+    "venueId": "asmalisahne",
+    "title": "Nezaketle",
+    "subtitle": "Maslahat Tiyatro",
+    "lineup": [],
+    "category": "bagimsiz-tiyatro",
+    "tags": [
+      "bağımsız-sahne"
+    ],
+    "date": "2027-01-18",
+    "startTime": "20:30",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "Nezaketle Maslahat Tiyatro 18 Ocak 20 30 Nezaket kışın karanlıkta otobüste tıklım tıkış işe giden, bir misafir gelse mutfaktan çıkamayan, aman yeğenimi evladım gibi sahipleneyim, aman babamın hastane randevusu için koşturayım, aman şu kırılmasın, aman bu lafımdan incinmesin diye diye incelmekten kırılan herkes. Ağzında",
+    "undergroundScore": 99,
+    "confidence": 78,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "vermilion",
+    "posterPattern": "grid",
+    "source": {
+      "platform": "instagram",
+      "handle": "asmalisahne",
+      "postUrl": "https://www.instagram.com/p/DhFJBGhIVw0/",
+      "shortcode": "DhFJBGhIVw0",
+      "postedAt": "2026-12-18T06:45:47.000Z",
+      "rawCaption": "Nezaketle\nMaslahat Tiyatro\n18 Ocak 20 30\nNezaket kışın karanlıkta otobüste tıklım tıkış işe giden, bir misafir gelse mutfaktan çıkamayan, aman yeğenimi evladım gibi sahipleneyim, aman babamın hastane randevusu için koşturayım, aman şu kırılmasın, aman bu lafımdan incinmesin diye diye incelmekten kırılan herkes.\nAğzında altın kaşıkla doğmayan, oyunda da geçtiği üzere “öyle ablan gibi bir güzelliğin de yok ki iyi bir evlilik yapsan, bence yol yakınken mücadeleye başla, işin zor bu hayatta” diye genel tanıma uyan sen, ben, biz, o…\nİşte Nezaket hanım, ta kendisi.\nVe yalnız bir kadın, kozasında…\n.Önce kendi öz ailesi burnundan getirmiş. Umursamaz bir baba, ruh hastalıklı bir anne. Karlı bir ikindi sonrası okuldan gelip donmuş ellerini sobada ısıtmaya çalışırken, peynir tabağına kazara sallayacağı bir fazla çatal ihtimaliyle yolu kapıdaki Hacı Hasan amcanın eski Hippi boyalı hurda minibüsüne kadar ancak çıkabilen bir çaresiz insan. Nezaket hanım ince bir kadın.\nFinalde, onu yolcu edelim.\n'NEZAKET'LE",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"18 ocak\"",
+        "Saat: 20:30",
+        "Kategori: bagimsiz-tiyatro (skor 4)"
       ]
     }
   }
