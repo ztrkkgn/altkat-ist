@@ -1,63 +1,30 @@
 {
   "weekly": {
-    "generatedAt": "2026-12-19T13:47:37.456Z",
+    "generatedAt": "2026-12-21T07:46:27.977Z",
     "mode": "weekly",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
       {
-        "eventId": "bova-sahne-2026-12-19-bu-akşam-2-süper-konser-birden-t",
-        "title": "Bu Akşam 2 Süper Konser Birden (Two super concerts tonight);",
-        "venueName": "Bova Sahne",
-        "neighborhood": "Beyoğlu",
-        "side": "avrupa",
-        "date": "2026-12-19",
-        "startTime": "20:00",
-        "priceLabel": "GİŞE 800₺",
-        "score": 84.3
-      },
-      {
-        "eventId": "noh-extended-2026-12-19-19th-december-saturday-fosıl-mas",
-        "title": "19TH DECEMBER SATURDAY — FOSIL — MASTY — OVERTUNE — HIFI — ARTSPACE",
-        "venueName": "NOH Extended",
-        "neighborhood": "Tomtom",
-        "side": "avrupa",
-        "date": "2026-12-19",
-        "startTime": "22:00",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 80.4
-      },
-      {
-        "eventId": "karga-kadikoy-2026-12-19-cumartesi",
-        "title": "Cumartesi",
-        "venueName": "Karga & kargART",
-        "neighborhood": "Kadıköy",
-        "side": "anadolu",
-        "date": "2026-12-19",
-        "startTime": "22:00",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 66.6
-      },
-      {
-        "eventId": "dunia-kadikoy-2026-12-19-senem-the-dq",
-        "title": "SENEM THE DQ",
-        "venueName": "Dunia Kadıköy",
-        "neighborhood": "Kadıköy",
-        "side": "anadolu",
-        "date": "2026-12-19",
-        "startTime": "",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 75.7
-      },
-      {
-        "eventId": "moda-sahnesi-2026-12-20-yeton-neziray-ın-yazdığı-senem-c",
-        "title": "Yeton Neziray’ın yazdığı, Senem Cevher’in çevirdiği ve Kemal…",
+        "eventId": "moda-sahnesi-2026-12-21-moda-sahnesi-nde-bu-hafta",
+        "title": "moda sahnesi’nde bu hafta!",
         "venueName": "Moda Sahnesi (Stüdyo)",
         "neighborhood": "Moda",
         "side": "anadolu",
-        "date": "2026-12-20",
-        "startTime": "16:00",
+        "date": "2026-12-21",
+        "startTime": "",
         "priceLabel": "KAPIDA GİRİŞ",
-        "score": 70.7
+        "score": 70.9
+      },
+      {
+        "eventId": "tavern-cihangir-2026-12-22-bird-from-copenhagen-takeover",
+        "title": "Bird from Copenhagen Takeover",
+        "venueName": "Tavern",
+        "neighborhood": "Cihangir",
+        "side": "avrupa",
+        "date": "2026-12-22",
+        "startTime": "",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 79.2
       },
       {
         "eventId": "postane-istanbul-2026-12-25-creativemornings-istanbul-gönül",
@@ -69,101 +36,99 @@
         "startTime": "",
         "priceLabel": "KAPIDA GİRİŞ",
         "score": 67.4
+      },
+      {
+        "eventId": "the-wall-kadikoy-2026-12-26-26-aralık-cumartesi-ikiye-on-kal",
+        "title": "26 Aralık Cumartesi İkiye On Kala akustik performansıyla The Wall…",
+        "venueName": "The Wall Kadıköy",
+        "neighborhood": "Kadıköy",
+        "side": "anadolu",
+        "date": "2026-12-26",
+        "startTime": "",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 48
+      },
+      {
+        "eventId": "kumbaraci50-2026-12-27-mutfak-söyleşileri-sıradan-korku",
+        "title": "Mutfak Söyleşileri / Sıradan Korku Hikâyeleri",
+        "venueName": "Kumbaracı50",
+        "neighborhood": "Tomtom",
+        "side": "avrupa",
+        "date": "2026-12-27",
+        "startTime": "20:30",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 75.7
+      },
+      {
+        "eventId": "bova-sahne-2026-12-27-bu-hafta-thıs-week",
+        "title": "BU HAFTA / THIS WEEK",
+        "venueName": "Bova Sahne",
+        "neighborhood": "Beyoğlu",
+        "side": "avrupa",
+        "date": "2026-12-27",
+        "startTime": "",
+        "priceLabel": "GİŞE 800₺",
+        "score": 70
       }
     ],
     "tweets": [
       {
         "index": 1,
         "role": "lead",
-        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta caz & doğaçlama, elektronik, canlı müzik ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: Bu Akşam 2 Süper Konser Birden (Two… @ Bova Sahne\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
+        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta canlı müzik, elektronik, fanzin & film ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: moda sahnesi’nde bu hafta! @ Moda Sahnesi (Stüdyo)\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
         "weightedLength": 253,
         "eventIds": [
-          "bova-sahne-2026-12-19-bu-akşam-2-süper-konser-birden-t"
+          "moda-sahnesi-2026-12-21-moda-sahnesi-nde-bu-hafta"
         ]
       },
       {
         "index": 2,
         "role": "anadolu",
-        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 19 ARA 22:00 · Cumartesi @ Karga & kargART\n▪ 19 ARA · SENEM THE DQ @ Dunia Kadıköy\n▪ 20 ARA 16:00 · Yeton Neziray’ın yazdığı, Senem… @ Moda Sahnesi (Stüdyo)\n\nAvrupa yakası devamında 👇",
-        "weightedLength": 228,
+        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 21 ARA · moda sahnesi’nde bu hafta! @ Moda Sahnesi (Stüdyo)\n▪ 26 ARA · 26 Aralık Cumartesi İkiye On… @ The Wall Kadıköy\n\nAvrupa yakası devamında 👇",
+        "weightedLength": 194,
         "eventIds": [
-          "karga-kadikoy-2026-12-19-cumartesi",
-          "dunia-kadikoy-2026-12-19-senem-the-dq",
-          "moda-sahnesi-2026-12-20-yeton-neziray-ın-yazdığı-senem-c"
+          "moda-sahnesi-2026-12-21-moda-sahnesi-nde-bu-hafta",
+          "the-wall-kadikoy-2026-12-26-26-aralık-cumartesi-ikiye-on-kal"
         ]
       },
       {
         "index": 3,
         "role": "avrupa",
-        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 19 ARA 20:00 · Bu Akşam 2 Süper Konser Birden… @ Bova Sahne (800₺)\n▪ 19 ARA 22:00 · 19TH DECEMBER SATURDAY — FOSIL… @ NOH Extended\n\nGece rotanı oluştur, tam takvim profildeki bağlantıda.",
-        "weightedLength": 230,
+        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 22 ARA · Bird from Copenhagen Takeover @ Tavern\n▪ 25 ARA · CreativeMornings İstanbul: Gönül @ Postane İstanbul\n▪ 27 ARA 20:30 · Mutfak Söyleşileri / Sıradan… @ Kumbaracı50\n\nGece rotanı oluştur, tam takvim profildeki bağlantıda.",
+        "weightedLength": 275,
         "eventIds": [
-          "bova-sahne-2026-12-19-bu-akşam-2-süper-konser-birden-t",
-          "noh-extended-2026-12-19-19th-december-saturday-fosıl-mas"
+          "tavern-cihangir-2026-12-22-bird-from-copenhagen-takeover",
+          "postane-istanbul-2026-12-25-creativemornings-istanbul-gönül",
+          "kumbaraci50-2026-12-27-mutfak-söyleşileri-sıradan-korku"
         ]
       }
     ]
   },
   "tonight": {
-    "generatedAt": "2026-12-19T13:47:37.457Z",
+    "generatedAt": "2026-12-21T07:46:28.510Z",
     "mode": "tonight",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
       {
-        "eventId": "bova-sahne-2026-12-19-bu-akşam-2-süper-konser-birden-t",
-        "title": "Bu Akşam 2 Süper Konser Birden (Two super concerts tonight);",
-        "venueName": "Bova Sahne",
-        "neighborhood": "Beyoğlu",
-        "side": "avrupa",
-        "date": "2026-12-19",
-        "startTime": "20:00",
-        "priceLabel": "GİŞE 800₺",
-        "score": 84.3
-      },
-      {
-        "eventId": "noh-extended-2026-12-19-19th-december-saturday-fosıl-mas",
-        "title": "19TH DECEMBER SATURDAY — FOSIL — MASTY — OVERTUNE — HIFI — ARTSPACE",
-        "venueName": "NOH Extended",
-        "neighborhood": "Tomtom",
-        "side": "avrupa",
-        "date": "2026-12-19",
-        "startTime": "22:00",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 80.4
-      },
-      {
-        "eventId": "karga-kadikoy-2026-12-19-cumartesi",
-        "title": "Cumartesi",
-        "venueName": "Karga & kargART",
-        "neighborhood": "Kadıköy",
+        "eventId": "moda-sahnesi-2026-12-21-moda-sahnesi-nde-bu-hafta",
+        "title": "moda sahnesi’nde bu hafta!",
+        "venueName": "Moda Sahnesi (Stüdyo)",
+        "neighborhood": "Moda",
         "side": "anadolu",
-        "date": "2026-12-19",
-        "startTime": "22:00",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 66.6
-      },
-      {
-        "eventId": "dunia-kadikoy-2026-12-19-senem-the-dq",
-        "title": "SENEM THE DQ",
-        "venueName": "Dunia Kadıköy",
-        "neighborhood": "Kadıköy",
-        "side": "anadolu",
-        "date": "2026-12-19",
+        "date": "2026-12-21",
         "startTime": "",
         "priceLabel": "KAPIDA GİRİŞ",
-        "score": 75.7
+        "score": 70.9
       }
     ],
     "tweets": [
       {
         "index": 1,
         "role": "single",
-        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 20:00 · Bu Akşam 2 Süper Konser Birden… @ Bova Sahne (800₺)\n▪ 22:00 · 19TH DECEMBER SATURDAY — FOSIL… @ NOH Extended\n▪ 22:00 · Cumartesi @ Karga & kargART\n\nTam takvim ve mekan haritası profildeki bağlantıda.",
-        "weightedLength": 268,
+        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 21 ARA · moda sahnesi’nde bu hafta! @ Moda Sahnesi (Stüdyo)\n\nTam takvim ve mekan haritası profildeki bağlantıda.",
+        "weightedLength": 175,
         "eventIds": [
-          "bova-sahne-2026-12-19-bu-akşam-2-süper-konser-birden-t",
-          "noh-extended-2026-12-19-19th-december-saturday-fosıl-mas",
-          "karga-kadikoy-2026-12-19-cumartesi"
+          "moda-sahnesi-2026-12-21-moda-sahnesi-nde-bu-hafta"
         ]
       }
     ]

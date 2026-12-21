@@ -1,337 +1,40 @@
 [
   {
-    "id": "bova-sahne-2026-12-19-bu-akşam-2-süper-konser-birden-t",
-    "venueId": "bova-sahne",
-    "title": "Bu Akşam 2 Süper Konser Birden (Two super concerts tonight);",
-    "subtitle": "20:00 - BERKAY ATA QUARTET",
-    "lineup": [],
-    "category": "caz-dogaclama",
-    "tags": [
-      "caz",
-      "dogaclama"
-    ],
-    "date": "2026-12-19",
-    "startTime": "20:00",
-    "entryPolicy": "indie-pass",
-    "priceLabel": "GİŞE 800₺",
-    "priceAmount": 800,
-    "description": "Bu Akşam 2 Süper Konser Birden (Two super concerts tonight); ⏰20:00 - BERKAY ATA QUARTET Gitar: Berkay Ata, Piyano: Saim Sarıçalı, Davul: Deniz Özsan, Bas: Güneş Sungur Berkay Ata Quartet, farklı dönemlerden caz standartlarına getirdiği düzenlemelerin yanı sıra grup üyelerinin bestelerinden oluşan bir repertuvar üzerin",
-    "undergroundScore": 90,
-    "confidence": 87,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "xerox",
-    "posterPattern": "grid",
-    "source": {
-      "platform": "instagram",
-      "handle": "bova_sahne",
-      "postUrl": "https://www.instagram.com/p/DhHwsLGiLAv/",
-      "shortcode": "DhHwsLGiLAv",
-      "postedAt": "2026-12-19T07:10:51.000Z",
-      "rawCaption": "Bu Akşam 2 Süper Konser Birden (Two super concerts tonight);\n\n⏰20:00 - BERKAY ATA QUARTET\n\nGitar: Berkay Ata,\nPiyano: Saim Sarıçalı,\nDavul: Deniz Özsan,\nBas: Güneş Sungur\n\nBerkay Ata Quartet, farklı dönemlerden caz standartlarına getirdiği düzenlemelerin yanı sıra grup üyelerinin bestelerinden oluşan bir repertuvar üzerinde çalışmaktadır. Geleneğin sunduğu ortak dili korurken kendi müzikal yönlerini keşfetmeye odaklanan grup, doğaçlama ve kolektif etkileşimi çalışmalarının merkezinde tutmaktadır.\n\n⏰22:30 - ECE GÖKSU “SINGS THE BEATLES”\n\nEce Göksu (v) \nEylül Biçer (g)\nAlper Yılmaz (b)\nMert Can Bilgin (d)\n\nGelmiş geçmiş en özel şarkıların sahibi The Beatles, caz müzisyenlerinin repertuvarlarında yer verdikleri grupların başında gelir. Ece Göksu bu konserde ‘’Yesterday’’, ‘’Come Together’’, ‘’While My Guitar Gently Weeps’’ gibi sevilen The Beatles şarkılarını gitarda Eylül Biçer, basta Alper Yılmaz ve davulda Mert Can Bilgin ’in eşlikleriyle seslendirecek.⁣\n\n📍Mekan(place): Bova, Mis Sokak, İstanbul⁣\n\n🎫Giriş(entrance): 800 ₺⁣\nÖğrenci(student 18-25y): 400 ₺⁣ KONTENJAN İLE SINIRLIDIR. \n.⁣\n.⁣\n.⁣\n#bova #jazz #livemusic #istanbul #beyoğlu",
-      "extractedSignals": [
-        "Göreli tarih: \"bu gece / bugün\"",
-        "Saat: 20:00",
-        "Giriş ücreti: 800₺",
-        "Kategori: caz-dogaclama (skor 13)"
-      ]
-    },
-    "isFeatured": true
-  },
-  {
-    "id": "noh-extended-2026-12-19-19th-december-saturday-fosıl-mas",
-    "venueId": "noh-extended",
-    "title": "19TH DECEMBER SATURDAY — FOSIL — MASTY — OVERTUNE — HIFI — ARTSPACE",
-    "lineup": [],
-    "category": "elektronik-dj",
-    "tags": [
-      "plak-set",
-      "deneysel"
-    ],
-    "date": "2026-12-19",
-    "startTime": "22:00",
-    "endTime": "04:00",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "19TH DECEMBER SATURDAY — NOH EXTENDED — FOSIL — MASTY — OVERTUNE — HIFI — ARTSPACE — 22.00 - 04.00 — FOSIL—E. Berhan Yıldız, known as Fosil, is an Istanbul-based sound designer, producer, DJ, and the founder of Fossss Music. With over eight years of experience as an organizer, he has performed at prominent events like ",
-    "undergroundScore": 87,
-    "confidence": 78,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "vermilion",
-    "posterPattern": "waves",
-    "source": {
-      "platform": "instagram",
-      "handle": "nohextended",
-      "postUrl": "https://www.instagram.com/p/DhBLlNVoD3K/",
-      "shortcode": "DhBLlNVoD3K",
-      "postedAt": "2026-12-16T17:51:33.000Z",
-      "rawCaption": "19TH DECEMBER SATURDAY — NOH EXTENDED — FOSIL — MASTY — OVERTUNE — HIFI — ARTSPACE — 22.00 - 04.00 —\n\nFOSIL—E. Berhan Yıldız, known as Fosil, is an Istanbul-based sound designer, producer, DJ, and the founder of Fossss Music. With over eight years of experience as an organizer, he has performed at prominent events like Sónar Festival and across diverse international cities including Tbilisi, Tokyo, Bangkok, Belgrade, Nagoya, and Da Nang. Since 2015, his practice has been defined by an unconventional sonic language; blending emotional textures, cartoon samples, and atonal textures with off-grid rhythms and broken groove structures. He is also a member of the UK-based label Scuffed Recordings.\n\nMASTY—Based in Istanbul with roots in Ankara, Masty is a producer and DJ carving her profile through the electronic and experimental music scene and more. Known for beat-driven low frequencies, dub-soaked textures, fractured dancefloor grooves, plus adventurous sub-bass journeys, as she seeks to shape ever-evolving soundscapes.\n\nOVERTUNE—founder of the Chic! party series, DJ and vinyl selector with a wide musical range and an international performance history spanning from Moscow to Bangkok. Each of her sets explores a new side of the musical landscape, from familiar club sounds to rare electronic music for intimate spaces.\n\nPoster: @_melisac_",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"19th december\"",
-        "Saat aralığı: 22:00–04:00",
-        "Kategori: elektronik-dj (skor 24)"
-      ]
-    },
-    "isFeatured": true
-  },
-  {
-    "id": "karga-kadikoy-2026-12-19-cumartesi",
-    "venueId": "karga-kadikoy",
-    "title": "Cumartesi",
-    "subtitle": "22:00",
+    "id": "moda-sahnesi-2026-12-21-moda-sahnesi-nde-bu-hafta",
+    "venueId": "moda-sahnesi",
+    "title": "moda sahnesi’nde bu hafta!",
+    "subtitle": "21 Aralık - 27 Aralık haftalık programı",
     "lineup": [],
     "category": "canli-muzik",
     "tags": [
       "yeraltı-sahne"
     ],
-    "date": "2026-12-19",
-    "startTime": "22:00",
+    "date": "2026-12-21",
+    "startTime": "",
     "entryPolicy": "door-cash",
     "priceLabel": "KAPIDA GİRİŞ",
     "priceAmount": null,
-    "description": "19.12.2026 Cumartesi 22:00 Müştak & Mehmet",
+    "description": "moda sahnesi’nde bu hafta! 21 Aralık - 27 Aralık haftalık programı 🎟️Biletler @biletinial ‘da",
     "undergroundScore": 87,
-    "confidence": 75,
+    "confidence": 60,
     "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "vermilion",
-    "posterPattern": "halftone",
-    "source": {
-      "platform": "instagram",
-      "handle": "kargakadikoy",
-      "postUrl": "https://www.instagram.com/p/DhITG9yRnpF/",
-      "shortcode": "DhITG9yRnpF",
-      "postedAt": "2026-12-19T12:11:39.000Z",
-      "rawCaption": "#kargakabin\n19.12.2026 Cumartesi\n22:00\nMüştak & Mehmet\n\n#karga #kargakadıköy #birlikteveberaber",
-      "extractedSignals": [
-        "Sayısal tarih: \"19.12.2026\"",
-        "Saat: 22:00",
-        "Kategori: canli-muzik (skor 4)"
-      ]
-    }
-  },
-  {
-    "id": "bina-havuz-2026-12-19-22-00-venus-exotica-dj-set",
-    "venueId": "bina-havuz",
-    "title": "22:00 🌞 Venus Exotica [dj set]",
-    "lineup": [],
-    "category": "elektronik-dj",
-    "tags": [
-      "gece-set"
-    ],
-    "date": "2026-12-19",
-    "startTime": "22:00",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "Bugün 22:00 🌞 Venus Exotica [dj set]",
-    "undergroundScore": 87,
-    "confidence": 72,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "acid",
-    "posterPattern": "diagonal",
-    "source": {
-      "platform": "instagram",
-      "handle": "bina.moda",
-      "postUrl": "https://www.instagram.com/p/DhIGLmetWpf/",
-      "shortcode": "DhIGLmetWpf",
-      "postedAt": "2026-12-19T10:18:55.000Z",
-      "rawCaption": "Bugün 22:00 🌞 Venus Exotica [dj set]\n\n#VenusExotica #BantMagHavuz #BantMag #Bina #BinaModa",
-      "extractedSignals": [
-        "Göreli tarih: \"bu gece / bugün\"",
-        "Saat: 22:00",
-        "Kategori: elektronik-dj (skor 8)"
-      ]
-    }
-  },
-  {
-    "id": "dunia-kadikoy-2026-12-19-senem-the-dq",
-    "venueId": "dunia-kadikoy",
-    "title": "SENEM THE DQ",
-    "subtitle": "TINA & CAGDAS HBO -@nythea__ - @cagdashbo",
-    "lineup": [
-      "@senem_the_dq",
-      "@cagdashbo"
-    ],
-    "category": "elektronik-dj",
-    "tags": [
-      "gece-set"
-    ],
-    "date": "2026-12-19",
-    "startTime": "",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "SENEM THE DQ - @senem_the_dq TINA & CAGDAS HBO -@nythea__ - @cagdashbo 19.12 / Saturday",
-    "undergroundScore": 93,
-    "confidence": 62,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "vermilion",
-    "posterPattern": "diagonal",
-    "source": {
-      "platform": "instagram",
-      "handle": "duniakadikoy",
-      "postUrl": "https://www.instagram.com/p/Dg7p9ioiss6/",
-      "shortcode": "Dg7p9ioiss6",
-      "postedAt": "2026-12-14T14:21:22.000Z",
-      "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n16.12 / Wednesday\nBASS LANDED - @bass_landed\n\n17.12 / Thursday\nHANSVAR - @hansvar__\n\n18.12 / Friday\nLOW-END EXPERIMENTALISM:\nA:LINE - @aline.trax\nDASENFEKT - @_das.exe\nGRANUL - @granul.yuku\nMAUI - @____.maui.____\nSEMİ - @semidonmez\n\n19.12 / Saturday\nSENEM THE DQ - @senem_the_dq\nTINA & CAGDAS HBO -@nythea__ - @cagdashbo\n\n20.12 / Sunday\nEDDY BLACK - @_eddy.black_\nDJ YASS - @yasinatayilmaz\nYEJADES - @yejades\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
-      "extractedSignals": [
-        "Sayısal tarih: \"19.12\"",
-        "Kategori: elektronik-dj (skor 6)",
-        "Haftalık programdan gün bazlı ayrıştırıldı"
-      ]
-    }
-  },
-  {
-    "id": "arkaoda-2026-12-19-glvre",
-    "venueId": "arkaoda",
-    "title": "GLVRE",
-    "lineup": [],
-    "category": "elektronik-dj",
-    "tags": [
-      "darkwave",
-      "techno"
-    ],
-    "date": "2026-12-19",
-    "startTime": "",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "bugün #arkaoda —> GLVRE İstanbullu elektronik müzik sanatçısı GLVRE, electro, acid, industrial ve EBM’le karanlık, yoğun atmosferler kuruyor. Yeraltı sahnesinde sıkça çalıyor; enerjik, akıcı setleri electro/bas, prodüksiyonları duygusal, kasvetli ve gizemli sesler arasında dolaşıyor.",
-    "undergroundScore": 93,
-    "confidence": 54,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "acid",
-    "posterPattern": "grid",
-    "source": {
-      "platform": "instagram",
-      "handle": "arkaoda",
-      "postUrl": "https://www.instagram.com/p/DhIFv5BITzV/",
-      "shortcode": "DhIFv5BITzV",
-      "postedAt": "2026-12-19T10:15:32.000Z",
-      "rawCaption": "bugün #arkaoda —> GLVRE\nİstanbullu elektronik müzik sanatçısı GLVRE, electro, acid, industrial ve EBM’le karanlık, yoğun atmosferler kuruyor. Yeraltı sahnesinde sıkça çalıyor; enerjik, akıcı setleri electro/bas, prodüksiyonları duygusal, kasvetli ve gizemli sesler arasında dolaşıyor.",
-      "extractedSignals": [
-        "Göreli tarih: \"bu gece / bugün\"",
-        "Kategori: elektronik-dj (skor 10)"
-      ]
-    }
-  },
-  {
-    "id": "arkaoda-2026-12-20-yılbaşı-pazarı",
-    "venueId": "arkaoda",
-    "title": "YILBAŞI PAZARI",
-    "lineup": [],
-    "category": "elektronik-dj",
-    "tags": [
-      "gece-set"
-    ],
-    "date": "2026-12-20",
-    "startTime": "15:00",
-    "endTime": "21:00",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "20.12.2026 🎄YILBAŞI PAZARI Lokal ve yaratıcı üreticiler, dükkanlar, tasarımcılar yeni yıla özel bir Yılbaşı Pazarı için arkaoda’da buluşuyor. 15:00-21:00 saatleri arasında kurulacak pazarda çeşitli hediyelik ürünlerin yanı sıra, gün boyunca yılbaşı temalı müzikler meraklılarını bekliyor. 15:00–21:00 Yılbaşı Pazarı DJ’",
-    "undergroundScore": 93,
-    "confidence": 75,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "acid",
-    "posterPattern": "stripes",
-    "source": {
-      "platform": "instagram",
-      "handle": "arkaoda",
-      "postUrl": "https://www.instagram.com/p/DhAdU29IbLj/",
-      "shortcode": "DhAdU29IbLj",
-      "postedAt": "2026-12-16T11:14:33.000Z",
-      "rawCaption": "20.12.2026 🎄YILBAŞI PAZARI \nLokal ve yaratıcı üreticiler, dükkanlar, tasarımcılar yeni yıla özel bir Yılbaşı Pazarı için arkaoda’da buluşuyor. 15:00-21:00 saatleri arasında kurulacak pazarda çeşitli hediyelik ürünlerin yanı sıra, gün boyunca yılbaşı temalı müzikler meraklılarını bekliyor.\n\n15:00–21:00 Yılbaşı Pazarı\n\nDJ’ler:\n17:00 Prof. Umami\n19:00 Dubfactor\n21:00 El Clandestino",
-      "extractedSignals": [
-        "Sayısal tarih: \"20.12.2026\"",
-        "Saat aralığı: 15:00–21:00",
-        "Kategori: elektronik-dj (skor 6)"
-      ]
-    }
-  },
-  {
-    "id": "moda-sahnesi-2026-12-20-yeton-neziray-ın-yazdığı-senem-c",
-    "venueId": "moda-sahnesi",
-    "title": "Yeton Neziray’ın yazdığı, Senem Cevher’in çevirdiği ve Kemal…",
-    "lineup": [],
-    "category": "bagimsiz-tiyatro",
-    "tags": [
-      "bağımsız-sahne"
-    ],
-    "date": "2026-12-20",
-    "startTime": "16:00",
-    "endTime": "19:30",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "Yeton Neziray’ın yazdığı, Senem Cevher’in çevirdiği ve Kemal Aydoğan’ın yönettiği moda sahnesi’nin 2026–2027 sezonundaki yeni oyunu ÖRTBAS! Toplumsal konuları mizahi bir dille ele alan Arnavut asıllı Kosovalı yazar Yeton Neziray, bu oyununda seyirciyi sahnenin karşısına değil, kulise davet ediyor. Bir rejisöre yöneltil",
-    "undergroundScore": 93,
-    "confidence": 78,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "vermilion",
-    "posterPattern": "stripes",
-    "source": {
-      "platform": "instagram",
-      "handle": "modasahnesi",
-      "postUrl": "https://www.instagram.com/p/DhH9OuMltdz/",
-      "shortcode": "DhH9OuMltdz",
-      "postedAt": "2026-12-19T09:00:26.000Z",
-      "rawCaption": "Yeton Neziray’ın yazdığı, Senem Cevher’in çevirdiği ve Kemal Aydoğan’ın yönettiği moda sahnesi’nin 2026–2027 sezonundaki yeni oyunu ÖRTBAS!\n\nToplumsal konuları mizahi bir dille ele alan Arnavut asıllı Kosovalı yazar Yeton Neziray, bu oyununda seyirciyi sahnenin karşısına değil, kulise davet ediyor.\nBir rejisöre yöneltilen suçlama üzerine tiyatroya gelen Müfettiş, sorguya başlar. Ancak suçlamanın ne olduğunu uzun süre açıklamaz. Bilgiyi elinde tutarak sorgunun yönünü belirlemeye çalışan Müfettiş ile karşısında direnen Rejisör arasında gerilimli bir mücadele yaşanır.\nDevlet otoritesi ile tiyatro dünyasının ayrıcalıkları karşı karşıya gelir; sınıfsal gerilim ve önyargılar giderek belirginleşir.\n\n20 Aralık 16.00-19.30 (indirimli)\n\nKünye\nYazar: Yeton Neziray\nÇeviren: Senem Cevher\nYöneten: Kemal Aydoğan\nSahne tasarımı: Bengi Günay\nIşık Tasarımı: İrfan Varlı\nOynayanlar:\nMüfettiş: Timur Acar\nRejisör: Çetin Kaya\nRozi: Gamze Akça Özcan\nOyun Fotoğrafları: Orçun kaya\nmoda sahnesi tv sorumlusu: Halil Serhan Köse\nAsistanlar: Öykü Eraslan, Yaren Esin, Mesut Karakulak\nStajyer: Deniz Subaşı",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"20 aralık\"",
-        "Saat aralığı: 16:00–19:30",
-        "Kategori: bagimsiz-tiyatro (skor 6)"
-      ]
-    }
-  },
-  {
-    "id": "dunia-kadikoy-2026-12-20-eddy-black",
-    "venueId": "dunia-kadikoy",
-    "title": "EDDY BLACK",
-    "subtitle": "DJ YASS - @yasinatayilmaz",
-    "lineup": [
-      "@_eddy.black_",
-      "@yasinatayilmaz",
-      "@yejades"
-    ],
-    "category": "elektronik-dj",
-    "tags": [
-      "gece-set"
-    ],
-    "date": "2026-12-20",
-    "startTime": "",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "EDDY BLACK - @_eddy.black_ DJ YASS - @yasinatayilmaz YEJADES - @yejades 20.12 / Sunday",
-    "undergroundScore": 93,
-    "confidence": 62,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "vermilion",
+    "needsPosterOcr": true,
+    "posterTheme": "invert",
     "posterPattern": "waves",
     "source": {
       "platform": "instagram",
-      "handle": "duniakadikoy",
-      "postUrl": "https://www.instagram.com/p/Dg7p9ioiss6/",
-      "shortcode": "Dg7p9ioiss6",
-      "postedAt": "2026-12-14T14:21:22.000Z",
-      "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n16.12 / Wednesday\nBASS LANDED - @bass_landed\n\n17.12 / Thursday\nHANSVAR - @hansvar__\n\n18.12 / Friday\nLOW-END EXPERIMENTALISM:\nA:LINE - @aline.trax\nDASENFEKT - @_das.exe\nGRANUL - @granul.yuku\nMAUI - @____.maui.____\nSEMİ - @semidonmez\n\n19.12 / Saturday\nSENEM THE DQ - @senem_the_dq\nTINA & CAGDAS HBO -@nythea__ - @cagdashbo\n\n20.12 / Sunday\nEDDY BLACK - @_eddy.black_\nDJ YASS - @yasinatayilmaz\nYEJADES - @yejades\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
+      "handle": "modasahnesi",
+      "postUrl": "https://www.instagram.com/p/DhM5KooCZTo/",
+      "shortcode": "DhM5KooCZTo",
+      "postedAt": "2026-12-21T07:01:26.000Z",
+      "rawCaption": "moda sahnesi’nde bu hafta!\n21 Aralık - 27 Aralık haftalık programı\n\n🎟️Biletler @biletinial ‘da",
       "extractedSignals": [
-        "Sayısal tarih: \"20.12\"",
-        "Kategori: elektronik-dj (skor 4)",
-        "Haftalık programdan gün bazlı ayrıştırıldı"
+        "Tarih eşleşmesi: \"21 aralık\"",
+        "Kategori: canli-muzik (skor 1)",
+        "Afiş OCR kuyruğuna işaretlendi"
       ]
-    }
+    },
+    "isFeatured": true
   },
   {
     "id": "tavern-cihangir-2026-12-22-bird-from-copenhagen-takeover",
@@ -364,6 +67,43 @@
       "extractedSignals": [
         "Tarih eşleşmesi: \"22 december\"",
         "Kategori: elektronik-dj (skor 8)"
+      ]
+    },
+    "isFeatured": true
+  },
+  {
+    "id": "moda-sahnesi-2026-12-24-william-shakespeare-in-ölümsüz-t",
+    "venueId": "moda-sahnesi",
+    "title": "William Shakespeare’in ölümsüz tragedyası Othello,",
+    "subtitle": "24 Aralık saat 20.30’da moda sahnesi’nde.",
+    "lineup": [],
+    "category": "canli-muzik",
+    "tags": [
+      "yeraltı-sahne"
+    ],
+    "date": "2026-12-24",
+    "startTime": "20:30",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "William Shakespeare’in ölümsüz tragedyası Othello, 24 Aralık saat 20.30’da moda sahnesi’nde. Aşk, kıskançlık, tutku ve ihanetin karanlık hikâyesi. 🎭 24 Aralık | 20.30 📍 moda sahnesi 🎟️ Biletler Biletinial’da. Yazan: William Shakespeare Yöneten: Kemal Aydoğan Çeviren: Emine Ayhan Sahne Tasarımı: Bengi Günay Müzik: De",
+    "undergroundScore": 87,
+    "confidence": 78,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "vermilion",
+    "posterPattern": "halftone",
+    "source": {
+      "platform": "instagram",
+      "handle": "modasahnesi",
+      "postUrl": "https://www.instagram.com/p/DhKiEomCLxx/",
+      "shortcode": "DhKiEomCLxx",
+      "postedAt": "2026-12-20T09:01:15.000Z",
+      "rawCaption": "William Shakespeare’in ölümsüz tragedyası Othello,\n24 Aralık saat 20.30’da moda sahnesi’nde.\n\nAşk, kıskançlık, tutku ve ihanetin karanlık hikâyesi.\n\n🎭 24 Aralık | 20.30 📍 moda sahnesi\n🎟️ Biletler Biletinial’da.\n\nYazan: William Shakespeare\nYöneten: Kemal Aydoğan\nÇeviren: Emine Ayhan\nSahne Tasarımı: Bengi Günay\nMüzik: Dengin Ceyhan\nIşık Tasarımı: İrfan Varlı\nProjeksiyon Tasarımı: Okan Temizarabacı\nKondisyoner, Koreografi: Dilan Yoğun\nOynayanlar: Caner Cindoruk, Yılmaz Sütçü, Mert Şişmanlar, Yağmur Ilgım Öztekin, Seray Akülker, Ahmed Saka, Mesut Karakulak",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"24 aralık\"",
+        "Saat: 20:30",
+        "Kategori: canli-muzik (skor 1)"
       ]
     }
   },
@@ -505,6 +245,42 @@
         "Tarih eşleşmesi: \"27 aralık\"",
         "Saat: 20:30",
         "Kategori: bagimsiz-tiyatro (skor 9)"
+      ]
+    }
+  },
+  {
+    "id": "bova-sahne-2026-12-27-bu-hafta-thıs-week",
+    "venueId": "bova-sahne",
+    "title": "BU HAFTA / THIS WEEK",
+    "subtitle": "21 - 27 ARALIK / DECEMBER",
+    "lineup": [],
+    "category": "caz-dogaclama",
+    "tags": [
+      "caz"
+    ],
+    "date": "2026-12-27",
+    "startTime": "",
+    "entryPolicy": "indie-pass",
+    "priceLabel": "GİŞE 800₺",
+    "priceAmount": 800,
+    "description": "BU HAFTA / THIS WEEK 21 - 27 ARALIK / DECEMBER 📍Mekan(place): Bova Sahne, Mis Sokak, İstanbul⁣ 🎫Giriş(entrance): 800 ₺⁣ Öğrenci(student 18-25y): 400 ₺⁣ KONTENJAN İLE SINIRLIDIR. .⁣ .⁣ .⁣",
+    "undergroundScore": 84,
+    "confidence": 75,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "xerox",
+    "posterPattern": "crosshair",
+    "source": {
+      "platform": "instagram",
+      "handle": "bova_sahne",
+      "postUrl": "https://www.instagram.com/p/DhK3NuzAOKa/",
+      "shortcode": "DhK3NuzAOKa",
+      "postedAt": "2026-12-20T12:05:35.000Z",
+      "rawCaption": "BU HAFTA / THIS WEEK\n21 - 27 ARALIK / DECEMBER\n\n📍Mekan(place): Bova Sahne, Mis Sokak, İstanbul⁣\n\n🎫Giriş(entrance): 800 ₺⁣\nÖğrenci(student 18-25y): 400 ₺⁣ KONTENJAN İLE SINIRLIDIR. \n.⁣\n.⁣\n.⁣\n#bova #jazz #livemusic #istanbul #thisweek",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"27 aralık\"",
+        "Giriş ücreti: 800₺",
+        "Kategori: caz-dogaclama (skor 7)"
       ]
     }
   },
