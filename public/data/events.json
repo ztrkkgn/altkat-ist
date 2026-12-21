@@ -109,6 +109,47 @@
     "isFeatured": true
   },
   {
+    "id": "dunia-kadikoy-2026-12-23-mustone",
+    "venueId": "dunia-kadikoy",
+    "title": "MUSTONE",
+    "subtitle": "EMİR - @emirerdnmz",
+    "lineup": [
+      "@mustoone94",
+      "@emirerdnmz",
+      "@berkayterzibasi",
+      "@klangimdunkeln"
+    ],
+    "category": "elektronik-dj",
+    "tags": [
+      "gece-set"
+    ],
+    "date": "2026-12-23",
+    "startTime": "",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "MUSTONE - @mustoone94 EMİR - @emirerdnmz OBSKURE - @berkayterzibasi KLANGIMDUNKELN - @klangimdunkeln 23.12 / Wednesday",
+    "undergroundScore": 93,
+    "confidence": 62,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "acid",
+    "posterPattern": "halftone",
+    "source": {
+      "platform": "instagram",
+      "handle": "duniakadikoy",
+      "postUrl": "https://www.instagram.com/p/DhNwWu2C5k5/",
+      "shortcode": "DhNwWu2C5k5",
+      "postedAt": "2026-12-21T15:03:29.000Z",
+      "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n23.12 / Wednesday\n@bann.kollektiv :\nMUSTONE - @mustoone94\nEMİR - @emirerdnmz\nOBSKURE - @berkayterzibasi\nKLANGIMDUNKELN - @klangimdunkeln\n\n24.12 / Thursday\nBERENALP - @berenalp____________\n\n25.12 / Friday\nLEVEL 03: @foundersrecords 3ᴿᴰ ANNIVERSARY:\nPERJOOO - @parsa_mrdi\nRET - @umituret\nMANI - @manimofidii\nPERSHAN - @_.pershan\nYIGITCO B2B MONOMAD - @yigitco.23 - @monomad23\n\n26.12 / Saturday\n@flowcore.collective :\nKUZEN - @kuzenflow\nGUNSELX - @gunselx\nALICAN - @all.i.can.music\nSARPT - @sarpterlemez\nOGIMARU - @ogi.maru\n\n27.12 / Sunday\nOPEN DECKS · EMAIL US FOR SLOTS!\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
+      "extractedSignals": [
+        "Sayısal tarih: \"23.12\"",
+        "Kategori: elektronik-dj (skor 8)",
+        "Haftalık programdan gün bazlı ayrıştırıldı"
+      ]
+    }
+  },
+  {
     "id": "moda-sahnesi-2026-12-24-william-shakespeare-in-ölümsüz-t",
     "venueId": "moda-sahnesi",
     "title": "William Shakespeare’in ölümsüz tragedyası Othello,",
@@ -145,6 +186,127 @@
     }
   },
   {
+    "id": "dunia-kadikoy-2026-12-24-berenalp",
+    "venueId": "dunia-kadikoy",
+    "title": "BERENALP",
+    "subtitle": "24.12 / Thursday",
+    "lineup": [
+      "@berenalp____________"
+    ],
+    "category": "elektronik-dj",
+    "tags": [
+      "gece-set"
+    ],
+    "date": "2026-12-24",
+    "startTime": "",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "BERENALP - @berenalp____________ 24.12 / Thursday",
+    "undergroundScore": 93,
+    "confidence": 62,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "cobalt",
+    "posterPattern": "waves",
+    "source": {
+      "platform": "instagram",
+      "handle": "duniakadikoy",
+      "postUrl": "https://www.instagram.com/p/DhNwWu2C5k5/",
+      "shortcode": "DhNwWu2C5k5",
+      "postedAt": "2026-12-21T15:03:29.000Z",
+      "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n23.12 / Wednesday\n@bann.kollektiv :\nMUSTONE - @mustoone94\nEMİR - @emirerdnmz\nOBSKURE - @berkayterzibasi\nKLANGIMDUNKELN - @klangimdunkeln\n\n24.12 / Thursday\nBERENALP - @berenalp____________\n\n25.12 / Friday\nLEVEL 03: @foundersrecords 3ᴿᴰ ANNIVERSARY:\nPERJOOO - @parsa_mrdi\nRET - @umituret\nMANI - @manimofidii\nPERSHAN - @_.pershan\nYIGITCO B2B MONOMAD - @yigitco.23 - @monomad23\n\n26.12 / Saturday\n@flowcore.collective :\nKUZEN - @kuzenflow\nGUNSELX - @gunselx\nALICAN - @all.i.can.music\nSARPT - @sarpterlemez\nOGIMARU - @ogi.maru\n\n27.12 / Sunday\nOPEN DECKS · EMAIL US FOR SLOTS!\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
+      "extractedSignals": [
+        "Sayısal tarih: \"24.12\"",
+        "Kategori: elektronik-dj (skor 8)",
+        "Haftalık programdan gün bazlı ayrıştırıldı"
+      ]
+    }
+  },
+  {
+    "id": "karga-kadikoy-2026-12-25-cuma",
+    "venueId": "karga-kadikoy",
+    "title": "Cuma",
+    "subtitle": "HaZaVuZu + Dolapdere Noise Orchestra + Elektronz",
+    "lineup": [],
+    "category": "canli-muzik",
+    "tags": [
+      "deneysel",
+      "dogaclama"
+    ],
+    "date": "2026-12-25",
+    "doorsTime": "21:00",
+    "startTime": "21:00",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA 400₺",
+    "priceAmount": 400,
+    "description": "25.12.2026 Cuma HaZaVuZu + Dolapdere Noise Orchestra + Elektronz 21:00 \"Cuma 25 Aralık, Karga sahnesi yine bir müzikal deprem ağırlıyor. Ortak üretim, doğaçlama ve neşe paylaşma üzerine kurulu HaZaVuZu ve Dolapdere Noise Orkestra yine deliliklerini sese çevirerek. Sonrasında ElektronZ ve deneysel canlı elektronik müzik",
+    "undergroundScore": 93,
+    "confidence": 93,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "invert",
+    "posterPattern": "crosshair",
+    "source": {
+      "platform": "instagram",
+      "handle": "kargakadikoy",
+      "postUrl": "https://www.instagram.com/p/DhNLvpZRwZz/",
+      "shortcode": "DhNLvpZRwZz",
+      "postedAt": "2026-12-21T09:43:30.000Z",
+      "rawCaption": "#kargART #canlıkarga\n25.12.2026 Cuma\nHaZaVuZu + Dolapdere Noise Orchestra + Elektronz\n21:00\n\n\"Cuma 25 Aralık, Karga sahnesi yine bir müzikal deprem ağırlıyor.\n\nOrtak üretim, doğaçlama ve neşe paylaşma üzerine kurulu HaZaVuZu ve Dolapdere Noise Orkestra yine deliliklerini sese çevirerek.\n\nSonrasında ElektronZ ve deneysel canlı elektronik müzikleri ayaklarınızı tepindirecek.\"\n\n-----------------------------------------------------------------------\n\"On Friday, December 25, the Karga stage will once again host a musical earthquake.\n\nBuilt on the foundations of collaborative creation, improvisation, and the sharing of joy, HaZ VuZu and the Dolapdere Noise Orkestra are set to turn, once more, into sounds their brand of madness. \n\nFollowing this, ElektronZ will take the stage with experimental live electronic music guaranteed to get your feet stomping.\"\n\nKapı: 21:00\n18 yaş sınırı vardır.\nÖ: 400 TL. T: 500 TL.\n(Etkinlik günü KargART girişinden nakit olarak temin edebilirsiniz.)\nEtkinlik alanında sigara içilmez.\nMekanda vestiyer yoktur.\nAyakta düzen.\n\n#karga #kargakadıköy #birlikteveberaber",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"25 aralık\"",
+        "Kapı açılış: 21:00",
+        "Saat: 21:00",
+        "Giriş ücreti: 400₺ (kapıda)",
+        "Kategori: canli-muzik (skor 13)"
+      ]
+    }
+  },
+  {
+    "id": "minimuzikhol-2026-12-25-the-final-weekend-of-december-ga",
+    "venueId": "minimuzikhol",
+    "title": "The final weekend of December gathers the figures shaping İstanbul's…",
+    "subtitle": "@aportrait",
+    "lineup": [
+      "@aportrait",
+      "@muncu",
+      "@hemibehmoaras"
+    ],
+    "category": "elektronik-dj",
+    "tags": [
+      "gece-set"
+    ],
+    "date": "2026-12-25",
+    "doorsTime": "23:00",
+    "startTime": "23:00",
+    "entryPolicy": "door-cash",
+    "priceLabel": "00:00 ÖNCESİ ÜCRETSİZ",
+    "priceAmount": null,
+    "description": "The final weekend of December gathers the figures shaping İstanbul's club culture from the inside: Arman Akıncı & Hünkar on Friday 25.12, Murat Uncuoğlu & Hemi on Saturday 26.12. @aportrait @muncu @hemibehmoaras Doors open at 23:00. Free entry before midnight. Tickets available at the door only.",
+    "undergroundScore": 87,
+    "confidence": 95,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "cobalt",
+    "posterPattern": "diagonal",
+    "source": {
+      "platform": "instagram",
+      "handle": "minimuzikhol",
+      "postUrl": "https://www.instagram.com/p/DhNoRPmzrr9/",
+      "shortcode": "DhNoRPmzrr9",
+      "postedAt": "2026-12-21T13:54:22.000Z",
+      "rawCaption": "The final weekend of December gathers the figures shaping İstanbul's club culture from the inside: Arman Akıncı & Hünkar on Friday 25.12, Murat Uncuoğlu & Hemi on Saturday 26.12.\n\n@aportrait\n@muncu\n@hemibehmoaras\n\nDoors open at 23:00.\nFree entry before midnight.\nTickets available at the door only.\n\n#MiniMuzikhol #MM18",
+      "extractedSignals": [
+        "Sayısal tarih: \"25.12\"",
+        "Kapı açılış: 23:00",
+        "Saat: 23:00",
+        "Giriş: 00:00 öncesi ücretsiz (sonrası kapıda)",
+        "Kategori: elektronik-dj (skor 6)"
+      ]
+    }
+  },
+  {
     "id": "postane-istanbul-2026-12-25-creativemornings-istanbul-gönül",
     "venueId": "postane-istanbul",
     "title": "CreativeMornings İstanbul: Gönül",
@@ -177,6 +339,49 @@
       "extractedSignals": [
         "Tarih eşleşmesi: \"25 aralık\"",
         "Kategori: fanzin-gosterim (skor 5)"
+      ]
+    }
+  },
+  {
+    "id": "dunia-kadikoy-2026-12-25-level-03-3-annıversary",
+    "venueId": "dunia-kadikoy",
+    "title": "LEVEL 03: 3ᴿᴰ ANNIVERSARY",
+    "subtitle": "PERJOOO - @parsa_mrdi",
+    "lineup": [
+      "@foundersrecords",
+      "@parsa_mrdi",
+      "@umituret",
+      "@manimofidii",
+      "@_.pershan",
+      "@yigitco.23"
+    ],
+    "category": "elektronik-dj",
+    "tags": [
+      "gece-set"
+    ],
+    "date": "2026-12-25",
+    "startTime": "",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "LEVEL 03: @foundersrecords 3ᴿᴰ ANNIVERSARY: PERJOOO - @parsa_mrdi RET - @umituret MANI - @manimofidii PERSHAN - @_.pershan YIGITCO B2B MONOMAD - @yigitco.23 - @monomad23 25.12 / Friday",
+    "undergroundScore": 93,
+    "confidence": 62,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "cobalt",
+    "posterPattern": "grid",
+    "source": {
+      "platform": "instagram",
+      "handle": "duniakadikoy",
+      "postUrl": "https://www.instagram.com/p/DhNwWu2C5k5/",
+      "shortcode": "DhNwWu2C5k5",
+      "postedAt": "2026-12-21T15:03:29.000Z",
+      "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n23.12 / Wednesday\n@bann.kollektiv :\nMUSTONE - @mustoone94\nEMİR - @emirerdnmz\nOBSKURE - @berkayterzibasi\nKLANGIMDUNKELN - @klangimdunkeln\n\n24.12 / Thursday\nBERENALP - @berenalp____________\n\n25.12 / Friday\nLEVEL 03: @foundersrecords 3ᴿᴰ ANNIVERSARY:\nPERJOOO - @parsa_mrdi\nRET - @umituret\nMANI - @manimofidii\nPERSHAN - @_.pershan\nYIGITCO B2B MONOMAD - @yigitco.23 - @monomad23\n\n26.12 / Saturday\n@flowcore.collective :\nKUZEN - @kuzenflow\nGUNSELX - @gunselx\nALICAN - @all.i.can.music\nSARPT - @sarpterlemez\nOGIMARU - @ogi.maru\n\n27.12 / Sunday\nOPEN DECKS · EMAIL US FOR SLOTS!\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
+      "extractedSignals": [
+        "Sayısal tarih: \"25.12\"",
+        "Kategori: elektronik-dj (skor 3)",
+        "Haftalık programdan gün bazlı ayrıştırıldı"
       ]
     }
   },
@@ -251,6 +456,48 @@
     }
   },
   {
+    "id": "dunia-kadikoy-2026-12-26-kuzen",
+    "venueId": "dunia-kadikoy",
+    "title": "KUZEN",
+    "subtitle": "GUNSELX - @gunselx",
+    "lineup": [
+      "@kuzenflow",
+      "@gunselx",
+      "@all.i.can.music",
+      "@sarpterlemez",
+      "@ogi.maru"
+    ],
+    "category": "elektronik-dj",
+    "tags": [
+      "gece-set"
+    ],
+    "date": "2026-12-26",
+    "startTime": "",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "KUZEN - @kuzenflow GUNSELX - @gunselx ALICAN - @all.i.can.music SARPT - @sarpterlemez OGIMARU - @ogi.maru 26.12 / Saturday",
+    "undergroundScore": 93,
+    "confidence": 62,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "acid",
+    "posterPattern": "crosshair",
+    "source": {
+      "platform": "instagram",
+      "handle": "duniakadikoy",
+      "postUrl": "https://www.instagram.com/p/DhNwWu2C5k5/",
+      "shortcode": "DhNwWu2C5k5",
+      "postedAt": "2026-12-21T15:03:29.000Z",
+      "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n23.12 / Wednesday\n@bann.kollektiv :\nMUSTONE - @mustoone94\nEMİR - @emirerdnmz\nOBSKURE - @berkayterzibasi\nKLANGIMDUNKELN - @klangimdunkeln\n\n24.12 / Thursday\nBERENALP - @berenalp____________\n\n25.12 / Friday\nLEVEL 03: @foundersrecords 3ᴿᴰ ANNIVERSARY:\nPERJOOO - @parsa_mrdi\nRET - @umituret\nMANI - @manimofidii\nPERSHAN - @_.pershan\nYIGITCO B2B MONOMAD - @yigitco.23 - @monomad23\n\n26.12 / Saturday\n@flowcore.collective :\nKUZEN - @kuzenflow\nGUNSELX - @gunselx\nALICAN - @all.i.can.music\nSARPT - @sarpterlemez\nOGIMARU - @ogi.maru\n\n27.12 / Sunday\nOPEN DECKS · EMAIL US FOR SLOTS!\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
+      "extractedSignals": [
+        "Sayısal tarih: \"26.12\"",
+        "Kategori: elektronik-dj (skor 8)",
+        "Haftalık programdan gün bazlı ayrıştırıldı"
+      ]
+    }
+  },
+  {
     "id": "kumbaraci50-2026-12-27-mutfak-söyleşileri-sıradan-korku",
     "venueId": "kumbaraci50",
     "title": "Mutfak Söyleşileri / Sıradan Korku Hikâyeleri",
@@ -318,6 +565,42 @@
         "Tarih eşleşmesi: \"27 aralık\"",
         "Giriş ücreti: 800₺",
         "Kategori: caz-dogaclama (skor 7)"
+      ]
+    }
+  },
+  {
+    "id": "dunia-kadikoy-2026-12-27-open-decks-emaıl-us-for-slots",
+    "venueId": "dunia-kadikoy",
+    "title": "OPEN DECKS · EMAIL US FOR SLOTS!",
+    "subtitle": "27.12 / Sunday",
+    "lineup": [],
+    "category": "elektronik-dj",
+    "tags": [
+      "gece-set"
+    ],
+    "date": "2026-12-27",
+    "startTime": "",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "OPEN DECKS · EMAIL US FOR SLOTS! 27.12 / Sunday",
+    "undergroundScore": 93,
+    "confidence": 57,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "vermilion",
+    "posterPattern": "halftone",
+    "source": {
+      "platform": "instagram",
+      "handle": "duniakadikoy",
+      "postUrl": "https://www.instagram.com/p/DhNwWu2C5k5/",
+      "shortcode": "DhNwWu2C5k5",
+      "postedAt": "2026-12-21T15:03:29.000Z",
+      "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n23.12 / Wednesday\n@bann.kollektiv :\nMUSTONE - @mustoone94\nEMİR - @emirerdnmz\nOBSKURE - @berkayterzibasi\nKLANGIMDUNKELN - @klangimdunkeln\n\n24.12 / Thursday\nBERENALP - @berenalp____________\n\n25.12 / Friday\nLEVEL 03: @foundersrecords 3ᴿᴰ ANNIVERSARY:\nPERJOOO - @parsa_mrdi\nRET - @umituret\nMANI - @manimofidii\nPERSHAN - @_.pershan\nYIGITCO B2B MONOMAD - @yigitco.23 - @monomad23\n\n26.12 / Saturday\n@flowcore.collective :\nKUZEN - @kuzenflow\nGUNSELX - @gunselx\nALICAN - @all.i.can.music\nSARPT - @sarpterlemez\nOGIMARU - @ogi.maru\n\n27.12 / Sunday\nOPEN DECKS · EMAIL US FOR SLOTS!\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
+      "extractedSignals": [
+        "Sayısal tarih: \"27.12\"",
+        "Kategori: elektronik-dj (skor 3)",
+        "Haftalık programdan gün bazlı ayrıştırıldı"
       ]
     }
   },
@@ -428,6 +711,43 @@
       "rawCaption": "Yeni yıla Kadıköy’de tek gece, iki farklı atmosferle girmeye hazır mısın? 🎄🍸\n31 Aralık gecesi The Wall Saloon & Performance’da yılın en keyifli kaçamağı başlıyor! İster alt katta nostaljinin ritmine kapıl, ister üst katta yabancı pop-rock ile coşkuyu zirveye taşı.\n📍 Konum: Kadıköy\n🔻 Alt Kat: 90’lar Parti\n🔺 Üst Kat: Yabancı Pop-Rock\n🥂 Üstelik biletlerde 1 içecek dahil!\n🎟️ Biletler Biletix’te!\n📞 Rezervasyon ve Bilgi: 0 505 605 52 59",
       "extractedSignals": [
         "Tarih eşleşmesi: \"31 aralık\"",
+        "Kategori: canli-muzik (skor 7)"
+      ]
+    }
+  },
+  {
+    "id": "karga-kadikoy-2027-01-08-cuma",
+    "venueId": "karga-kadikoy",
+    "title": "Cuma",
+    "subtitle": "DÆMA & POXX",
+    "lineup": [],
+    "category": "canli-muzik",
+    "tags": [
+      "yeraltı-sahne"
+    ],
+    "date": "2027-01-08",
+    "startTime": "21:00",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA 300₺",
+    "priceAmount": 300,
+    "description": "08.01.2027 Cuma DÆMA & POXX EMEL ERLENMEYER RINXLAYA & WODASHIN 21:00 18 yaş sınırı vardır. Ö: 300 TL. T: 400 TL. (Etkinlik günü KargART girişinden nakit olarak temin edebilirsiniz.) Etkinlik alanında sigara içilmez. Mekanda vestiyer yoktur. Ayakta düzen.",
+    "undergroundScore": 87,
+    "confidence": 90,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "vermilion",
+    "posterPattern": "waves",
+    "source": {
+      "platform": "instagram",
+      "handle": "kargakadikoy",
+      "postUrl": "https://www.instagram.com/p/DhNQSgDxni5/",
+      "shortcode": "DhNQSgDxni5",
+      "postedAt": "2026-12-21T10:24:24.000Z",
+      "rawCaption": "#kargART #canlıkarga\n08.01.2027 Cuma\nDÆMA & POXX \nEMEL\nERLENMEYER\nRINXLAYA & WODASHIN\n21:00\n\n18 yaş sınırı vardır.\nÖ: 300 TL. T: 400 TL.\n(Etkinlik günü KargART girişinden nakit olarak temin edebilirsiniz.)\nEtkinlik alanında sigara içilmez.\nMekanda vestiyer yoktur.\nAyakta düzen.\n\n#karga #kargakadıköy #birlikteveberaber",
+      "extractedSignals": [
+        "Sayısal tarih: \"08.01.2027\"",
+        "Saat: 21:00",
+        "Giriş ücreti: 300₺ (kapıda)",
         "Kategori: canli-muzik (skor 7)"
       ]
     }

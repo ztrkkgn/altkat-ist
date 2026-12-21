@@ -1,111 +1,112 @@
 {
   "weekly": {
-    "generatedAt": "2026-12-21T09:21:36.976Z",
+    "generatedAt": "2026-12-21T17:30:16.299Z",
     "mode": "weekly",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
       {
-        "eventId": "bova-sahne-2026-12-21-bu-akşam-tonight",
-        "title": "Bu Akşam(tonight)",
-        "venueName": "Bova Sahne",
-        "neighborhood": "Beyoğlu",
-        "side": "avrupa",
-        "date": "2026-12-21",
+        "eventId": "dunia-kadikoy-2026-12-23-mustone",
+        "title": "MUSTONE",
+        "venueName": "Dunia Kadıköy",
+        "neighborhood": "Kadıköy",
+        "side": "anadolu",
+        "date": "2026-12-23",
         "startTime": "",
-        "priceLabel": "GİŞE 800₺",
-        "score": 79.8
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 75.7
       },
       {
-        "eventId": "moda-sahnesi-2026-12-21-moda-sahnesi-nde-bu-hafta",
-        "title": "moda sahnesi’nde bu hafta!",
+        "eventId": "karga-kadikoy-2026-12-25-cuma",
+        "title": "Cuma",
+        "venueName": "Karga & kargART",
+        "neighborhood": "Kadıköy",
+        "side": "anadolu",
+        "date": "2026-12-25",
+        "startTime": "21:00",
+        "priceLabel": "KAPIDA 400₺",
+        "score": 74.4
+      },
+      {
+        "eventId": "minimuzikhol-2026-12-25-the-final-weekend-of-december-ga",
+        "title": "The final weekend of December gathers the figures shaping İstanbul's…",
+        "venueName": "Minimüzikhol",
+        "neighborhood": "Cihangir",
+        "side": "avrupa",
+        "date": "2026-12-25",
+        "startTime": "23:00",
+        "priceLabel": "00:00 ÖNCESİ ÜCRETSİZ",
+        "score": 75.6
+      },
+      {
+        "eventId": "dunia-kadikoy-2026-12-25-level-03-3-annıversary",
+        "title": "LEVEL 03: 3ᴿᴰ ANNIVERSARY",
+        "venueName": "Dunia Kadıköy",
+        "neighborhood": "Kadıköy",
+        "side": "anadolu",
+        "date": "2026-12-25",
+        "startTime": "",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 75.7
+      },
+      {
+        "eventId": "moda-sahnesi-2026-12-26-fransız-edebiyatının-güçlü-sesi-",
+        "title": "Fransız edebiyatının güçlü sesi Édouard Louis’nin çarpıcı romanı “Bir…",
         "venueName": "Moda Sahnesi (Stüdyo)",
         "neighborhood": "Moda",
         "side": "anadolu",
-        "date": "2026-12-21",
-        "startTime": "",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 70.9
-      },
-      {
-        "eventId": "tavern-cihangir-2026-12-22-bird-from-copenhagen-takeover",
-        "title": "Bird from Copenhagen Takeover",
-        "venueName": "Tavern",
-        "neighborhood": "Cihangir",
-        "side": "avrupa",
-        "date": "2026-12-22",
-        "startTime": "",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 79.2
-      },
-      {
-        "eventId": "postane-istanbul-2026-12-25-creativemornings-istanbul-gönül",
-        "title": "CreativeMornings İstanbul: Gönül",
-        "venueName": "Postane İstanbul",
-        "neighborhood": "Galata",
-        "side": "avrupa",
-        "date": "2026-12-25",
-        "startTime": "",
+        "date": "2026-12-26",
+        "startTime": "20:30",
         "priceLabel": "KAPIDA GİRİŞ",
         "score": 67.4
       },
       {
-        "eventId": "the-wall-kadikoy-2026-12-26-26-aralık-cumartesi-ikiye-on-kal",
-        "title": "26 Aralık Cumartesi İkiye On Kala akustik performansıyla The Wall…",
-        "venueName": "The Wall Kadıköy",
-        "neighborhood": "Kadıköy",
-        "side": "anadolu",
-        "date": "2026-12-26",
-        "startTime": "",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 48
-      },
-      {
-        "eventId": "kumbaraci50-2026-12-27-mutfak-söyleşileri-sıradan-korku",
-        "title": "Mutfak Söyleşileri / Sıradan Korku Hikâyeleri",
-        "venueName": "Kumbaracı50",
-        "neighborhood": "Tomtom",
+        "eventId": "bova-sahne-2026-12-27-bu-hafta-thıs-week",
+        "title": "BU HAFTA / THIS WEEK",
+        "venueName": "Bova Sahne",
+        "neighborhood": "Beyoğlu",
         "side": "avrupa",
         "date": "2026-12-27",
-        "startTime": "20:30",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 75.7
+        "startTime": "",
+        "priceLabel": "GİŞE 800₺",
+        "score": 70
       }
     ],
     "tweets": [
       {
         "index": 1,
         "role": "lead",
-        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta caz & doğaçlama, canlı müzik, elektronik ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: Bu Akşam(tonight) @ Bova Sahne\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
-        "weightedLength": 235,
+        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta elektronik, canlı müzik, bağımsız tiyatro ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: MUSTONE @ Dunia Kadıköy\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
+        "weightedLength": 229,
         "eventIds": [
-          "bova-sahne-2026-12-21-bu-akşam-tonight"
+          "dunia-kadikoy-2026-12-23-mustone"
         ]
       },
       {
         "index": 2,
         "role": "anadolu",
-        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 21 ARA · moda sahnesi’nde bu hafta! @ Moda Sahnesi (Stüdyo)\n▪ 26 ARA · 26 Aralık Cumartesi İkiye On… @ The Wall Kadıköy\n\nAvrupa yakası devamında 👇",
-        "weightedLength": 194,
+        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 23 ARA · MUSTONE @ Dunia Kadıköy\n▪ 25 ARA 21:00 · Cuma @ Karga & kargART (400₺)\n▪ 25 ARA · LEVEL 03: 3ᴿᴰ ANNIVERSARY @ Dunia Kadıköy\n▪ 26 ARA 20:30 · Fransız edebiyatının… @ Moda Sahnesi (Stüdyo)\n\nAvrupa yakası devamında 👇",
+        "weightedLength": 275,
         "eventIds": [
-          "moda-sahnesi-2026-12-21-moda-sahnesi-nde-bu-hafta",
-          "the-wall-kadikoy-2026-12-26-26-aralık-cumartesi-ikiye-on-kal"
+          "dunia-kadikoy-2026-12-23-mustone",
+          "karga-kadikoy-2026-12-25-cuma",
+          "dunia-kadikoy-2026-12-25-level-03-3-annıversary",
+          "moda-sahnesi-2026-12-26-fransız-edebiyatının-güçlü-sesi-"
         ]
       },
       {
         "index": 3,
         "role": "avrupa",
-        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 21 ARA · Bu Akşam(tonight) @ Bova Sahne (800₺)\n▪ 22 ARA · Bird from Copenhagen Takeover @ Tavern\n▪ 25 ARA · CreativeMornings İstanbul: Gönül @ Postane İstanbul\n\nGece rotanı oluştur, tam takvim profildeki bağlantıda.",
-        "weightedLength": 263,
+        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 25 ARA 23:00 · The final weekend of December… @ Minimüzikhol (00:00 öncesi ücr.)\n▪ 27 ARA · BU HAFTA / THIS WEEK @ Bova Sahne (800₺)\n\nGece rotanı oluştur, tam takvim profildeki bağlantıda.",
+        "weightedLength": 236,
         "eventIds": [
-          "bova-sahne-2026-12-21-bu-akşam-tonight",
-          "tavern-cihangir-2026-12-22-bird-from-copenhagen-takeover",
-          "postane-istanbul-2026-12-25-creativemornings-istanbul-gönül"
+          "minimuzikhol-2026-12-25-the-final-weekend-of-december-ga",
+          "bova-sahne-2026-12-27-bu-hafta-thıs-week"
         ]
       }
     ]
   },
   "tonight": {
-    "generatedAt": "2026-12-21T09:21:36.398Z",
+    "generatedAt": "2026-12-21T17:30:16.300Z",
     "mode": "tonight",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
@@ -118,7 +119,7 @@
         "date": "2026-12-21",
         "startTime": "",
         "priceLabel": "GİŞE 800₺",
-        "score": 79.8
+        "score": 34.8
       },
       {
         "eventId": "moda-sahnesi-2026-12-21-moda-sahnesi-nde-bu-hafta",
@@ -129,7 +130,7 @@
         "date": "2026-12-21",
         "startTime": "",
         "priceLabel": "KAPIDA GİRİŞ",
-        "score": 70.9
+        "score": 25.8
       }
     ],
     "tweets": [
