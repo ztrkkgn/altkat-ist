@@ -37,6 +37,43 @@
     "isFeatured": true
   },
   {
+    "id": "bova-sahne-2026-12-21-bu-akşam-tonight",
+    "venueId": "bova-sahne",
+    "title": "Bu Akşam(tonight)",
+    "subtitle": "Terra Magica",
+    "lineup": [],
+    "category": "caz-dogaclama",
+    "tags": [
+      "caz"
+    ],
+    "date": "2026-12-21",
+    "startTime": "",
+    "entryPolicy": "indie-pass",
+    "priceLabel": "GİŞE 800₺",
+    "priceAmount": 800,
+    "description": "Bu Akşam(tonight): Terra Magica Erdem Sökmen, Gitar Tuluğ Tırpan, Piyano Eylem Pelit, Bas Volkan Öktem, Davul Forró, repente, coco de roda, axé, sertanejo, samba, bossa nova, música nativista, pagode, tropicalia, choro, maracatu, embolada, frevo, brega, partido alto, modinha... Brezilya’nin dünya müzigine hediye ettigi",
+    "undergroundScore": 90,
+    "confidence": 69,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "xerox",
+    "posterPattern": "diagonal",
+    "source": {
+      "platform": "instagram",
+      "handle": "bova_sahne",
+      "postUrl": "https://www.instagram.com/p/DhM-tSxgFvP/",
+      "shortcode": "DhM-tSxgFvP",
+      "postedAt": "2026-12-21T07:50:26.000Z",
+      "rawCaption": "Bu Akşam(tonight):\n\nTerra Magica\n \nErdem Sökmen, Gitar \nTuluğ Tırpan, Piyano \nEylem Pelit, Bas \nVolkan Öktem, Davul\n\nForró, repente, coco de roda, axé, sertanejo, samba, bossa nova, música nativista, pagode, tropicalia, choro, maracatu, embolada, frevo, brega, partido alto, modinha... Brezilya’nin dünya müzigine hediye ettigi danslar. Afrika, Hint, Arap, Italyan ve Brezilya’nin yerel müzikleri ile yüzyillardir olusmus enfes bir sarmal.\nIste bu zengin dünyanin bestecilerine ve eserlerine yillardir emek veren dört müzisyen bu özel gecede bir araya gelip dinleyicileri sihirli bir bahçeye,\nTerra Magica ya gotürecek.\n\n📍Mekan(place): Bova Sahne, Mis Sokak, İstanbul⁣\n\n🎫Giriş(entrance): 800 ₺⁣\nÖğrenci(student 18-25y): 400 ₺⁣ KONTENJAN İLE SINIRLIDIR. \n.⁣\n.⁣\n.⁣\n#bova #jazz #livemusic #istanbul #terramagica",
+      "extractedSignals": [
+        "Göreli tarih: \"bu gece / bugün\"",
+        "Giriş ücreti: 800₺",
+        "Kategori: caz-dogaclama (skor 7)"
+      ]
+    },
+    "isFeatured": true
+  },
+  {
     "id": "tavern-cihangir-2026-12-22-bird-from-copenhagen-takeover",
     "venueId": "tavern-cihangir",
     "title": "Bird from Copenhagen Takeover",

@@ -1,9 +1,20 @@
 {
   "weekly": {
-    "generatedAt": "2026-12-21T07:46:27.977Z",
+    "generatedAt": "2026-12-21T08:27:21.572Z",
     "mode": "weekly",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
+      {
+        "eventId": "bova-sahne-2026-12-21-bu-akşam-tonight",
+        "title": "Bu Akşam(tonight)",
+        "venueName": "Bova Sahne",
+        "neighborhood": "Beyoğlu",
+        "side": "avrupa",
+        "date": "2026-12-21",
+        "startTime": "",
+        "priceLabel": "GİŞE 800₺",
+        "score": 79.8
+      },
       {
         "eventId": "moda-sahnesi-2026-12-21-moda-sahnesi-nde-bu-hafta",
         "title": "moda sahnesi’nde bu hafta!",
@@ -58,27 +69,16 @@
         "startTime": "20:30",
         "priceLabel": "KAPIDA GİRİŞ",
         "score": 75.7
-      },
-      {
-        "eventId": "bova-sahne-2026-12-27-bu-hafta-thıs-week",
-        "title": "BU HAFTA / THIS WEEK",
-        "venueName": "Bova Sahne",
-        "neighborhood": "Beyoğlu",
-        "side": "avrupa",
-        "date": "2026-12-27",
-        "startTime": "",
-        "priceLabel": "GİŞE 800₺",
-        "score": 70
       }
     ],
     "tweets": [
       {
         "index": 1,
         "role": "lead",
-        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta canlı müzik, elektronik, fanzin & film ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: moda sahnesi’nde bu hafta! @ Moda Sahnesi (Stüdyo)\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
-        "weightedLength": 253,
+        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta caz & doğaçlama, canlı müzik, elektronik ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: Bu Akşam(tonight) @ Bova Sahne\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
+        "weightedLength": 235,
         "eventIds": [
-          "moda-sahnesi-2026-12-21-moda-sahnesi-nde-bu-hafta"
+          "bova-sahne-2026-12-21-bu-akşam-tonight"
         ]
       },
       {
@@ -94,21 +94,32 @@
       {
         "index": 3,
         "role": "avrupa",
-        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 22 ARA · Bird from Copenhagen Takeover @ Tavern\n▪ 25 ARA · CreativeMornings İstanbul: Gönül @ Postane İstanbul\n▪ 27 ARA 20:30 · Mutfak Söyleşileri / Sıradan… @ Kumbaracı50\n\nGece rotanı oluştur, tam takvim profildeki bağlantıda.",
-        "weightedLength": 275,
+        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 21 ARA · Bu Akşam(tonight) @ Bova Sahne (800₺)\n▪ 22 ARA · Bird from Copenhagen Takeover @ Tavern\n▪ 25 ARA · CreativeMornings İstanbul: Gönül @ Postane İstanbul\n\nGece rotanı oluştur, tam takvim profildeki bağlantıda.",
+        "weightedLength": 263,
         "eventIds": [
+          "bova-sahne-2026-12-21-bu-akşam-tonight",
           "tavern-cihangir-2026-12-22-bird-from-copenhagen-takeover",
-          "postane-istanbul-2026-12-25-creativemornings-istanbul-gönül",
-          "kumbaraci50-2026-12-27-mutfak-söyleşileri-sıradan-korku"
+          "postane-istanbul-2026-12-25-creativemornings-istanbul-gönül"
         ]
       }
     ]
   },
   "tonight": {
-    "generatedAt": "2026-12-21T07:46:28.510Z",
+    "generatedAt": "2026-12-21T08:27:21.573Z",
     "mode": "tonight",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
+      {
+        "eventId": "bova-sahne-2026-12-21-bu-akşam-tonight",
+        "title": "Bu Akşam(tonight)",
+        "venueName": "Bova Sahne",
+        "neighborhood": "Beyoğlu",
+        "side": "avrupa",
+        "date": "2026-12-21",
+        "startTime": "",
+        "priceLabel": "GİŞE 800₺",
+        "score": 79.8
+      },
       {
         "eventId": "moda-sahnesi-2026-12-21-moda-sahnesi-nde-bu-hafta",
         "title": "moda sahnesi’nde bu hafta!",
@@ -125,9 +136,10 @@
       {
         "index": 1,
         "role": "single",
-        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 21 ARA · moda sahnesi’nde bu hafta! @ Moda Sahnesi (Stüdyo)\n\nTam takvim ve mekan haritası profildeki bağlantıda.",
-        "weightedLength": 175,
+        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 21 ARA · Bu Akşam(tonight) @ Bova Sahne (800₺)\n▪ 21 ARA · moda sahnesi’nde bu hafta! @ Moda Sahnesi (Stüdyo)\n\nTam takvim ve mekan haritası profildeki bağlantıda.",
+        "weightedLength": 226,
         "eventIds": [
+          "bova-sahne-2026-12-21-bu-akşam-tonight",
           "moda-sahnesi-2026-12-21-moda-sahnesi-nde-bu-hafta"
         ]
       }
