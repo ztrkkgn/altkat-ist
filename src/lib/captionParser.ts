@@ -364,6 +364,29 @@ export function extractDateFromCaption(
     };
   }
 
+  // 1a. English Month-first dates: "December 22" / "Dec 22nd" / "December 22, 2026"
+  const englishMonthsPattern =
+    'january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|oct|nov|dec';
+  const monthFirstRegex = new RegExp(
+    `(?:^|[^\\p{L}\\p{N}])(${englishMonthsPattern})\\.?\\s+(0?[1-9]|[12]\\d|3[01])(?:st|nd|rd|th)?(?![:.]\\d)(?:,?\\s*(202\\d))?(?=$|[^\\p{L}\\p{N}])`,
+    'iu'
+  );
+  const monthFirstMatch = lower.match(monthFirstRegex);
+  if (monthFirstMatch) {
+    const month = TURKISH_MONTHS[monthFirstMatch[1].toLowerCase()];
+    const day = Number(monthFirstMatch[2]);
+    let year = monthFirstMatch[3] ? Number(monthFirstMatch[3]) : refYear;
+    if (!monthFirstMatch[3] && month < validRef.getMonth() + 1 - 6) {
+      year += 1;
+    }
+    const candidate = new Date(year, month - 1, day);
+    return {
+      date: formatDateISO(candidate),
+      signal: `Tarih eşleşmesi: "${monthFirstMatch[0].trim()}"`,
+      confidenceBoost: 28,
+    };
+  }
+
   // 1b. Turkish shorthand "18.cuma" / "19.cumartesi" (day-of-month + dot + weekday)
   const weekdayKeysForDot = Object.keys(TURKISH_WEEKDAYS).join('|');
   const dotWeekdayRegex = new RegExp(

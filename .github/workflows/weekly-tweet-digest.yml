@@ -91,3 +91,16 @@ jobs:
             git commit -m "chore(x-bot): @AltKatIst etkinlik özeti ve şifreli token rotasyonu"
             git push
           fi
+
+      - name: Persist rotated OAuth token on failure
+        if: failure()
+        run: |
+          git config user.name "altkat-bot"
+          git config user.email "altkat-bot@users.noreply.github.com"
+          git add data/x-oauth-token.enc 2>/dev/null || true
+          if git diff --staged --quiet; then
+            echo "Kaydedilecek yeni OAuth token rotasyonu yok."
+          else
+            git commit -m "chore(x-bot): hata sonrası şifreli OAuth token rotasyonunu kaydet"
+            git push
+          fi

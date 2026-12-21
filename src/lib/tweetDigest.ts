@@ -51,10 +51,29 @@ const URL_REGEX = /https?:\/\/\S+/gi;
 const X_URL_WEIGHT = 23;
 export const X_MAX_WEIGHTED_CHARS = 280;
 
+const GRAPHEME_SEGMENTER = new Intl.Segmenter('en', { granularity: 'grapheme' });
+const EMOJI_GRAPHEME_REGEX = /\p{Extended_Pictographic}|\p{Regional_Indicator}|\u20E3/u;
+
 /**
- * Computes X (Twitter) weighted character count:
+ * X (twitter-text v3) single-weight Unicode code point ranges.
+ * Every code point outside these ranges (including BMP symbols/emojis such as
+ * ⚡ U+26A1, ▪ U+25AA, … U+2026, ₺ U+20BA, and CJK) counts as weight 2.
+ */
+function isXSingleWeightCodePoint(cp: number): boolean {
+  return (
+    (cp >= 0x0000 && cp <= 0x10ff) ||
+    (cp >= 0x2000 && cp <= 0x200d) ||
+    (cp >= 0x2010 && cp <= 0x201f) ||
+    (cp >= 0x2032 && cp <= 0x2037)
+  );
+}
+
+/**
+ * Computes X (Twitter) v3 weighted character count:
  * - Every http(s) URL counts as 23 characters via t.co shortening
- * - Surrogate-pair emoji count as 2 characters
+ * - Text is normalized with NFC before counting
+ * - Every emoji / ZWJ emoji grapheme counts as 2 characters
+ * - Code points outside X v3 single-weight ranges count as 2 characters
  */
 export function computeXWeightedLength(text: string): number {
   let len = 0;
@@ -73,11 +92,20 @@ export function computeXWeightedLength(text: string): number {
 }
 
 function countNonUrlWeight(segment: string): number {
+  const normalized = segment.normalize('NFC');
   let count = 0;
-  for (const ch of segment) {
-    const code = ch.codePointAt(0) ?? 0;
-    count += code > 0xffff ? 2 : 1;
+
+  for (const { segment: grapheme } of GRAPHEME_SEGMENTER.segment(normalized)) {
+    if (EMOJI_GRAPHEME_REGEX.test(grapheme)) {
+      count += 2;
+      continue;
+    }
+    for (const ch of grapheme) {
+      const cp = ch.codePointAt(0) ?? 0;
+      count += isXSingleWeightCodePoint(cp) ? 1 : 2;
+    }
   }
+
   return count;
 }
 
@@ -105,6 +133,7 @@ export function cleanTitleForTweet(
     .replace(/(?:^|\s)@[a-zA-Z0-9._]+/g, ' ')
     .replace(/(?:^|\s)#[a-zA-Z0-9ğüşöçıĞÜŞÖÇİ_]+/g, ' ')
     .replace(/^(?:bugün|bugun|bu\s+gece|yarın|yarin|\d{1,2}\.\d{1,2}(?:\.202\d)?|\d{1,2}\.(?:pzt|sal|çar|per|cum|cmt|paz|pazartesi|salı|çarşamba|perşembe|cuma|cumartesi|pazar))\s+/iu, '')
+    .replace(/^\d{1,2}:\d{2}(?:\s*[-–—·|]\s*|\s+)/, '')
     .replace(/(?:—>|-->|->|=>)/g, ' ')
     .replace(/^[•▪▸⚡🔥🎄—–\-\s]+/gu, '')
     .replace(/[\s—–\-:]+$/g, '')
@@ -240,7 +269,8 @@ export function selectStandoutEvents(
 function formatCompactEventLine(
   item: RankedEvent,
   includeDate: boolean,
-  tagVenueXHandles = false
+  tagVenueXHandles = false,
+  maxTitleLen = 34
 ): string {
   const { event, venue } = item;
   const d = formatShortPosterDate(event.date);
@@ -249,7 +279,7 @@ function formatCompactEventLine(
       ? `${d.dayNum} ${d.monthShort} ${event.startTime}`
       : `${d.dayNum} ${d.monthShort}`
     : event.startTime || `${d.dayNum} ${d.monthShort}`;
-  const title = cleanTitleForTweet(event.title, venue.name, 34);
+  const title = cleanTitleForTweet(event.title, venue.name, maxTitleLen);
   const venueLabel =
     tagVenueXHandles && venue.xHandle ? `@${venue.xHandle}` : venue.name;
   const price = event.priceLabel
@@ -267,16 +297,27 @@ function fitLinesWithinLimit(
   items: RankedEvent[],
   footer: string,
   includeDate: boolean,
-  tagVenueXHandles = false
+  tagVenueXHandles = false,
+  allowedXHandles: Set<string> = new Set()
 ): { text: string; usedIds: string[] } {
   const keptLines: string[] = [];
   const usedIds: string[] = [];
 
   for (const item of items) {
-    const line = formatCompactEventLine(item, includeDate, tagVenueXHandles);
-    const candidate = [header, ...keptLines, line, footer].filter(Boolean).join('\n');
-    if (computeXWeightedLength(candidate) <= X_MAX_WEIGHTED_CHARS) {
-      keptLines.push(line);
+    let fittedLine: string | null = null;
+    for (const maxTitleLen of [34, 24]) {
+      const line = formatCompactEventLine(item, includeDate, tagVenueXHandles, maxTitleLen);
+      const candidate = sanitizeTweetCopy(
+        [header, ...keptLines, line, footer].filter(Boolean).join('\n'),
+        allowedXHandles
+      );
+      if (computeXWeightedLength(candidate) <= X_MAX_WEIGHTED_CHARS) {
+        fittedLine = line;
+        break;
+      }
+    }
+    if (fittedLine) {
+      keptLines.push(fittedLine);
       usedIds.push(item.event.id);
     }
   }
@@ -287,14 +328,20 @@ function fitLinesWithinLimit(
     const venueLabel =
       tagVenueXHandles && first.venue.xHandle ? `@${first.venue.xHandle}` : first.venue.name;
     const shortLine = `▪ ${first.event.startTime || formatShortPosterDate(first.event.date).dayNum} · ${cleanTitleForTweet(first.event.title, first.venue.name, 22)} @ ${venueLabel}`;
-    const candidate = [header, shortLine, footer].filter(Boolean).join('\n');
+    const candidate = sanitizeTweetCopy(
+      [header, shortLine, footer].filter(Boolean).join('\n'),
+      allowedXHandles
+    );
     if (computeXWeightedLength(candidate) <= X_MAX_WEIGHTED_CHARS) {
       keptLines.push(shortLine);
       usedIds.push(first.event.id);
     }
   }
 
-  const text = [header, ...keptLines, footer].filter(Boolean).join('\n');
+  const text = sanitizeTweetCopy(
+    [header, ...keptLines, footer].filter(Boolean).join('\n'),
+    allowedXHandles
+  );
   return { text, usedIds };
 }
 
@@ -373,14 +420,14 @@ export function composeDigestThread(
       ranked,
       footer,
       options.mode === 'weekly',
-      tagVenueXHandles
+      tagVenueXHandles,
+      allowedXHandles
     );
-    const cleanText = sanitizeTweetCopy(built.text, allowedXHandles);
     tweets.push({
       index: 1,
       role: 'single',
-      text: cleanText,
-      weightedLength: computeXWeightedLength(cleanText),
+      text: built.text,
+      weightedLength: computeXWeightedLength(built.text),
       eventIds: built.usedIds,
     });
   } else {
@@ -411,8 +458,9 @@ export function composeDigestThread(
       );
 
     let leadText = buildLead(38);
-    if (computeXWeightedLength(leadText) > X_MAX_WEIGHTED_CHARS) {
-      leadText = buildLead(24);
+    for (const maxTitleLen of [28, 20, 14]) {
+      if (computeXWeightedLength(leadText) <= X_MAX_WEIGHTED_CHARS) break;
+      leadText = buildLead(maxTitleLen);
     }
 
     tweets.push({
@@ -432,14 +480,14 @@ export function composeDigestThread(
           ? `\nTam program ve mekan haritası profildeki bağlantıda.`
           : `\nAvrupa yakası devamında 👇`,
         true,
-        tagVenueXHandles
+        tagVenueXHandles,
+        allowedXHandles
       );
-      const cleanText = sanitizeTweetCopy(built.text, allowedXHandles);
       tweets.push({
         index: tweets.length + 1,
         role: 'anadolu',
-        text: cleanText,
-        weightedLength: computeXWeightedLength(cleanText),
+        text: built.text,
+        weightedLength: computeXWeightedLength(built.text),
         eventIds: built.usedIds,
       });
     }
@@ -450,14 +498,14 @@ export function composeDigestThread(
         avrupa,
         `\nGece rotanı oluştur, tam takvim profildeki bağlantıda.`,
         true,
-        tagVenueXHandles
+        tagVenueXHandles,
+        allowedXHandles
       );
-      const cleanText = sanitizeTweetCopy(built.text, allowedXHandles);
       tweets.push({
         index: tweets.length + 1,
         role: 'avrupa',
-        text: cleanText,
-        weightedLength: computeXWeightedLength(cleanText),
+        text: built.text,
+        weightedLength: computeXWeightedLength(built.text),
         eventIds: built.usedIds,
       });
     }

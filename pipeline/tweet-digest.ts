@@ -234,6 +234,16 @@ export async function runTweetDigest(options: CliOptions) {
     return { published: false, digest };
   }
 
+  // Guard against over-limit tweets BEFORE calling OAuth2 token rotation / X API
+  for (const tw of digest.tweets) {
+    const actualLen = computeXWeightedLength(tw.text);
+    if (actualLen > X_MAX_WEIGHTED_CHARS) {
+      throw new Error(
+        `Tweet ${tw.index}/${digest.tweets.length} (${tw.role}) X 280 karakter sınırını aşıyor (${actualLen}/${X_MAX_WEIGHTED_CHARS}). OAuth token rotasyonu başlatılmadan durduruldu.`
+      );
+    }
+  }
+
   console.log(`[ALTKAT X BOT] Yetkilendirme modu: ${authConfig.kind.toUpperCase()}`);
   const posted = await postThreadV2(
     digest.tweets.map((t) => t.text),

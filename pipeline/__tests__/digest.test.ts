@@ -125,9 +125,107 @@ function makeEvent(
   };
 }
 
-test('computeXWeightedLength counts URLs as 23 chars', () => {
+test('computeXWeightedLength counts URLs as 23 chars and follows X v3 BMP/emoji weights', () => {
   const txt = 'Takvim: https://ztrkkgn.github.io/altkat-ist/very/long/path/example';
   assert.equal(computeXWeightedLength(txt), 8 + 23);
+
+  // BMP symbols/emojis outside X v3 single-weight ranges count as 2
+  assert.equal(computeXWeightedLength('⚡'), 2);
+  assert.equal(computeXWeightedLength('⚡️'), 2);
+  assert.equal(computeXWeightedLength('▪'), 2);
+  assert.equal(computeXWeightedLength('…'), 2);
+  assert.equal(computeXWeightedLength('₺'), 2);
+  assert.equal(computeXWeightedLength('🌚'), 2);
+  assert.equal(computeXWeightedLength('🇹🇷'), 2);
+  assert.equal(computeXWeightedLength('👨‍👩‍👧‍👦'), 2);
+
+  // Turkish Latin letters & middle dot stay weight 1 (including NFD -> NFC)
+  assert.equal(computeXWeightedLength('çğışöüÇĞİŞÖÜ·'), 13);
+  assert.equal(computeXWeightedLength('I\u0307'), 1);
+
+  // Exact tweet that triggered X API HTTP 403 on run #50362395290 (measured 279 before, 285 in X)
+  const failedRunTweet = [
+    `⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)`,
+    ``,
+    `▪ 20:00 · Bu Akşam 2 Süper Konser Birden… @ Bova Sahne (800₺)`,
+    `▪ 20:00 · 20:00 🌚 Ne dinledik: 2026 @ Bina / Bant Mag. Havuz (ÜCRETSİZ)`,
+    `▪ 22:00 · Cuma @ Karga & kargART`,
+    ``,
+    `Tam takvim ve mekan haritası profildeki bağlantıda.`,
+  ].join('\n');
+  assert.equal(computeXWeightedLength(failedRunTweet), 285);
+});
+
+test('composeDigestThread reproduces and prevents the 2026-12-18 tonight >280 overflow', () => {
+  const venues: Venue[] = [
+    ...MOCK_VENUES,
+    {
+      id: 'bina-havuz',
+      name: 'Bina / Bant Mag. Havuz',
+      neighborhood: 'Kadıköy',
+      side: 'anadolu',
+      address: 'Kadife Sok. No:26',
+      instagramHandle: 'bina_moda',
+      capacity: 100,
+      foundedYear: 2016,
+      vibe: 'Kadife Sokak',
+      tags: ['dj'],
+      doorStyle: 'Ücretsiz',
+      coords: { x: 650, y: 315 },
+      geo: { lat: 40.98, lng: 29.02 },
+      active: true,
+    },
+    {
+      id: 'karga-art',
+      name: 'Karga & kargART',
+      neighborhood: 'Kadıköy',
+      side: 'anadolu',
+      address: 'Kadife Sok. No:16',
+      instagramHandle: 'kargakadikoy',
+      capacity: 140,
+      foundedYear: 1996,
+      vibe: 'Gotik konak',
+      tags: ['dj'],
+      doorStyle: 'Kapıda',
+      coords: { x: 715, y: 290 },
+      geo: { lat: 40.98, lng: 29.02 },
+      active: true,
+    },
+  ];
+  const events: UndergroundEvent[] = [
+    {
+      ...makeEvent('run7-1', 'bova-sahne', '2026-12-18', 'canli-muzik', 'Bu Akşam 2 Süper Konser Birden Bova Sahne Özel'),
+      startTime: '20:00',
+      priceLabel: 'KAPIDA 800₺',
+    },
+    {
+      ...makeEvent('run7-2', 'bina-havuz', '2026-12-18', 'elektronik-dj', '20:00 🌚 Ne dinledik: 2026'),
+      startTime: '20:00',
+      priceLabel: 'ÜCRETSİZ',
+      entryPolicy: 'free',
+    },
+    {
+      ...makeEvent('run7-3', 'karga-art', '2026-12-18', 'elektronik-dj', 'Cuma'),
+      startTime: '22:00',
+      priceLabel: 'GİRİŞ',
+    },
+  ];
+
+  assert.equal(cleanTitleForTweet('20:00 🌚 Ne dinledik: 2026', 'Bina / Bant Mag. Havuz', 34), '🌚 Ne dinledik: 2026');
+
+  const ranked = selectStandoutEvents(events, venues, {
+    mode: 'tonight',
+    todayIso: '2026-12-18',
+    maxEvents: 4,
+  });
+  const digest = composeDigestThread(ranked, { mode: 'tonight', asThread: false });
+  assert.equal(digest.tweets.length, 1);
+  assert.ok(
+    digest.tweets[0].weightedLength <= X_MAX_WEIGHTED_CHARS,
+    `Expected <= 280 weighted chars, got ${digest.tweets[0].weightedLength}`
+  );
+  assert.equal(digest.tweets[0].weightedLength, computeXWeightedLength(digest.tweets[0].text));
+  assert.equal(digest.tweets[0].eventIds.length, 3, 'All 3 events should still fit cleanly');
 });
 
 test('selectStandoutEvents balances sides, disciplines, and avoids already tweeted events', () => {
