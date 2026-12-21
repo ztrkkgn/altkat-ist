@@ -1,12 +1,12 @@
 {
-  "syncedAt": "2026-12-21T08:26:30.956Z",
+  "syncedAt": "2026-12-21T09:20:49.774Z",
   "adapter": "apify-instagram",
   "totalVenues": 18,
   "totalPostsScanned": 59,
-  "totalEventsActive": 16,
+  "totalEventsActive": 17,
   "mainstreamFilteredOut": 20,
   "posterOcrDetected": 1,
-  "averageConfidence": 71,
+  "averageConfidence": 72,
   "venues": [
     {
       "venueId": "arkaoda",
@@ -17,7 +17,7 @@
       "postsScanned": 4,
       "eventsExtracted": 4,
       "lastPostAt": "2026-12-19T10:15:32.000Z",
-      "durationMs": 104,
+      "durationMs": 121,
       "note": "Apify IG Scraper: 4 gönderi çekildi"
     },
     {
@@ -29,7 +29,7 @@
       "postsScanned": 2,
       "eventsExtracted": 2,
       "lastPostAt": "2026-12-20T12:25:06.000Z",
-      "durationMs": 106,
+      "durationMs": 107,
       "note": "Apify IG Scraper: 2 gönderi çekildi"
     },
     {
@@ -41,7 +41,7 @@
       "postsScanned": 4,
       "eventsExtracted": 4,
       "lastPostAt": "2026-12-20T10:21:30.000Z",
-      "durationMs": 156,
+      "durationMs": 157,
       "note": "Apify IG Scraper: 4 gönderi çekildi"
     },
     {
@@ -53,7 +53,7 @@
       "postsScanned": 4,
       "eventsExtracted": 0,
       "lastPostAt": "2026-12-19T14:38:15.000Z",
-      "durationMs": 98,
+      "durationMs": 99,
       "note": "Apify IG Scraper: 4 gönderi çekildi"
     },
     {
@@ -77,7 +77,7 @@
       "postsScanned": 4,
       "eventsExtracted": 3,
       "lastPostAt": "2026-09-04T09:00:02.000Z",
-      "durationMs": 122,
+      "durationMs": 123,
       "note": "Apify IG Scraper: 4 gönderi çekildi"
     },
     {
@@ -88,8 +88,8 @@
       "status": "poster-ocr-queued",
       "postsScanned": 4,
       "eventsExtracted": 3,
-      "lastPostAt": "2026-12-21T07:01:26.000Z",
-      "durationMs": 148,
+      "lastPostAt": "2026-12-21T09:01:02.000Z",
+      "durationMs": 150,
       "note": "Apify IG Scraper: 4 gönderi çekildi"
     },
     {
@@ -101,7 +101,7 @@
       "postsScanned": 2,
       "eventsExtracted": 1,
       "lastPostAt": "2026-08-19T10:54:52.000Z",
-      "durationMs": 141,
+      "durationMs": 142,
       "note": "Apify IG Scraper: 2 gönderi çekildi"
     },
     {
@@ -125,7 +125,7 @@
       "postsScanned": 3,
       "eventsExtracted": 2,
       "lastPostAt": "2026-12-20T20:38:53.000Z",
-      "durationMs": 43,
+      "durationMs": 45,
       "note": "Apify IG Scraper: 3 gönderi çekildi"
     },
     {
@@ -149,7 +149,7 @@
       "postsScanned": 4,
       "eventsExtracted": 4,
       "lastPostAt": "2026-12-16T17:51:33.000Z",
-      "durationMs": 85,
+      "durationMs": 86,
       "note": "Apify IG Scraper: 4 gönderi çekildi"
     },
     {
@@ -173,7 +173,7 @@
       "postsScanned": 1,
       "eventsExtracted": 1,
       "lastPostAt": "2026-12-16T10:45:57.000Z",
-      "durationMs": 113,
+      "durationMs": 114,
       "note": "Apify IG Scraper: 1 gönderi çekildi"
     },
     {
@@ -185,7 +185,7 @@
       "postsScanned": 4,
       "eventsExtracted": 1,
       "lastPostAt": "2026-12-17T15:24:40.000Z",
-      "durationMs": 90,
+      "durationMs": 94,
       "note": "Apify IG Scraper: 4 gönderi çekildi"
     },
     {

@@ -579,5 +579,41 @@
         "Kategori: bagimsiz-tiyatro (skor 4)"
       ]
     }
+  },
+  {
+    "id": "moda-sahnesi-2027-01-20-macbeth",
+    "venueId": "moda-sahnesi",
+    "title": "Macbeth",
+    "subtitle": "20 Ocak 20:30 (indirimli)",
+    "lineup": [],
+    "category": "bagimsiz-tiyatro",
+    "tags": [
+      "bağımsız-sahne"
+    ],
+    "date": "2027-01-20",
+    "startTime": "20:30",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "Macbeth 20 Ocak 20:30 (indirimli) Biletler @biletinial‘da Yazan: William Shakespeare Çeviren: Emine Ayhan Yöneten: Kemal Aydoğan Oyuncular: Barış Atay : Macbeth Ezgi Çelik : Leydi Macbeth Aybanu Aykut : Cadı Deniz Elmas : Cadı Melek Ceylan : Cadı Gözde Kısa : Cadı Özge Öztürk : Cadı Sahne tasarımı: Bengi Günay Işık tas",
+    "undergroundScore": 87,
+    "confidence": 78,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "amber",
+    "posterPattern": "waves",
+    "source": {
+      "platform": "instagram",
+      "handle": "modasahnesi",
+      "postUrl": "https://www.instagram.com/p/DhNG2Qsl71J/",
+      "shortcode": "DhNG2Qsl71J",
+      "postedAt": "2026-12-21T09:01:02.000Z",
+      "rawCaption": "Macbeth\n20 Ocak 20:30 (indirimli)\n\nBiletler @biletinial‘da\n\nYazan: William Shakespeare\nÇeviren: Emine Ayhan\nYöneten: Kemal Aydoğan\nOyuncular:\nBarış Atay : Macbeth\nEzgi Çelik : Leydi Macbeth\nAybanu Aykut : Cadı\nDeniz Elmas : Cadı\nMelek Ceylan : Cadı\nGözde Kısa : Cadı\nÖzge Öztürk : Cadı\n\nSahne tasarımı: Bengi Günay\nIşık tasarımı: İrfan Varlı\nMüzik ve Ses Tasarımı: Mustafa Avcı\nKoreografi: Dilan Yoğun\nKorrepetitör: Damla Pehlevan\nProva dönemi kondisyon çalışması (Chekov yöntemi): Mehmet Solmaz\nAfiş Tasarımı: İlknur Alparslan\nOyun tanıtım videosu: Enes Korkmaz\nOyun fotoğrafları: Orçun Kaya\nmoda sahnesi tv: Halil Serhan Köse\nAsistanlar: Ayşe Sinem Kayır, Mesut Karakulak, Ada Yarar\nSahne Tasarımı Asistanı: Cansu Uygun",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"20 ocak\"",
+        "Saat: 20:30",
+        "Kategori: bagimsiz-tiyatro (skor 7)"
+      ]
+    }
   }
 ]
