@@ -1,109 +1,37 @@
 [
   {
-    "id": "moda-sahnesi-2026-12-21-moda-sahnesi-nde-bu-hafta",
-    "venueId": "moda-sahnesi",
-    "title": "moda sahnesi’nde bu hafta!",
-    "subtitle": "21 Aralık - 27 Aralık haftalık programı",
+    "id": "karga-kadikoy-2026-12-23-çarşamba",
+    "venueId": "karga-kadikoy",
+    "title": "Çarşamba",
+    "subtitle": "21:30",
     "lineup": [],
     "category": "canli-muzik",
     "tags": [
       "yeraltı-sahne"
     ],
-    "date": "2026-12-21",
-    "startTime": "",
+    "date": "2026-12-23",
+    "startTime": "21:30",
     "entryPolicy": "door-cash",
     "priceLabel": "KAPIDA GİRİŞ",
     "priceAmount": null,
-    "description": "moda sahnesi’nde bu hafta! 21 Aralık - 27 Aralık haftalık programı 🎟️Biletler @biletinial ‘da",
+    "description": "23.12.2026 Çarşamba 21:30 \"Rusty Cage\" Kerem Yalçıner",
     "undergroundScore": 87,
-    "confidence": 60,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": true,
-    "posterTheme": "invert",
-    "posterPattern": "waves",
-    "source": {
-      "platform": "instagram",
-      "handle": "modasahnesi",
-      "postUrl": "https://www.instagram.com/p/DhM5KooCZTo/",
-      "shortcode": "DhM5KooCZTo",
-      "postedAt": "2026-12-21T07:01:26.000Z",
-      "rawCaption": "moda sahnesi’nde bu hafta!\n21 Aralık - 27 Aralık haftalık programı\n\n🎟️Biletler @biletinial ‘da",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"21 aralık\"",
-        "Kategori: canli-muzik (skor 1)",
-        "Afiş OCR kuyruğuna işaretlendi"
-      ]
-    },
-    "isFeatured": true
-  },
-  {
-    "id": "bova-sahne-2026-12-21-bu-akşam-tonight",
-    "venueId": "bova-sahne",
-    "title": "Bu Akşam(tonight)",
-    "subtitle": "Terra Magica",
-    "lineup": [],
-    "category": "caz-dogaclama",
-    "tags": [
-      "caz"
-    ],
-    "date": "2026-12-21",
-    "startTime": "",
-    "entryPolicy": "indie-pass",
-    "priceLabel": "GİŞE 800₺",
-    "priceAmount": 800,
-    "description": "Bu Akşam(tonight): Terra Magica Erdem Sökmen, Gitar Tuluğ Tırpan, Piyano Eylem Pelit, Bas Volkan Öktem, Davul Forró, repente, coco de roda, axé, sertanejo, samba, bossa nova, música nativista, pagode, tropicalia, choro, maracatu, embolada, frevo, brega, partido alto, modinha... Brezilya’nin dünya müzigine hediye ettigi",
-    "undergroundScore": 90,
-    "confidence": 69,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "xerox",
-    "posterPattern": "diagonal",
-    "source": {
-      "platform": "instagram",
-      "handle": "bova_sahne",
-      "postUrl": "https://www.instagram.com/p/DhM-tSxgFvP/",
-      "shortcode": "DhM-tSxgFvP",
-      "postedAt": "2026-12-21T07:50:26.000Z",
-      "rawCaption": "Bu Akşam(tonight):\n\nTerra Magica\n \nErdem Sökmen, Gitar \nTuluğ Tırpan, Piyano \nEylem Pelit, Bas \nVolkan Öktem, Davul\n\nForró, repente, coco de roda, axé, sertanejo, samba, bossa nova, música nativista, pagode, tropicalia, choro, maracatu, embolada, frevo, brega, partido alto, modinha... Brezilya’nin dünya müzigine hediye ettigi danslar. Afrika, Hint, Arap, Italyan ve Brezilya’nin yerel müzikleri ile yüzyillardir olusmus enfes bir sarmal.\nIste bu zengin dünyanin bestecilerine ve eserlerine yillardir emek veren dört müzisyen bu özel gecede bir araya gelip dinleyicileri sihirli bir bahçeye,\nTerra Magica ya gotürecek.\n\n📍Mekan(place): Bova Sahne, Mis Sokak, İstanbul⁣\n\n🎫Giriş(entrance): 800 ₺⁣\nÖğrenci(student 18-25y): 400 ₺⁣ KONTENJAN İLE SINIRLIDIR. \n.⁣\n.⁣\n.⁣\n#bova #jazz #livemusic #istanbul #terramagica",
-      "extractedSignals": [
-        "Göreli tarih: \"bu gece / bugün\"",
-        "Giriş ücreti: 800₺",
-        "Kategori: caz-dogaclama (skor 7)"
-      ]
-    },
-    "isFeatured": true
-  },
-  {
-    "id": "tavern-cihangir-2026-12-22-bird-from-copenhagen-takeover",
-    "venueId": "tavern-cihangir",
-    "title": "Bird from Copenhagen Takeover",
-    "lineup": [],
-    "category": "elektronik-dj",
-    "tags": [
-      "plak-set"
-    ],
-    "date": "2026-12-22",
-    "startTime": "",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "Most cocktail bars announce themselves with the sound of ice hitting metal. Bird does the exact opposite. Keeping the stick quiet so the turntable can lead the room, pouring rested drinks straight from the bottle. On Tuesday, December 22, we’re handing the Tavern bar over to Bird from Copenhagen. Ranked #24 on Europe’s",
-    "undergroundScore": 93,
-    "confidence": 60,
+    "confidence": 75,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
     "posterTheme": "vermilion",
     "posterPattern": "crosshair",
     "source": {
       "platform": "instagram",
-      "handle": "tavern____",
-      "postUrl": "https://www.instagram.com/p/Dg7w-hOtgZg/",
-      "shortcode": "Dg7w-hOtgZg",
-      "postedAt": "2026-12-14T15:26:22.000Z",
-      "rawCaption": "Most cocktail bars announce themselves with the sound of ice hitting metal. Bird does the exact opposite. Keeping the stick quiet so the turntable can lead the room, pouring rested drinks straight from the bottle. \n\nOn Tuesday, December 22, we’re handing the Tavern bar over to Bird from Copenhagen.\nRanked #24 on Europe’s 50 Best Bars and named The Best Bar in Denmark 2026. Known for their vinyl-driven Frederiksberg room and bottled, spirit-forward menu built around Hi Balls, iceless Lo Balls and sharp Negronis.\n\nThey’re bringing a slice of Copenhagen’s counter culture straight to Beyoğlu for one night.\n\nTuesday, 22 December\n\nWalk-ins are always welcome at the bar. Dinner table\nreservations (up to 10 guests) can be made via the link in bio; for groups of 10 or more, drop an email to info@tavern.fyi",
+      "handle": "kargakadikoy",
+      "postUrl": "https://www.instagram.com/p/DhShyO5Rj4-/",
+      "shortcode": "DhShyO5Rj4-",
+      "postedAt": "2026-12-23T11:32:18.000Z",
+      "rawCaption": "#kargakabin\n23.12.2026 Çarşamba \n21:30\n\"Rusty Cage\"\nKerem Yalçıner \n\n#karga #kargakadıköy #birlikteveberaber",
       "extractedSignals": [
-        "Tarih eşleşmesi: \"22 december\"",
-        "Kategori: elektronik-dj (skor 8)"
+        "Sayısal tarih: \"23.12.2026\"",
+        "Saat: 21:30",
+        "Kategori: canli-muzik (skor 4)"
       ]
     },
     "isFeatured": true
@@ -146,6 +74,80 @@
         "Sayısal tarih: \"23.12\"",
         "Kategori: elektronik-dj (skor 8)",
         "Haftalık programdan gün bazlı ayrıştırıldı"
+      ]
+    },
+    "isFeatured": true
+  },
+  {
+    "id": "arkaoda-2026-12-23-kırık-deyişler-konser-fosil-dj-s",
+    "venueId": "arkaoda",
+    "title": "Kırık Deyişler (Konser) & Fosil (DJ Set)",
+    "subtitle": "Kırık Deyişler",
+    "lineup": [],
+    "category": "elektronik-dj",
+    "tags": [
+      "saykodelik",
+      "deneysel"
+    ],
+    "date": "2026-12-23",
+    "startTime": "",
+    "entryPolicy": "indie-pass",
+    "priceLabel": "GİŞE 500₺",
+    "priceAmount": 500,
+    "description": "bugün #arkaoda —> Kırık Deyişler (Konser) & Fosil (DJ Set) Kırık Deyişler Maceracı Elektrikli Anadolu Müziği Adventurous Electric Anatolian Music Mercan: Vokal / Vocals Özün Usta: Bağlama, vokal / Bağlama, vocals Umut Ulus: Elektrik gitar / Electric guitar Ömer Akalın: Perdesiz elektrik bas gitar / Fretless electric ba",
+    "undergroundScore": 84,
+    "confidence": 69,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "vermilion",
+    "posterPattern": "stripes",
+    "source": {
+      "platform": "instagram",
+      "handle": "arkaoda",
+      "postUrl": "https://www.instagram.com/p/DhSZgqnANfW/",
+      "shortcode": "DhSZgqnANfW",
+      "postedAt": "2026-12-23T10:19:57.000Z",
+      "rawCaption": "bugün #arkaoda —> Kırık Deyişler (Konser) & Fosil (DJ Set)\nKırık Deyişler\nMaceracı Elektrikli Anadolu Müziği\nAdventurous Electric Anatolian Music\nMercan: Vokal / Vocals\nÖzün Usta: Bağlama, vokal / Bağlama, vocals\nUmut Ulus: Elektrik gitar / Electric guitar\nÖmer Akalın: Perdesiz elektrik bas gitar / Fretless electric bass\nAtilla Ozan Keskin: Davul / Drums\n\nGiriş:500₺\n\nFosil\nFOSSSS Music’in kurucusu Berhan Yıldız, namıdiğer Fosil, İstanbul yeraltı sahnesinde dikkat çeken deneysel bir sanatçı. Kalıpları aşarak bas müziğin öğeleriyle ses paletini genişletiyor, kendi tarzını deneyerek özgün müzikler üretiyor.",
+      "extractedSignals": [
+        "Göreli tarih: \"bu gece / bugün\"",
+        "Giriş ücreti: 500₺",
+        "Kategori: elektronik-dj (skor 9)"
+      ]
+    }
+  },
+  {
+    "id": "bova-sahne-2026-12-23-bu-akşam-tonight",
+    "venueId": "bova-sahne",
+    "title": "Bu Akşam(tonight)",
+    "subtitle": "Cem Tuncer (g)",
+    "lineup": [],
+    "category": "caz-dogaclama",
+    "tags": [
+      "caz"
+    ],
+    "date": "2026-12-23",
+    "startTime": "",
+    "entryPolicy": "indie-pass",
+    "priceLabel": "GİŞE 800₺",
+    "priceAmount": 800,
+    "description": "Bu Akşam(tonight): Cem Tuncer (g) Engin Recepoğulları (ts) Barış Doğukan Yazıcı (tpt) Alper Yılmaz (b) Berkay Sümbül (d) M. Cem Tuncer 1978 yılında doğdu.1998 yılında İstanbul Bilgi Üniversitesi Müzik Bölümünü burslu olarak kazandı. Lisans çalışmaları sırasında Neşet Ruacan, Kamil Özler, Ali Perret, L.Butch Morris, Can",
+    "undergroundScore": 84,
+    "confidence": 69,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "amber",
+    "posterPattern": "crosshair",
+    "source": {
+      "platform": "instagram",
+      "handle": "bova_sahne",
+      "postUrl": "https://www.instagram.com/p/DhSLWi0ADO6/",
+      "shortcode": "DhSLWi0ADO6",
+      "postedAt": "2026-12-23T08:17:38.000Z",
+      "rawCaption": "Bu Akşam(tonight):\n\nCem Tuncer (g)\nEngin Recepoğulları (ts)\nBarış Doğukan Yazıcı (tpt)\nAlper Yılmaz (b) \nBerkay Sümbül (d)\n\nM. Cem Tuncer 1978 yılında doğdu.1998 yılında İstanbul Bilgi Üniversitesi Müzik Bölümünü burslu olarak kazandı. Lisans çalışmaları sırasında Neşet Ruacan, Kamil Özler, Ali Perret, L.Butch Morris, Can Kozlu, Aydın Esen, İmer Demirer, Ricky Ford, Selen Gülün, Mike Wilkens, Jeff Mcaulley, Ayşe Özbekligil gibi çok değerli müzisyenlerle çalıştı. M. Cem Tuncer, 2008 Uluslarası Estonya Genç Caz Gitarcısı Yarışmasında Türkiye’yi temsil etti ve 2. liği kazandı. Yarışmasının ödülü olarak katılmaya hak kazandığı 2008 Romanya Garana Caz Festivali ve 2008-2010 Pori Caz Festivallerinde Ted Curson, Harvey S., Enrico Granafei, Onder Focan, Vitali Imereli, Reiska Laine,Toivo Unt ,Marian Petrescu, Jyrki Kangas gibi isimlerle çaldı.\n\nCaz kariyerinin yanısıra, çalışmalarına stüdyo müzisyeni, aranjör, besteci, ve prodüktör olarak devam etmektedir. 2008’den beri TRT Radyosu Hafif müzik ve Caz Orkestrasında görev yapmaktadır. CTQ, uzun yıllardır beraber çalmanın vermiş olduğu müzikal tecrübeyle orijinal bestelerini ve modern caz repertuarını son derece iyi tınlatmaktadır. \n\n📍Mekan(place): Bova Sahne, Mis Sokak, İstanbul⁣\n\n🎫Giriş(entrance): 800 ₺⁣\nÖğrenci(student 18-25y): 400 ₺⁣ KONTENJAN İLE SINIRLIDIR. \n.⁣\n.⁣\n.⁣\n#bova #jazz #livemusic #istanbul #cemtuncer",
+      "extractedSignals": [
+        "Göreli tarih: \"bu gece / bugün\"",
+        "Giriş ücreti: 800₺",
+        "Kategori: caz-dogaclama (skor 9)"
       ]
     }
   },
@@ -220,6 +222,42 @@
         "Sayısal tarih: \"24.12\"",
         "Kategori: elektronik-dj (skor 8)",
         "Haftalık programdan gün bazlı ayrıştırıldı"
+      ]
+    }
+  },
+  {
+    "id": "noh-extended-2026-12-25-hıfı-matt-loftın-battre-last-wee",
+    "venueId": "noh-extended",
+    "title": "HIFI — MATT LOFTIN — BATTRE — LAST WEEKEND OF 2026",
+    "lineup": [],
+    "category": "elektronik-dj",
+    "tags": [
+      "gece-set"
+    ],
+    "date": "2026-12-25",
+    "startTime": "00:00",
+    "endTime": "04:00",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "— NOH EXTENDED — HIFI — 25.12 — MATT LOFTIN — BATTRE — 00.00 - 04.00 — LAST WEEKEND OF 2026 — MATT LOFTIN - A musician, producer, and DJ, Matt has performed at numerous venues throughout Istanbul over two decades. At Noh, he will play a selection of dark, driven electronic dance music with a gothy edge. BATTRE - Battre",
+    "undergroundScore": 87,
+    "confidence": 75,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "cobalt",
+    "posterPattern": "crosshair",
+    "source": {
+      "platform": "instagram",
+      "handle": "nohextended",
+      "postUrl": "https://www.instagram.com/p/DhSkaPCINbD/",
+      "shortcode": "DhSkaPCINbD",
+      "postedAt": "2026-12-23T11:56:59.000Z",
+      "rawCaption": "— NOH EXTENDED — HIFI — 25.12 — MATT LOFTIN — BATTRE — 00.00 - 04.00 — LAST WEEKEND OF 2026 —\n\nMATT LOFTIN - A musician, producer, and DJ, Matt has performed at numerous venues throughout Istanbul over two decades. At Noh, he will play a selection of dark, driven electronic dance music with a gothy edge.\n\nBATTRE - Battre is an Istanbul-based DJ, photographer, and designer known for a genre-fluid approach, flowing between electro, dub, and Latino.",
+      "extractedSignals": [
+        "Sayısal tarih: \"25.12\"",
+        "Saat aralığı: 00:00–04:00",
+        "Kategori: elektronik-dj (skor 9)"
       ]
     }
   },
@@ -498,6 +536,44 @@
     }
   },
   {
+    "id": "postane-istanbul-2026-12-27-yeni-yıla-biraz-el-emeği-biraz-y",
+    "venueId": "postane-istanbul",
+    "title": "Yeni yıla biraz el emeği, biraz yaratıcılık ve bolca güzel anıyla…",
+    "lineup": [
+      "@good4trust",
+      "@nilaydraws"
+    ],
+    "category": "fanzin-gosterim",
+    "tags": [
+      "diy-kültür"
+    ],
+    "date": "2026-12-27",
+    "startTime": "14:00",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "Yeni yıla biraz el emeği, biraz yaratıcılık ve bolca güzel anıyla merhaba demeye hazırlanıyoruz! 🎄 26–27 Aralık tarihlerinde @localmakers.tr ve @good4trust iş birliğiyle Postane’de gerçekleşecek Good Market’te, NOVA’nın yılbaşı süsleri atölyesine ev sahipliği yapıyoruz. Marketin keşif dolu atmosferinde yaratıcı bir mo",
+    "undergroundScore": 87,
+    "confidence": 83,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "cobalt",
+    "posterPattern": "crosshair",
+    "source": {
+      "platform": "instagram",
+      "handle": "postaneistanbul",
+      "postUrl": "https://www.instagram.com/p/DhSV_k-CX3t/",
+      "shortcode": "DhSV_k-CX3t",
+      "postedAt": "2026-12-23T09:49:19.000Z",
+      "rawCaption": "Yeni yıla biraz el emeği, biraz yaratıcılık ve bolca güzel anıyla merhaba demeye hazırlanıyoruz! 🎄\n\n26–27 Aralık tarihlerinde @localmakers.tr ve @good4trust iş birliğiyle Postane’de gerçekleşecek Good Market’te, NOVA’nın yılbaşı süsleri atölyesine ev sahipliği yapıyoruz.\n\nMarketin keşif dolu atmosferinde yaratıcı bir mola vermek, kendi yılbaşı süslerinizi tasarlamak ve yeni yıl ruhunu birlikte üretmenin keyfiyle karşılamak için sizi de atölyeye bekliyoruz. Üstelik atölye boyunca sizi küçük tasarım sürprizleri de bekliyor!\n\nHerhangi bir deneyime ihtiyacınız yok; tüm malzemeler NOVA tarafından sağlanıyor, geriye sadece hayal gücünüzü serbest bırakmak kalıyor. 💌\n\n📍 Postane\n📅 26 Aralık Cumartesi\n🕑 14.00\n\nKatılım ücretsizdir. Atölyeye katılmak için profilimizdeki başvuru formunu doldurabilirsiniz.\n\nYeni yılın güzel anılarını birlikte üretmek üzere!\n\nIllustration: @nilaydraws",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"–27 aralık\"",
+        "Saat: 14:00",
+        "Kategori: fanzin-gosterim (skor 3)"
+      ]
+    }
+  },
+  {
     "id": "kumbaraci50-2026-12-27-mutfak-söyleşileri-sıradan-korku",
     "venueId": "kumbaraci50",
     "title": "Mutfak Söyleşileri / Sıradan Korku Hikâyeleri",
@@ -644,6 +720,44 @@
         "Sayısal tarih: \"29/12\"",
         "Saat aralığı: 21:00–03:00",
         "Kategori: elektronik-dj (skor 12)"
+      ]
+    }
+  },
+  {
+    "id": "the-wall-kadikoy-2026-12-31-2027-ye-unutulmaz-bir-giriş-yapm",
+    "venueId": "the-wall-kadikoy",
+    "title": "2027’YE UNUTULMAZ BİR GİRİŞ YAPMAYA HAZIR MISIN? 🥂",
+    "subtitle": "Bu yılbaşında eğlencenin adresi belli! 🎄🔥",
+    "lineup": [],
+    "category": "canli-muzik",
+    "tags": [
+      "yeraltı-sahne"
+    ],
+    "date": "2026-12-31",
+    "doorsTime": "20:00",
+    "startTime": "20:00",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "✨ 2027’YE UNUTULMAZ BİR GİRİŞ YAPMAYA HAZIR MISIN? 🥂 Bu yılbaşında eğlencenin adresi belli! 🎄🔥 🎧 NEZ – Üst Kat 🎧 DJ FİKRET – Alt Kat 90’lardan günümüze en sevdiğin yerli ve yabancı hitler, iki katta kesintisiz müzik ve bolca eğlence! 🎁 Yılbaşı çekilişi ve sürpriz hediyeler 🍸 Yılbaşına özel kokteyller 🎉 Yılbaşı ",
+    "undergroundScore": 88,
+    "confidence": 78,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "vermilion",
+    "posterPattern": "waves",
+    "source": {
+      "platform": "instagram",
+      "handle": "thewallsaloon",
+      "postUrl": "https://www.instagram.com/p/DhQ2PlYR8EE/",
+      "shortcode": "DhQ2PlYR8EE",
+      "postedAt": "2026-12-22T19:55:22.000Z",
+      "rawCaption": "✨ 2027’YE UNUTULMAZ BİR GİRİŞ YAPMAYA HAZIR MISIN? 🥂\nBu yılbaşında eğlencenin adresi belli! 🎄🔥\n\n🎧 NEZ – Üst Kat\n🎧 DJ FİKRET – Alt Kat\n\n90’lardan günümüze en sevdiğin yerli ve yabancı hitler, iki katta kesintisiz müzik ve bolca eğlence!\n\n🎁 Yılbaşı çekilişi ve sürpriz hediyeler\n🍸 Yılbaşına özel kokteyller\n🎉 Yılbaşı sepeti ve çok daha fazlası!\n\n📅 31 Aralık\n🕗 Kapı açılış: 20.00\n\n📍 THE WALL Saloon & Performance\n\n⚡ Yeni yıla evde değil, eğlencenin tam ortasında gir!\n\nRezervasyon ve bilgi:\n📞 0 (505) 605 62 59\n\n🎟️ Bilet fiyatına bir yerli içecek dahildir.\n\n#TheWall #YılbaşıPartisi #Nez",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"31 aralık\"",
+        "Kapı açılış: 20:00",
+        "Saat: 20:00",
+        "Kategori: canli-muzik (skor 4)"
       ]
     }
   },
@@ -825,6 +939,42 @@
     }
   },
   {
+    "id": "moda-sahnesi-2027-01-16-şirreti-evcilleştirmek",
+    "venueId": "moda-sahnesi",
+    "title": "Şirreti Evcilleştirmek",
+    "subtitle": "15-16 Ocak 20.30",
+    "lineup": [],
+    "category": "bagimsiz-tiyatro",
+    "tags": [
+      "bağımsız-sahne"
+    ],
+    "date": "2027-01-16",
+    "startTime": "20:30",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "Şirreti Evcilleştirmek 15-16 Ocak 20.30 16-17 Ocak 16.00 Biletler @biletinial'da Moda sahnesi, yeni bir William Shakespeare oyunu ile seyirci karşısına çıkıyor. Dilimize daha önce “Hırçın Kız” olarak çevrilen ve sahnelenen “The Taming Of The Shrew” bu edisyonunda, çevirmen Emine Ayhan tarafından “Şirreti Evcilleştirmek",
+    "undergroundScore": 87,
+    "confidence": 78,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "amber",
+    "posterPattern": "crosshair",
+    "source": {
+      "platform": "instagram",
+      "handle": "modasahnesi",
+      "postUrl": "https://www.instagram.com/p/DhPrn_3CWNo/",
+      "shortcode": "DhPrn_3CWNo",
+      "postedAt": "2026-12-22T09:00:58.000Z",
+      "rawCaption": "Şirreti Evcilleştirmek\n\n15-16 Ocak 20.30\n16-17 Ocak 16.00\n\nBiletler @biletinial'da\n\nModa sahnesi, yeni bir William Shakespeare oyunu ile\nseyirci karşısına çıkıyor. Dilimize daha önce “Hırçın Kız”\nolarak çevrilen ve sahnelenen “The Taming Of The\nShrew” bu edisyonunda, çevirmen Emine Ayhan\ntarafından “Şirreti Evcilleştirmek” olarak çevrildi. moda\nsahnesi’nin yıllardır birlikte oynayan oyuncuları\ntarafından oynanan oyun, yönetmen Kemal Aydoğan’ın\nrejisi ile sahneleniyor.\nYazan: William Shakespeare\nÇeviren: Emine Ayhan\nYöneten: Kemal Aydoğan\nDekor Tasarımı: Bengi Günay\nKostüm Tasarımı: Gamze Saraçoğlu, Asena Saban\nIşık Tasarımı: İrfan Varlı\nAfiş Tasarım: Kardelen Akçam\nOyun Şarkısı: Aykut Karatay\nOynayanlar : Melis Birkan, Timur Acar, Uluç Esen,\nSedat Küçükay, Elif Gizem Aykul, Gürsu Gür, Çağlar\nYalçınkaya, Ali Büyükkartal, Cenk Dost Verdi\nAsistanlar: Mesut Karakulak, Onurcan Çelebi\nOyun tanıtım videosu: Enes Korkmaz\nOyun fotoğrafları: Orçun Kaya\nmoda sahnesi tv: Halil Serhan Köse\n#şirretievcilleştirmek #modasahnesi",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"-16 ocak\"",
+        "Saat: 20:30",
+        "Kategori: bagimsiz-tiyatro (skor 10)"
+      ]
+    }
+  },
+  {
     "id": "moda-sahnesi-2027-01-18-hizmetçiler",
     "venueId": "moda-sahnesi",
     "title": "Hizmetçiler",
@@ -933,6 +1083,42 @@
         "Tarih eşleşmesi: \"20 ocak\"",
         "Saat: 20:30",
         "Kategori: bagimsiz-tiyatro (skor 7)"
+      ]
+    }
+  },
+  {
+    "id": "moda-sahnesi-2027-01-24-bütün-çılgınlar-sever-beni",
+    "venueId": "moda-sahnesi",
+    "title": "Bütün Çılgınlar Sever Beni",
+    "subtitle": "24 Ocak 16.00",
+    "lineup": [],
+    "category": "canli-muzik",
+    "tags": [
+      "yeraltı-sahne"
+    ],
+    "date": "2027-01-24",
+    "startTime": "16:00",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "Bütün Çılgınlar Sever Beni 24 Ocak 16.00 24 Ocak 19.30 Biletler @biletinial’da",
+    "undergroundScore": 87,
+    "confidence": 78,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "xerox",
+    "posterPattern": "waves",
+    "source": {
+      "platform": "instagram",
+      "handle": "modasahnesi",
+      "postUrl": "https://www.instagram.com/p/DhSQbKukxrP/",
+      "shortcode": "DhSQbKukxrP",
+      "postedAt": "2026-12-23T09:01:04.000Z",
+      "rawCaption": "Bütün Çılgınlar Sever Beni\n24 Ocak 16.00\n24 Ocak 19.30\n\nBiletler @biletinial’da\n\n#bütünçılgınlarseverbeni #modasahnesi",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"24 ocak\"",
+        "Saat: 16:00",
+        "Kategori: canli-muzik (skor 1)"
       ]
     }
   }
