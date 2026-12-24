@@ -1,41 +1,41 @@
 {
   "weekly": {
-    "generatedAt": "2026-12-23T15:27:34.032Z",
+    "generatedAt": "2026-12-24T19:45:44.330Z",
     "mode": "weekly",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
       {
-        "eventId": "karga-kadikoy-2026-12-23-çarşamba",
-        "title": "Çarşamba",
-        "venueName": "Karga & kargART",
-        "neighborhood": "Kadıköy",
-        "side": "anadolu",
-        "date": "2026-12-23",
-        "startTime": "21:30",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 74.6
-      },
-      {
-        "eventId": "dunia-kadikoy-2026-12-23-mustone",
-        "title": "MUSTONE",
-        "venueName": "Dunia Kadıköy",
-        "neighborhood": "Kadıköy",
-        "side": "anadolu",
-        "date": "2026-12-23",
-        "startTime": "",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 83.7
-      },
-      {
-        "eventId": "moda-sahnesi-2026-12-26-fransız-edebiyatının-güçlü-sesi-",
-        "title": "Fransız edebiyatının güçlü sesi Édouard Louis’nin çarpıcı romanı “Bir…",
+        "eventId": "moda-sahnesi-2026-12-24-william-shakespeare-in-ölümsüz-t",
+        "title": "William Shakespeare’in ölümsüz tragedyası Othello,",
         "venueName": "Moda Sahnesi (Stüdyo)",
         "neighborhood": "Moda",
         "side": "anadolu",
-        "date": "2026-12-26",
+        "date": "2026-12-24",
         "startTime": "20:30",
         "priceLabel": "KAPIDA GİRİŞ",
-        "score": 67.4
+        "score": 75.4
+      },
+      {
+        "eventId": "dunia-kadikoy-2026-12-24-berenalp",
+        "title": "BERENALP",
+        "venueName": "Dunia Kadıköy",
+        "neighborhood": "Kadıköy",
+        "side": "anadolu",
+        "date": "2026-12-24",
+        "startTime": "",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 79.7
+      },
+      {
+        "eventId": "minimuzikhol-2026-12-25-the-final-weekend-of-december-ga",
+        "title": "The final weekend of December gathers the figures shaping İstanbul's…",
+        "venueName": "Minimüzikhol",
+        "neighborhood": "Cihangir",
+        "side": "avrupa",
+        "date": "2026-12-25",
+        "startTime": "23:00",
+        "priceLabel": "00:00 ÖNCESİ ÜCRETSİZ",
+        "score": 75.6
       },
       {
         "eventId": "postane-istanbul-2026-12-27-yeni-yıla-biraz-el-emeği-biraz-y",
@@ -75,96 +75,94 @@
       {
         "index": 1,
         "role": "lead",
-        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta canlı müzik, elektronik, bağımsız tiyatro ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: Çarşamba @ Karga & kargART\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
-        "weightedLength": 232,
+        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta canlı müzik, elektronik, fanzin & film ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: William Shakespeare’in ölümsüz… @ Moda Sahnesi (Stüdyo)\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
+        "weightedLength": 259,
         "eventIds": [
-          "karga-kadikoy-2026-12-23-çarşamba"
+          "moda-sahnesi-2026-12-24-william-shakespeare-in-ölümsüz-t"
         ]
       },
       {
         "index": 2,
         "role": "anadolu",
-        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 23 ARA 21:30 · Çarşamba @ Karga & kargART\n▪ 23 ARA · MUSTONE @ Dunia Kadıköy\n▪ 26 ARA 20:30 · Fransız edebiyatının güçlü sesi… @ Moda Sahnesi (Stüdyo)\n\nAvrupa yakası devamında 👇",
-        "weightedLength": 226,
+        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 24 ARA 20:30 · William Shakespeare’in ölümsüz… @ Moda Sahnesi (Stüdyo)\n▪ 24 ARA · BERENALP @ Dunia Kadıköy\n\nAvrupa yakası devamında 👇",
+        "weightedLength": 181,
         "eventIds": [
-          "karga-kadikoy-2026-12-23-çarşamba",
-          "dunia-kadikoy-2026-12-23-mustone",
-          "moda-sahnesi-2026-12-26-fransız-edebiyatının-güçlü-sesi-"
+          "moda-sahnesi-2026-12-24-william-shakespeare-in-ölümsüz-t",
+          "dunia-kadikoy-2026-12-24-berenalp"
         ]
       },
       {
         "index": 3,
         "role": "avrupa",
-        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 27 ARA 14:00 · Yeni yıla biraz el emeği, biraz… @ Postane İstanbul\n▪ 27 ARA · BU HAFTA / THIS WEEK @ Bova Sahne (800₺)\n▪ 29 ARA 21:00 · WELCOME TO FREAKSHOW @ Şahika\n\nGece rotanı oluştur, tam takvim profildeki bağlantıda.",
-        "weightedLength": 270,
+        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 25 ARA 23:00 · The final weekend of December… @ Minimüzikhol (00:00 öncesi ücr.)\n▪ 27 ARA 14:00 · Yeni yıla biraz el emeği, biraz… @ Postane İstanbul\n\nGece rotanı oluştur, tam takvim profildeki bağlantıda.",
+        "weightedLength": 253,
         "eventIds": [
-          "postane-istanbul-2026-12-27-yeni-yıla-biraz-el-emeği-biraz-y",
-          "bova-sahne-2026-12-27-bu-hafta-thıs-week",
-          "sahika-2026-12-29-welcome-to-freakshow"
+          "minimuzikhol-2026-12-25-the-final-weekend-of-december-ga",
+          "postane-istanbul-2026-12-27-yeni-yıla-biraz-el-emeği-biraz-y"
         ]
       }
     ]
   },
   "tonight": {
-    "generatedAt": "2026-12-23T15:27:34.033Z",
+    "generatedAt": "2026-12-24T19:45:43.968Z",
     "mode": "tonight",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
       {
-        "eventId": "karga-kadikoy-2026-12-23-çarşamba",
-        "title": "Çarşamba",
+        "eventId": "moda-sahnesi-2026-12-24-william-shakespeare-in-ölümsüz-t",
+        "title": "William Shakespeare’in ölümsüz tragedyası Othello,",
+        "venueName": "Moda Sahnesi (Stüdyo)",
+        "neighborhood": "Moda",
+        "side": "anadolu",
+        "date": "2026-12-24",
+        "startTime": "20:30",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 75.4
+      },
+      {
+        "eventId": "karga-kadikoy-2026-12-24-perşembe",
+        "title": "Perşembe",
         "venueName": "Karga & kargART",
         "neighborhood": "Kadıköy",
         "side": "anadolu",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "startTime": "21:30",
         "priceLabel": "KAPIDA GİRİŞ",
-        "score": 74.6
+        "score": 66.6
       },
       {
-        "eventId": "dunia-kadikoy-2026-12-23-mustone",
-        "title": "MUSTONE",
+        "eventId": "dunia-kadikoy-2026-12-24-berenalp",
+        "title": "BERENALP",
         "venueName": "Dunia Kadıköy",
         "neighborhood": "Kadıköy",
         "side": "anadolu",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "startTime": "",
         "priceLabel": "KAPIDA GİRİŞ",
-        "score": 83.7
+        "score": 79.7
       },
       {
-        "eventId": "bova-sahne-2026-12-23-bu-akşam-tonight",
+        "eventId": "bova-sahne-2026-12-24-bu-akşam-tonight",
         "title": "Bu Akşam(tonight)",
         "venueName": "Bova Sahne",
         "neighborhood": "Beyoğlu",
         "side": "avrupa",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "startTime": "",
         "priceLabel": "GİŞE 800₺",
-        "score": 68.5
-      },
-      {
-        "eventId": "arkaoda-2026-12-23-kırık-deyişler-konser-fosil-dj-s",
-        "title": "Kırık Deyişler (Konser) & Fosil (DJ Set)",
-        "venueName": "Arkaoda",
-        "neighborhood": "Kadıköy",
-        "side": "anadolu",
-        "date": "2026-12-23",
-        "startTime": "",
-        "priceLabel": "GİŞE 500₺",
-        "score": 68.5
+        "score": 73.7
       }
     ],
     "tweets": [
       {
         "index": 1,
         "role": "single",
-        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 21:30 · Çarşamba @ Karga & kargART\n▪ 23 ARA · MUSTONE @ Dunia Kadıköy\n▪ 23 ARA · Bu Akşam(tonight) @ Bova Sahne (800₺)\n\nTam takvim ve mekan haritası profildeki bağlantıda.",
-        "weightedLength": 237,
+        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 20:30 · William Shakespeare’in ölümsüz… @ Moda Sahnesi (Stüdyo)\n▪ 21:30 · Perşembe @ Karga & kargART\n▪ 24 ARA · BERENALP @ Dunia Kadıköy\n\nTam takvim ve mekan haritası profildeki bağlantıda.",
+        "weightedLength": 255,
         "eventIds": [
-          "karga-kadikoy-2026-12-23-çarşamba",
-          "dunia-kadikoy-2026-12-23-mustone",
-          "bova-sahne-2026-12-23-bu-akşam-tonight"
+          "moda-sahnesi-2026-12-24-william-shakespeare-in-ölümsüz-t",
+          "karga-kadikoy-2026-12-24-perşembe",
+          "dunia-kadikoy-2026-12-24-berenalp"
         ]
       }
     ]
