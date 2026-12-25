@@ -712,6 +712,41 @@
     }
   },
   {
+    "id": "the-wall-kadikoy-2026-12-27-yılbaşı-çekilişi-başladı-the-wal",
+    "venueId": "the-wall-kadikoy",
+    "title": "YILBAŞI ÇEKİLİŞİ BAŞLADI! THE WALL KADIKÖY’DE YENİ YILA BİRLİKTE…",
+    "subtitle": "5 ŞANSLI KİŞİYE ÇİFT KİŞİLİK YILBAŞI PARTİSİ DAVETİYESİ!",
+    "lineup": [],
+    "category": "canli-muzik",
+    "tags": [
+      "yeraltı-sahne"
+    ],
+    "date": "2026-12-27",
+    "startTime": "",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "🎉🎄 YILBAŞI ÇEKİLİŞİ BAŞLADI! THE WALL KADIKÖY’DE YENİ YILA BİRLİKTE GİRİYORUZ! 🎄🎉 🎟️ 5 ŞANSLI KİŞİYE ÇİFT KİŞİLİK YILBAŞI PARTİSİ DAVETİYESİ! 🎁 Ayrıca yılbaşı gecesi etkinliğimizde sizi bekleyen sürprizlerimiz de var! Çekilişe katılmak için: 1️⃣ Sayfamızı takip et! 2️⃣ Bu gönderiyi beğen! 3️⃣ Yorumlara 3 arkadaşı",
+    "undergroundScore": 82,
+    "confidence": 60,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "xerox",
+    "posterPattern": "halftone",
+    "source": {
+      "platform": "instagram",
+      "handle": "thewallsaloon",
+      "postUrl": "https://www.instagram.com/p/DhYMht1R87S/",
+      "shortcode": "DhYMht1R87S",
+      "postedAt": "2026-12-25T16:22:16.000Z",
+      "rawCaption": "🎉🎄 YILBAŞI ÇEKİLİŞİ BAŞLADI! THE WALL KADIKÖY’DE YENİ YILA BİRLİKTE GİRİYORUZ! 🎄🎉\n\n🎟️ 5 ŞANSLI KİŞİYE ÇİFT KİŞİLİK YILBAŞI PARTİSİ DAVETİYESİ!\n\n🎁 Ayrıca yılbaşı gecesi etkinliğimizde sizi bekleyen sürprizlerimiz de var!\n\nÇekilişe katılmak için:\n\n1️⃣ Sayfamızı takip et!\n2️⃣ Bu gönderiyi beğen!\n3️⃣ Yorumlara 3 arkadaşını etiketle!\n\n📅 Çekiliş sonuçları 27 Aralık’ta hikâyemizde açıklanacaktır.\n\nBol şans! Yeni yılda The Wall Kadıköy’de buluşalım! 🥂\n\n📍 The Wall Kadıköy\n\n#TheWallKadıköy #YılbaşıÇekilişi #YılbaşıPartisi #KadıköyEtkinlik",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"27 aralık\"",
+        "Kategori: canli-muzik (skor 4)"
+      ]
+    }
+  },
+  {
     "id": "sahika-2026-12-29-welcome-to-freakshow",
     "venueId": "sahika",
     "title": "WELCOME TO FREAKSHOW",
