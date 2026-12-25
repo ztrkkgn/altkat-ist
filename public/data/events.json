@@ -1,160 +1,5 @@
 [
   {
-    "id": "moda-sahnesi-2026-12-24-william-shakespeare-in-ölümsüz-t",
-    "venueId": "moda-sahnesi",
-    "title": "William Shakespeare’in ölümsüz tragedyası Othello,",
-    "subtitle": "24 Aralık saat 20.30’da moda sahnesi’nde.",
-    "lineup": [],
-    "category": "canli-muzik",
-    "tags": [
-      "yeraltı-sahne"
-    ],
-    "date": "2026-12-24",
-    "startTime": "20:30",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "William Shakespeare’in ölümsüz tragedyası Othello, 24 Aralık saat 20.30’da moda sahnesi’nde. Aşk, kıskançlık, tutku ve ihanetin karanlık hikâyesi. 🎭 24 Aralık | 20.30 📍 moda sahnesi 🎟️ Biletler Biletinial’da. Yazan: William Shakespeare Yöneten: Kemal Aydoğan Çeviren: Emine Ayhan Sahne Tasarımı: Bengi Günay Müzik: De",
-    "undergroundScore": 87,
-    "confidence": 78,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "vermilion",
-    "posterPattern": "halftone",
-    "source": {
-      "platform": "instagram",
-      "handle": "modasahnesi",
-      "postUrl": "https://www.instagram.com/p/DhKiEomCLxx/",
-      "shortcode": "DhKiEomCLxx",
-      "postedAt": "2026-12-20T09:01:15.000Z",
-      "rawCaption": "William Shakespeare’in ölümsüz tragedyası Othello,\n24 Aralık saat 20.30’da moda sahnesi’nde.\n\nAşk, kıskançlık, tutku ve ihanetin karanlık hikâyesi.\n\n🎭 24 Aralık | 20.30 📍 moda sahnesi\n🎟️ Biletler Biletinial’da.\n\nYazan: William Shakespeare\nYöneten: Kemal Aydoğan\nÇeviren: Emine Ayhan\nSahne Tasarımı: Bengi Günay\nMüzik: Dengin Ceyhan\nIşık Tasarımı: İrfan Varlı\nProjeksiyon Tasarımı: Okan Temizarabacı\nKondisyoner, Koreografi: Dilan Yoğun\nOynayanlar: Caner Cindoruk, Yılmaz Sütçü, Mert Şişmanlar, Yağmur Ilgım Öztekin, Seray Akülker, Ahmed Saka, Mesut Karakulak",
-      "extractedSignals": [
-        "Tarih eşleşmesi: \"24 aralık\"",
-        "Saat: 20:30",
-        "Kategori: canli-muzik (skor 1)"
-      ]
-    },
-    "isFeatured": true
-  },
-  {
-    "id": "karga-kadikoy-2026-12-24-perşembe",
-    "venueId": "karga-kadikoy",
-    "title": "Perşembe",
-    "subtitle": "21:30",
-    "lineup": [],
-    "category": "canli-muzik",
-    "tags": [
-      "caz"
-    ],
-    "date": "2026-12-24",
-    "startTime": "21:30",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "24.12.2026 Perşembe 21:30 Doruk Yurdesin \"Caz\"",
-    "undergroundScore": 87,
-    "confidence": 75,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "xerox",
-    "posterPattern": "halftone",
-    "source": {
-      "platform": "instagram",
-      "handle": "kargakadikoy",
-      "postUrl": "https://www.instagram.com/p/DhVBJ_VRus3/",
-      "shortcode": "DhVBJ_VRus3",
-      "postedAt": "2026-12-24T10:44:55.000Z",
-      "rawCaption": "#kargakabin\n24.12.2026 Perşembe \n21:30\nDoruk Yurdesin\n\"Caz\"\n\n#karga #kargakadıköy #birlikteveberaber",
-      "extractedSignals": [
-        "Sayısal tarih: \"24.12.2026\"",
-        "Saat: 21:30",
-        "Kategori: canli-muzik (skor 4)"
-      ]
-    }
-  },
-  {
-    "id": "dunia-kadikoy-2026-12-24-berenalp",
-    "venueId": "dunia-kadikoy",
-    "title": "BERENALP",
-    "subtitle": "24.12 / Thursday",
-    "lineup": [
-      "@berenalp____________"
-    ],
-    "category": "elektronik-dj",
-    "tags": [
-      "gece-set"
-    ],
-    "date": "2026-12-24",
-    "startTime": "",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "BERENALP - @berenalp____________ 24.12 / Thursday",
-    "undergroundScore": 93,
-    "confidence": 62,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "cobalt",
-    "posterPattern": "waves",
-    "source": {
-      "platform": "instagram",
-      "handle": "duniakadikoy",
-      "postUrl": "https://www.instagram.com/p/DhNwWu2C5k5/",
-      "shortcode": "DhNwWu2C5k5",
-      "postedAt": "2026-12-21T15:03:29.000Z",
-      "rawCaption": "This week’s lineup is locked, loaded, and louder than your weekend plans. 🔥\n\n_______________________________\n\n23.12 / Wednesday\n@bann.kollektiv :\nMUSTONE - @mustoone94\nEMİR - @emirerdnmz\nOBSKURE - @berkayterzibasi\nKLANGIMDUNKELN - @klangimdunkeln\n\n24.12 / Thursday\nBERENALP - @berenalp____________\n\n25.12 / Friday\nLEVEL 03: @foundersrecords 3ᴿᴰ ANNIVERSARY:\nPERJOOO - @parsa_mrdi\nRET - @umituret\nMANI - @manimofidii\nPERSHAN - @_.pershan\nYIGITCO B2B MONOMAD - @yigitco.23 - @monomad23\n\n26.12 / Saturday\n@flowcore.collective :\nKUZEN - @kuzenflow\nGUNSELX - @gunselx\nALICAN - @all.i.can.music\nSARPT - @sarpterlemez\nOGIMARU - @ogi.maru\n\n27.12 / Sunday\nOPEN DECKS · EMAIL US FOR SLOTS!\n\n________________\n\nWho are you dancing for? 🪩🎧\n\n@duniakadikoy\n📍Kadife Street No: 19 Istanbul / Kadıköy\n\n#Dunia #dj #coctail #Kadıköy #kadifesokak",
-      "extractedSignals": [
-        "Sayısal tarih: \"24.12\"",
-        "Kategori: elektronik-dj (skor 8)",
-        "Haftalık programdan gün bazlı ayrıştırıldı"
-      ]
-    },
-    "isFeatured": true
-  },
-  {
-    "id": "bova-sahne-2026-12-24-bu-akşam-tonight",
-    "venueId": "bova-sahne",
-    "title": "Bu Akşam(tonight)",
-    "lineup": [
-      "@downbeat_collective",
-      "@adargecimli",
-      "@bmelisadurukan",
-      "@marijuska",
-      "@sababesirli",
-      "@ipekgoztepe"
-    ],
-    "category": "elektronik-dj",
-    "tags": [
-      "caz",
-      "fanzin"
-    ],
-    "date": "2026-12-24",
-    "startTime": "",
-    "entryPolicy": "indie-pass",
-    "priceLabel": "GİŞE 800₺",
-    "priceAmount": 800,
-    "description": "Bu Akşam(tonight): downbeat collective istanbul merkezli bir arkadaş grubudur. müziğinin temelinde groove ve çok sesli vokal yapıları bulunur. 90’lar, 2000’lerden neo-soul, r&b ve hip-hop gibi alt kültüre ait müzikleri yorumlamayı hedefler. ❤️‍🔥 @downbeat_collective ❤️‍🔥 Adar Geçimli (v) @adargecimli Melisa Durukan (",
-    "undergroundScore": 84,
-    "confidence": 74,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "vermilion",
-    "posterPattern": "grid",
-    "source": {
-      "platform": "instagram",
-      "handle": "bova_sahne",
-      "postUrl": "https://www.instagram.com/p/DhUsvS6AeGU/",
-      "shortcode": "DhUsvS6AeGU",
-      "postedAt": "2026-12-24T07:47:42.000Z",
-      "rawCaption": "Bu Akşam(tonight):\n\ndownbeat collective istanbul merkezli bir arkadaş grubudur. müziğinin temelinde groove ve çok sesli vokal yapıları bulunur. 90’lar, 2000’lerden neo-soul, r&b ve hip-hop gibi alt kültüre ait müzikleri yorumlamayı hedefler. \n\n❤️‍🔥 @downbeat_collective ❤️‍🔥\nAdar Geçimli (v) @adargecimli\nMelisa Durukan (v) @bmelisadurukan\nElifsu Dağdeviren (v) @marijuska\nSaba Beşirli (v) @sababesirli\nİpek Göztepe (v) @ipekgoztepe\nElif Tuna Ünlü (v) @eliftuna_unlu\nEla Eren (v) @ela3ren\nJasmine Tutku Teber (v) @jasminetteber\nErkan Zeki Ar (g) @erkanzekiar\nÖykü Damla Gözel (p) @oykudamlag\nBarış Öztürk (b) @barisozturk_bass\nSarp Evren (d) @sarpdrumm\nBurak Akdemir (live sound) @burak.akde \n\n📍Mekan(place): Bova, Mis Sokak, İstanbul⁣\n\n🎫Giriş(entrance): 800 ₺⁣\nÖğrenci(student 18-25y): 400 ₺⁣ KONTENJAN İLE SINIRLIDIR. \n.⁣\n.⁣\n.⁣\n#bova #jazz #livemusic #istanbul #downbeatcollective",
-      "extractedSignals": [
-        "Göreli tarih: \"bu gece / bugün\"",
-        "Giriş ücreti: 800₺",
-        "Kategori: elektronik-dj (skor 7)"
-      ]
-    }
-  },
-  {
     "id": "noh-extended-2026-12-25-hıfı-matt-loftın-battre-last-wee",
     "venueId": "noh-extended",
     "title": "HIFI — MATT LOFTIN — BATTRE — LAST WEEKEND OF 2026",
@@ -188,7 +33,8 @@
         "Saat aralığı: 00:00–04:00",
         "Kategori: elektronik-dj (skor 9)"
       ]
-    }
+    },
+    "isFeatured": true
   },
   {
     "id": "moda-sahnesi-2026-12-25-fransız-edebiyatının-güçlü-sesi-",
@@ -223,6 +69,44 @@
         "Tarih eşleşmesi: \"25 aralık\"",
         "Saat aralığı: 16:00–20:30",
         "Kategori: bagimsiz-tiyatro (skor 7)"
+      ]
+    },
+    "isFeatured": true
+  },
+  {
+    "id": "bova-sahne-2026-12-25-bu-akşam-2-süper-konser-birden-t",
+    "venueId": "bova-sahne",
+    "title": "Bu Akşam 2 Süper Konser Birden (Two super concerts tonight);",
+    "subtitle": "20:00 - MELİS ÖĞÜT & SAİM MERT SARIÇALI & KUBİLAY BURHAN & BERKAY SÜMBÜL",
+    "lineup": [],
+    "category": "caz-dogaclama",
+    "tags": [
+      "caz"
+    ],
+    "date": "2026-12-25",
+    "startTime": "20:00",
+    "entryPolicy": "indie-pass",
+    "priceLabel": "GİŞE 800₺",
+    "priceAmount": 800,
+    "description": "Bu Akşam 2 Süper Konser Birden (Two super concerts tonight); ⏰20:00 - MELİS ÖĞÜT & SAİM MERT SARIÇALI & KUBİLAY BURHAN & BERKAY SÜMBÜL Melis Öğüt, Saim Mert Sarıçalı, Kubilay Burhan ve Berkay Sümbül’den oluşan grup Kurt Rosenwinkel, Wayne Shorter ve Sam Rivers gibi isimlerin bestelerinden ve bazı caz standartlarından o",
+    "undergroundScore": 84,
+    "confidence": 87,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "amber",
+    "posterPattern": "stripes",
+    "source": {
+      "platform": "instagram",
+      "handle": "bova_sahne",
+      "postUrl": "https://www.instagram.com/p/DhXUF8UiFz4/",
+      "shortcode": "DhXUF8UiFz4",
+      "postedAt": "2026-12-25T08:08:48.000Z",
+      "rawCaption": "Bu Akşam 2 Süper Konser Birden (Two super concerts tonight);\n\n⏰20:00 - MELİS ÖĞÜT & SAİM MERT SARIÇALI & KUBİLAY BURHAN & BERKAY SÜMBÜL\n\nMelis Öğüt, Saim Mert Sarıçalı, Kubilay Burhan ve Berkay Sümbül’den oluşan grup Kurt Rosenwinkel, Wayne Shorter ve Sam Rivers gibi isimlerin bestelerinden ve bazı caz standartlarından oluşan bir repertuvar sunacak.\n\n⏰22:30 - DENİZ TAŞAR\n\nKendine has vokal tavrı ve ses rengiyle Türkiye’deki caz vokaline yepyeni bir soluk getiren, bugüne kadarki üretimleriyle cazın sınırlarını oldukça genişleten multidisipliner sanatçı Deniz Taşar, “OVERFLOWING” isimli son albümü ile sizlerle olacak. \n \nDeniz Taşar (v)\nAdem Gülşen (p)\nAlper Yılmaz (b)\nOnur Başkurt (d)\n\n📍Mekan(place): Bova, Mis Sokak, İstanbul⁣\n\n🎫Giriş(entrance): 800 ₺⁣\nÖğrenci(student 18-25y): 400 ₺⁣ KONTENJAN İLE SINIRLIDIR. \n.⁣\n.⁣\n.⁣\n#bova #jazz #livemusic #istanbul #beyoğlu",
+      "extractedSignals": [
+        "Göreli tarih: \"bu gece / bugün\"",
+        "Saat: 20:00",
+        "Giriş ücreti: 800₺",
+        "Kategori: caz-dogaclama (skor 9)"
       ]
     }
   },
@@ -263,6 +147,41 @@
         "Saat: 21:00",
         "Giriş ücreti: 400₺ (kapıda)",
         "Kategori: canli-muzik (skor 13)"
+      ]
+    }
+  },
+  {
+    "id": "bina-havuz-2026-12-25-22-00-eren-erdol-dj-set",
+    "venueId": "bina-havuz",
+    "title": "22:00 💥 Eren Erdol [dj set]",
+    "lineup": [],
+    "category": "elektronik-dj",
+    "tags": [
+      "gece-set"
+    ],
+    "date": "2026-12-25",
+    "startTime": "22:00",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "Bugün 22:00 💥 Eren Erdol [dj set]",
+    "undergroundScore": 87,
+    "confidence": 72,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "acid",
+    "posterPattern": "grid",
+    "source": {
+      "platform": "instagram",
+      "handle": "bina.moda",
+      "postUrl": "https://www.instagram.com/p/DhXbuDqtdGG/",
+      "shortcode": "DhXbuDqtdGG",
+      "postedAt": "2026-12-25T09:16:33.000Z",
+      "rawCaption": "Bugün 22:00 💥 Eren Erdol [dj set]\n\n#ErenErdol #BantMagHavuz #BantMag #Bina #BinaModa",
+      "extractedSignals": [
+        "Göreli tarih: \"bu gece / bugün\"",
+        "Saat: 22:00",
+        "Kategori: elektronik-dj (skor 8)"
       ]
     }
   },
@@ -385,6 +304,40 @@
         "Sayısal tarih: \"25.12\"",
         "Kategori: elektronik-dj (skor 3)",
         "Haftalık programdan gün bazlı ayrıştırıldı"
+      ]
+    }
+  },
+  {
+    "id": "arkaoda-2026-12-25-paparoncalli",
+    "venueId": "arkaoda",
+    "title": "PapaRoncalli",
+    "lineup": [],
+    "category": "elektronik-dj",
+    "tags": [
+      "gece-set"
+    ],
+    "date": "2026-12-25",
+    "startTime": "",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "bugün #arkaoda —> PapaRoncalli Tür ayrımı yapmadan yerli ve yabancı sanatçıları sosyal medyada paylaşan PapaRoncalli, grime’dan bass’a, drum & bass’ten trillwave’e uzanan seçkisiyle kabinde.",
+    "undergroundScore": 87,
+    "confidence": 54,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "vermilion",
+    "posterPattern": "grid",
+    "source": {
+      "platform": "instagram",
+      "handle": "arkaoda",
+      "postUrl": "https://www.instagram.com/p/DhXcomYAEg0/",
+      "shortcode": "DhXcomYAEg0",
+      "postedAt": "2026-12-25T09:23:49.000Z",
+      "rawCaption": "bugün #arkaoda —> PapaRoncalli\nTür ayrımı yapmadan yerli ve yabancı sanatçıları sosyal medyada paylaşan PapaRoncalli, grime’dan bass’a, drum & bass’ten trillwave’e uzanan seçkisiyle kabinde.",
+      "extractedSignals": [
+        "Göreli tarih: \"bu gece / bugün\"",
+        "Kategori: elektronik-dj (skor 9)"
       ]
     }
   },
@@ -720,6 +673,41 @@
         "Sayısal tarih: \"27.12\"",
         "Kategori: elektronik-dj (skor 3)",
         "Haftalık programdan gün bazlı ayrıştırıldı"
+      ]
+    }
+  },
+  {
+    "id": "tavern-cihangir-2026-12-27-spelta-has-been-taking-over-our-",
+    "venueId": "tavern-cihangir",
+    "title": "Spelta has been taking over our kitchen on select Sundays for quite…",
+    "subtitle": "We’re dropping the word “select”.",
+    "lineup": [],
+    "category": "elektronik-dj",
+    "tags": [
+      "gece-set"
+    ],
+    "date": "2026-12-27",
+    "startTime": "",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "Spelta has been taking over our kitchen on select Sundays for quite some time now. We’re dropping the word “select”. Starting this weekend, we’re making it every Sunday, from 6 PM until sold out. 🍕 They’ll be making the pizzas, we’ll be mixing the cocktails. You just bring your favourite people. See you on Sunday!",
+    "undergroundScore": 93,
+    "confidence": 48,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "cobalt",
+    "posterPattern": "stripes",
+    "source": {
+      "platform": "instagram",
+      "handle": "tavern____",
+      "postUrl": "https://www.instagram.com/p/DhXdZ3bjbs-/",
+      "shortcode": "DhXdZ3bjbs-",
+      "postedAt": "2026-12-25T09:30:10.000Z",
+      "rawCaption": "Spelta has been taking over our kitchen on select Sundays for quite some time now.\n\nWe’re dropping the word “select”.\n\nStarting this weekend, we’re making it every Sunday, from 6 PM until sold out. 🍕\n\nThey’ll be making the pizzas, we’ll be mixing the cocktails. You just bring your favourite people.\n\nSee you on Sunday!",
+      "extractedSignals": [
+        "Gün eşleşmesi: \"sunday\"",
+        "Kategori: elektronik-dj (skor 2)"
       ]
     }
   },
@@ -1088,6 +1076,42 @@
       "rawCaption": "Nezaketle\nMaslahat Tiyatro\n18 Ocak 20 30\nNezaket kışın karanlıkta otobüste tıklım tıkış işe giden, bir misafir gelse mutfaktan çıkamayan, aman yeğenimi evladım gibi sahipleneyim, aman babamın hastane randevusu için koşturayım, aman şu kırılmasın, aman bu lafımdan incinmesin diye diye incelmekten kırılan herkes.\nAğzında altın kaşıkla doğmayan, oyunda da geçtiği üzere “öyle ablan gibi bir güzelliğin de yok ki iyi bir evlilik yapsan, bence yol yakınken mücadeleye başla, işin zor bu hayatta” diye genel tanıma uyan sen, ben, biz, o…\nİşte Nezaket hanım, ta kendisi.\nVe yalnız bir kadın, kozasında…\n.Önce kendi öz ailesi burnundan getirmiş. Umursamaz bir baba, ruh hastalıklı bir anne. Karlı bir ikindi sonrası okuldan gelip donmuş ellerini sobada ısıtmaya çalışırken, peynir tabağına kazara sallayacağı bir fazla çatal ihtimaliyle yolu kapıdaki Hacı Hasan amcanın eski Hippi boyalı hurda minibüsüne kadar ancak çıkabilen bir çaresiz insan. Nezaket hanım ince bir kadın.\nFinalde, onu yolcu edelim.\n'NEZAKET'LE",
       "extractedSignals": [
         "Tarih eşleşmesi: \"18 ocak\"",
+        "Saat: 20:30",
+        "Kategori: bagimsiz-tiyatro (skor 4)"
+      ]
+    }
+  },
+  {
+    "id": "moda-sahnesi-2027-01-19-dıkşın-büyük-şans",
+    "venueId": "moda-sahnesi",
+    "title": "DIKŞIN: Büyük Şans",
+    "subtitle": "19 Ocak 20:30 (indirimli)",
+    "lineup": [],
+    "category": "bagimsiz-tiyatro",
+    "tags": [
+      "bağımsız-sahne"
+    ],
+    "date": "2027-01-19",
+    "startTime": "20:30",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "DIKŞIN: Büyük Şans 19 Ocak 20:30 (indirimli) Biletler @biletinial‘da. Yazan: Koffi Kwahule Yöneten: Kemal Aydoğan Çeviren: Reyhan Özdilek Sahne Tasarımı: Bengi Günay Işık Tasarımı: İrfan Varlı Asistanlar: Mesut Karakulak, Ayşe Sinem Kayır Oynayanlar: Onur Ünsal, Mehmet Tekatlı Oyun tanıtım videosu: Enes Korkmaz Oyun fo",
+    "undergroundScore": 87,
+    "confidence": 78,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "amber",
+    "posterPattern": "waves",
+    "source": {
+      "platform": "instagram",
+      "handle": "modasahnesi",
+      "postUrl": "https://www.instagram.com/p/DhXZ-UyJ78S/",
+      "shortcode": "DhXZ-UyJ78S",
+      "postedAt": "2026-12-25T09:00:13.000Z",
+      "rawCaption": "DIKŞIN: Büyük Şans\n19 Ocak 20:30 (indirimli)\n\nBiletler @biletinial‘da.\n\nYazan: Koffi Kwahule\nYöneten: Kemal Aydoğan\nÇeviren: Reyhan Özdilek\nSahne Tasarımı: Bengi Günay\nIşık Tasarımı: İrfan Varlı\nAsistanlar: Mesut Karakulak, Ayşe Sinem Kayır\nOynayanlar: Onur Ünsal, Mehmet Tekatlı\nOyun tanıtım videosu: Enes Korkmaz\nOyun fotoğrafları: Orçun Kaya\nmoda sahnesi tv: Halil Serhan Köse\n\n+18\n\n#dıkşın #modasahnesi",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"19 ocak\"",
         "Saat: 20:30",
         "Kategori: bagimsiz-tiyatro (skor 4)"
       ]
