@@ -478,6 +478,49 @@
     }
   },
   {
+    "id": "bova-sahne-2027-01-10-bu-hafta-istanbul-da-canlı-müzik",
+    "venueId": "bova-sahne",
+    "title": "Bu hafta İstanbul’da canlı müzik ve caz: 4 — 10 Ocak, BOVA, Beyoğlu 🎶",
+    "subtitle": "Live music and jazz in Istanbul this week, 4–10 January.",
+    "lineup": [
+      "@denizozsan",
+      "@tamertemelmusic",
+      "@sabritulugtirpanofficial",
+      "@eylempelit",
+      "@volkanoktem",
+      "@fetiblue"
+    ],
+    "category": "caz-dogaclama",
+    "tags": [
+      "caz"
+    ],
+    "date": "2027-01-10",
+    "startTime": "21:30",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "Bu hafta İstanbul’da canlı müzik ve caz: 4–10 Ocak, BOVA, Beyoğlu 🎶 Live music and jazz in Istanbul this week, 4–10 January. 4 Ocak Pazartesi 21.30 Deniz Özsan Group feat. Tamer Temel @denizozsan @tamertemelmusic 5 Ocak Salı 21.30 POW Trio @sabritulugtirpanofficial @eylempelit @volkanoktem 6 Ocak Çarşamba 20.00 Alp Er",
+    "undergroundScore": 93,
+    "confidence": 83,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "xerox",
+    "posterPattern": "stripes",
+    "source": {
+      "platform": "instagram",
+      "handle": "bova_sahne",
+      "postUrl": "https://www.instagram.com/p/DhnomUjAg2z/",
+      "shortcode": "DhnomUjAg2z",
+      "postedAt": "2026-12-31T16:22:01.000Z",
+      "rawCaption": "Bu hafta İstanbul’da canlı müzik ve caz: 4–10 Ocak, BOVA, Beyoğlu 🎶\nLive music and jazz in Istanbul this week, 4–10 January.\n\n4 Ocak Pazartesi\n21.30 Deniz Özsan Group feat. Tamer Temel\n@denizozsan @tamertemelmusic\n\n5 Ocak Salı\n21.30 POW Trio\n@sabritulugtirpanofficial @eylempelit @volkanoktem\n\n6 Ocak Çarşamba\n20.00 Alp Erdoğmuş Quartet\n22.30 Jen Session\n\n7 Ocak Perşembe\n21.30 Fetiblue & Uğur Bozdağ – Blues & Rock’n Roll\n@fetiblue @ugurbbozdag\n\n8 Ocak Cuma\n20.00 Outtake\n22.30 Telli Davul\n@tellidavul\n\n9 Ocak Cumartesi\n18.00 Bossaphorus & Wine Tasting (yerler sınırlı, rezervasyon telefonla / book by phone)\n22.30 Caz Kampı Yeni Yıl Partisi\n@bossaphorus @cazkampi\n\n10 Ocak Pazar\n21.30 Ezgi Alaş\n@ezgialas\n\nCuma ve cumartesi konserlerinde rezervasyon yok, yerler geliş sırasına göre doluyor (9 Ocak 18.00 hariç).\nNo reservations on Friday and Saturday, first come first served (except 9 January, 18.00).\n\n📍 BOVA, Mis Sokak No:17, Beyoğlu, İstanbul\n📞 0212 243 44 61\n🌐 bovasahne.com\n\n#bova #jazz #livemusic #istanbul #beyoğlu",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"–10 ocak\"",
+        "Saat: 21:30",
+        "Kategori: caz-dogaclama (skor 14)"
+      ]
+    }
+  },
+  {
     "id": "moda-sahnesi-2027-01-11-bluescat",
     "venueId": "moda-sahnesi",
     "title": "blueScat",
