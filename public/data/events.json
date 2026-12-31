@@ -1,157 +1,40 @@
 [
   {
-    "id": "sahika-2026-12-29-welcome-to-freakshow",
-    "venueId": "sahika",
-    "title": "WELCOME TO FREAKSHOW",
-    "subtitle": "BASS&TECHNO&GARAGE&DNB&MORE",
-    "lineup": [
-      "@ygtozlu",
-      "@periolcer",
-      "@atesercnn",
-      "@vupusvupus",
-      "@tuna__guven"
-    ],
-    "category": "elektronik-dj",
+    "id": "postane-istanbul-2026-12-31-2026-postane-de-yan-yana-geldiği",
+    "venueId": "postane-istanbul",
+    "title": "2026, Postane’de yan yana geldiğimiz, birlikte ürettiğimiz…",
+    "lineup": [],
+    "category": "fanzin-gosterim",
     "tags": [
-      "techno"
+      "kisa-film",
+      "dayanisma"
     ],
-    "date": "2026-12-29",
-    "startTime": "21:00",
-    "endTime": "03:00",
+    "date": "2026-12-31",
+    "startTime": "17:00",
     "entryPolicy": "door-cash",
     "priceLabel": "KAPIDA GİRİŞ",
     "priceAmount": null,
-    "description": "•WELCOME TO FREAKSHOW BASS&TECHNO&GARAGE&DNB&MORE FREAKS OF THE NIGHT: DJ FARK ETMEZ 🎃 @ygtozlu PERRY 🧚 @periolcer ATEŞ 🔥 @atesercnn PUBLIC RESPOND 🧟‍♂️ @vupusvupus COMMIXTUS 🧌 @tuna__guven 29/12 @ŞAHİKA 9PM TILL 3AM SEE YOU THERE",
-    "undergroundScore": 87,
-    "confidence": 80,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "vermilion",
-    "posterPattern": "halftone",
-    "source": {
-      "platform": "instagram",
-      "handle": "sahika.ist",
-      "postUrl": "https://www.instagram.com/p/DhAfjFbgz4a/",
-      "shortcode": "DhAfjFbgz4a",
-      "postedAt": "2026-12-16T11:30:15.000Z",
-      "rawCaption": "•WELCOME TO FREAKSHOW \nBASS&TECHNO&GARAGE&DNB&MORE\nFREAKS OF THE NIGHT:\nDJ FARK ETMEZ 🎃 @ygtozlu\nPERRY 🧚 @periolcer\nATEŞ 🔥 @atesercnn\nPUBLIC RESPOND 🧟‍♂️ @vupusvupus\nCOMMIXTUS 🧌 @tuna__guven\n\n29/12 @ŞAHİKA\n9PM TILL 3AM\nSEE YOU THERE",
-      "extractedSignals": [
-        "Sayısal tarih: \"29/12\"",
-        "Saat aralığı: 21:00–03:00",
-        "Kategori: elektronik-dj (skor 12)"
-      ]
-    },
-    "isFeatured": true
-  },
-  {
-    "id": "karga-kadikoy-2026-12-29-salı",
-    "venueId": "karga-kadikoy",
-    "title": "Salı",
-    "subtitle": "21:30",
-    "lineup": [],
-    "category": "canli-muzik",
-    "tags": [
-      "yeraltı-sahne"
-    ],
-    "date": "2026-12-29",
-    "startTime": "21:30",
-    "entryPolicy": "door-cash",
-    "priceLabel": "KAPIDA GİRİŞ",
-    "priceAmount": null,
-    "description": "29.12.2026 Salı 21:30 Tank",
-    "undergroundScore": 87,
-    "confidence": 75,
+    "description": "2026, Postane’de yan yana geldiğimiz, birlikte ürettiğimiz, paylaştığımız ve dayanışmayı büyüttüğümüz dopdolu bir yıl oldu. Gösterimlerden panellere, kokteyllerden yürüyüşlere, atölyelerden buluşmalara uzanan pek çok etkinlikte bir araya geldik; kimi zaman öğrendik, kimi zaman tartıştık, kimi zaman sadece aynı masanın ",
+    "undergroundScore": 93,
+    "confidence": 78,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
     "posterTheme": "xerox",
-    "posterPattern": "grid",
+    "posterPattern": "crosshair",
     "source": {
       "platform": "instagram",
-      "handle": "kargakadikoy",
-      "postUrl": "https://www.instagram.com/p/Dhib1LsRCiQ/",
-      "shortcode": "Dhib1LsRCiQ",
-      "postedAt": "2026-12-29T15:48:07.000Z",
-      "rawCaption": "#kargakabin\n29.12.2026 Salı\n21:30\nTank\n\n#karga #kargakadıköy #Birlikteveberaber",
+      "handle": "postaneistanbul",
+      "postUrl": "https://www.instagram.com/p/Dhmz4LbCNAh/",
+      "shortcode": "Dhmz4LbCNAh",
+      "postedAt": "2026-12-31T08:35:36.000Z",
+      "rawCaption": "2026, Postane’de yan yana geldiğimiz, birlikte ürettiğimiz, paylaştığımız ve dayanışmayı büyüttüğümüz dopdolu bir yıl oldu. Gösterimlerden panellere, kokteyllerden yürüyüşlere, atölyelerden buluşmalara uzanan pek çok etkinlikte bir araya geldik; kimi zaman öğrendik, kimi zaman tartıştık, kimi zaman sadece aynı masanın etrafında toplandık. Birlikte geçirdiğimiz her anla Postane’nin topluluğunu biraz daha büyüttük, güçlendirdik.\n\nŞimdi, tüm bu güzel karşılaşmaları yanımıza alarak yeni bir yıla merhaba diyoruz. 2027’nin de birlikte ürettiğimiz, dayanışmayı çoğalttığımız, birbirimizden ilham aldığımız ve yaşadığımız kentle bağımızı güçlendirdiğimiz bir yıl olmasını diliyoruz.\n\nYeni yılda da aynı heyecanla, aynı dayanışma ruhuyla ve yan yana nice güzel buluşmalarda bir arada olmak dileğiyle…\n\nMutlu yıllar!\n\n🌟 Yeni yıl çalışma düzenimiz:\n31 Aralık saat 17.00 itibarıyla kapalı olacağız. 4 Ocak Pazartesi saat 09.00’da yeniden buluşmak üzere!",
       "extractedSignals": [
-        "Sayısal tarih: \"29.12.2026\"",
-        "Saat: 21:30",
-        "Kategori: canli-muzik (skor 4)"
+        "Tarih eşleşmesi: \"31 aralık\"",
+        "Saat: 17:00",
+        "Kategori: fanzin-gosterim (skor 3)"
       ]
     },
     "isFeatured": true
-  },
-  {
-    "id": "bova-sahne-2026-12-29-bu-akşam-tonight",
-    "venueId": "bova-sahne",
-    "title": "Bu Akşam(tonight)",
-    "subtitle": "Tamer Temel (ts)",
-    "lineup": [],
-    "category": "caz-dogaclama",
-    "tags": [
-      "caz"
-    ],
-    "date": "2026-12-29",
-    "startTime": "",
-    "entryPolicy": "indie-pass",
-    "priceLabel": "GİŞE 800₺",
-    "priceAmount": 800,
-    "description": "Bu Akşam(tonight): Tamer Temel (ts) Volkan Topakoğlu (db) Berkay Sümbül (d) 📍Mekan(place): Bova, Mis Sokak, İstanbul⁣ 🎫Giriş(entrance): 800 ₺⁣ Öğrenci(student 18-25y): 400 ₺⁣ KONTENJAN İLE SINIRLIDIR. .⁣ .⁣ .⁣",
-    "undergroundScore": 84,
-    "confidence": 69,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "cobalt",
-    "posterPattern": "grid",
-    "source": {
-      "platform": "instagram",
-      "handle": "bova_sahne",
-      "postUrl": "https://www.instagram.com/p/DhhmP-pAV1X/",
-      "shortcode": "DhhmP-pAV1X",
-      "postedAt": "2026-12-29T08:02:32.000Z",
-      "rawCaption": "Bu Akşam(tonight):\n\nTamer Temel (ts)\nVolkan Topakoğlu (db)\nBerkay Sümbül (d)\n\n📍Mekan(place): Bova, Mis Sokak, İstanbul⁣\n\n🎫Giriş(entrance): 800 ₺⁣\nÖğrenci(student 18-25y): 400 ₺⁣ KONTENJAN İLE SINIRLIDIR. \n.⁣\n.⁣\n.⁣\n#bova #jazz #livemusic #istanbul",
-      "extractedSignals": [
-        "Göreli tarih: \"bu gece / bugün\"",
-        "Giriş ücreti: 800₺",
-        "Kategori: caz-dogaclama (skor 7)"
-      ]
-    }
-  },
-  {
-    "id": "bova-sahne-2026-12-30-ocak-ayında-her-çarşamba",
-    "venueId": "bova-sahne",
-    "title": "OCAK AYINDA HER ÇARŞAMBA💫",
-    "lineup": [
-      "@temizgezek"
-    ],
-    "category": "caz-dogaclama",
-    "tags": [
-      "doğaçlama"
-    ],
-    "date": "2026-12-30",
-    "startTime": "",
-    "entryPolicy": "indie-pass",
-    "priceLabel": "GİŞE 800₺",
-    "priceAmount": 800,
-    "description": "💫OCAK AYINDA HER ÇARŞAMBA💫 Yeni buluşmaların, müzikal keşiflerin ve beklenmedik karşılaşmaların sahnesi Jen Sessions, Ocak boyunca her çarşamba BOVA’da dinleyicilerle buluşuyor. 📍Mekan(place): Bova, Mis Sokak, İstanbul⁣ 🎫Giriş(entrance): 800 ₺⁣ Öğrenci(student 18-25y): 400 ₺⁣ KONTENJAN İLE SINIRLIDIR. İllüstrasyon:",
-    "undergroundScore": 84,
-    "confidence": 68,
-    "extractionMethod": "caption-nlp",
-    "needsPosterOcr": false,
-    "posterTheme": "xerox",
-    "posterPattern": "grid",
-    "source": {
-      "platform": "instagram",
-      "handle": "bova_sahne",
-      "postUrl": "https://www.instagram.com/p/DhfUMr-gGPr/",
-      "shortcode": "DhfUMr-gGPr",
-      "postedAt": "2026-12-28T10:44:17.000Z",
-      "rawCaption": "💫OCAK AYINDA HER ÇARŞAMBA💫\n\nYeni buluşmaların, müzikal keşiflerin ve beklenmedik karşılaşmaların sahnesi Jen Sessions, Ocak boyunca her çarşamba BOVA’da dinleyicilerle buluşuyor.\n\n📍Mekan(place): Bova, Mis Sokak, İstanbul⁣\n\n🎫Giriş(entrance): 800 ₺⁣\nÖğrenci(student 18-25y): 400 ₺⁣ KONTENJAN İLE SINIRLIDIR. \n\nİllüstrasyon: @temizgezek \n.⁣\n.⁣\n.⁣\n#bova #jamsessions #livemusic #istanbul #jensessions",
-      "extractedSignals": [
-        "Gün eşleşmesi: \"çarşamba\"",
-        "Giriş ücreti: 800₺",
-        "Kategori: caz-dogaclama (skor 4)"
-      ]
-    }
   },
   {
     "id": "the-wall-kadikoy-2026-12-31-2027-ye-unutulmaz-bir-giriş-yapm",
@@ -189,7 +72,8 @@
         "Saat: 20:00",
         "Kategori: canli-muzik (skor 4)"
       ]
-    }
+    },
+    "isFeatured": true
   },
   {
     "id": "sahika-2026-12-31-yılbaşı-özel-10-dj-5-b2b-set",
@@ -296,11 +180,50 @@
     }
   },
   {
-    "id": "minimuzikhol-2027-01-01-barış-bergiten-and-samuel-turn-t",
-    "venueId": "minimuzikhol",
-    "title": "Barış Bergiten and Samuel turn the countdown into a shared memory for…",
-    "subtitle": "Doors open at 23:00.",
+    "id": "noh-extended-2027-01-01-hıfı-masty-january-1st-01-am-04-",
+    "venueId": "noh-extended",
+    "title": "HIFI — MASTY — JANUARY 1ST — 01 AM - 04 AM",
     "lineup": [],
+    "category": "elektronik-dj",
+    "tags": [
+      "deneysel"
+    ],
+    "date": "2027-01-01",
+    "startTime": "01:00",
+    "endTime": "04:00",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "— NOH EXTENDED — HIFI — MASTY — JANUARY 1ST — 01 AM - 04 AM — MASTY — Masty is an İstanbul based dj and producer carving her profile through the electronic and experimental music scene and more. Known for beat-driven low frequencies, dub-soaked textures, fractured dancefloor grooves, plus adventurous sub-bass journeys,",
+    "undergroundScore": 87,
+    "confidence": 78,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "cobalt",
+    "posterPattern": "halftone",
+    "source": {
+      "platform": "instagram",
+      "handle": "nohextended",
+      "postUrl": "https://www.instagram.com/p/DhnjH_1oSyx/",
+      "shortcode": "DhnjH_1oSyx",
+      "postedAt": "2026-12-31T15:29:27.000Z",
+      "rawCaption": "— NOH EXTENDED — HIFI — MASTY — JANUARY 1ST — 01 AM - 04 AM —\n\nMASTY — Masty is an İstanbul based dj and producer carving her profile through the electronic and experimental music scene and more. Known for beat-driven low frequencies, dub-soaked textures, fractured dancefloor grooves, plus adventurous sub-bass journeys, as she seeks to shape ever-evolving soundscapes",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"january 1st\"",
+        "Saat aralığı: 01:00–04:00",
+        "Kategori: elektronik-dj (skor 15)"
+      ]
+    }
+  },
+  {
+    "id": "minimuzikhol-2027-01-01-first-friday-of-the-year-kept-ri",
+    "venueId": "minimuzikhol",
+    "title": "First Friday of the year, kept right in the neighborhood",
+    "subtitle": "@manthem_music",
+    "lineup": [
+      "@manthem_music",
+      "@khanxkaan"
+    ],
     "category": "elektronik-dj",
     "tags": [
       "gece-set"
@@ -311,20 +234,20 @@
     "entryPolicy": "door-cash",
     "priceLabel": "00:00 ÖNCESİ ÜCRETSİZ",
     "priceAmount": null,
-    "description": "Barış Bergiten and Samuel turn the countdown into a shared memory for new years, Manthem and our beloved Khan keep Friday's company close, Saturday saves the loudest affection for Nighttrain. We're only showing half our hand for January. Doors open at 23:00. Free entry before midnight. Tickets available at the door onl",
+    "description": "First Friday of the year, kept right in the neighborhood. Longtime friend Khan takes the night alongside Manthem. @manthem_music @khanxkaan Doors open at 23:00. Free entry before midnight. Tickets available at the door only.",
     "undergroundScore": 87,
-    "confidence": 81,
+    "confidence": 86,
     "extractionMethod": "caption-nlp",
     "needsPosterOcr": false,
-    "posterTheme": "acid",
-    "posterPattern": "stripes",
+    "posterTheme": "vermilion",
+    "posterPattern": "halftone",
     "source": {
       "platform": "instagram",
       "handle": "minimuzikhol",
-      "postUrl": "https://www.instagram.com/p/DhgCRy0zZ8f/",
-      "shortcode": "DhgCRy0zZ8f",
-      "postedAt": "2026-12-28T17:26:58.000Z",
-      "rawCaption": "Barış Bergiten and Samuel turn the countdown into a shared memory for new years, Manthem and our beloved Khan keep Friday's company close, Saturday saves the loudest affection for Nighttrain. We're only showing half our hand for January.\n\nDoors open at 23:00.\nFree entry before midnight.\nTickets available at the door only.\n\n#MiniMuzikhol #MM18",
+      "postUrl": "https://www.instagram.com/p/Dhk2AGezYuD/",
+      "shortcode": "Dhk2AGezYuD",
+      "postedAt": "2026-12-30T14:15:33.000Z",
+      "rawCaption": "First Friday of the year, kept right in the neighborhood. Longtime friend Khan takes the night alongside Manthem.\n\n@manthem_music \n@khanxkaan \n\nDoors open at 23:00.\nFree entry before midnight.\nTickets available at the door only.\n\n#MiniMuzikhol #MM18",
       "extractedSignals": [
         "Gün eşleşmesi: \"friday\"",
         "Kapı açılış: 23:00",
@@ -369,6 +292,47 @@
         "Tarih eşleşmesi: \"january 1st\"",
         "Giriş ücreti: 800₺",
         "Kategori: caz-dogaclama (skor 7)"
+      ]
+    }
+  },
+  {
+    "id": "minimuzikhol-2027-01-02-nothing-polite-about-how-saturda",
+    "venueId": "minimuzikhol",
+    "title": "Nothing polite about how Saturday is lining up",
+    "subtitle": "@cervus",
+    "lineup": [
+      "@cervus"
+    ],
+    "category": "elektronik-dj",
+    "tags": [
+      "gece-set"
+    ],
+    "date": "2027-01-02",
+    "doorsTime": "23:00",
+    "startTime": "23:00",
+    "entryPolicy": "door-cash",
+    "priceLabel": "00:00 ÖNCESİ ÜCRETSİZ",
+    "priceAmount": null,
+    "description": "Nothing polite about how Saturday is lining up. Cervus brings Night Train back to the booth, and the talk starts long before the doors do. Try leaving before sunrise if you can. @cervus Doors open at 23:00. Free entry before midnight. Tickets available at the door only.",
+    "undergroundScore": 87,
+    "confidence": 86,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "vermilion",
+    "posterPattern": "stripes",
+    "source": {
+      "platform": "instagram",
+      "handle": "minimuzikhol",
+      "postUrl": "https://www.instagram.com/p/DhnWCHwzJlA/",
+      "shortcode": "DhnWCHwzJlA",
+      "postedAt": "2026-12-31T13:34:03.000Z",
+      "rawCaption": "Nothing polite about how Saturday is lining up. Cervus brings Night Train back to the booth, and the talk starts long before the doors do. Try leaving before sunrise if you can.\n\n@cervus \n\nDoors open at 23:00.\nFree entry before midnight.\nTickets available at the door only.\n\n#MiniMuzikhol #MM18",
+      "extractedSignals": [
+        "Gün eşleşmesi: \"saturday\"",
+        "Kapı açılış: 23:00",
+        "Saat: 23:00",
+        "Giriş: 00:00 öncesi ücretsiz (sonrası kapıda)",
+        "Kategori: elektronik-dj (skor 6)"
       ]
     }
   },
@@ -801,6 +765,42 @@
       "extractedSignals": [
         "Tarih eşleşmesi: \"24 ocak\"",
         "Saat: 16:00",
+        "Kategori: canli-muzik (skor 1)"
+      ]
+    }
+  },
+  {
+    "id": "moda-sahnesi-2027-01-27-william-shakespeare-in-ölümsüz-t",
+    "venueId": "moda-sahnesi",
+    "title": "William Shakespeare’in ölümsüz tragedyası Othello,",
+    "subtitle": "27 Ocak saat 20.30’da moda sahnesi’nde.",
+    "lineup": [],
+    "category": "canli-muzik",
+    "tags": [
+      "yeraltı-sahne"
+    ],
+    "date": "2027-01-27",
+    "startTime": "20:30",
+    "entryPolicy": "door-cash",
+    "priceLabel": "KAPIDA GİRİŞ",
+    "priceAmount": null,
+    "description": "William Shakespeare’in ölümsüz tragedyası Othello, 27 Ocak saat 20.30’da moda sahnesi’nde. Aşk, kıskançlık, tutku ve ihanetin karanlık hikâyesi. 🎭 27 Ocak | 20.30 📍 moda sahnesi 🎟️ Biletler Biletinial’da. Yazan: William Shakespeare Yöneten: Kemal Aydoğan Çeviren: Emine Ayhan Sahne Tasarımı: Bengi Günay Müzik: Dengin",
+    "undergroundScore": 87,
+    "confidence": 78,
+    "extractionMethod": "caption-nlp",
+    "needsPosterOcr": false,
+    "posterTheme": "vermilion",
+    "posterPattern": "grid",
+    "source": {
+      "platform": "instagram",
+      "handle": "modasahnesi",
+      "postUrl": "https://www.instagram.com/p/DhkSBrUAX6K/",
+      "shortcode": "DhkSBrUAX6K",
+      "postedAt": "2026-12-30T09:01:14.000Z",
+      "rawCaption": "William Shakespeare’in ölümsüz tragedyası Othello,\n27 Ocak saat 20.30’da moda sahnesi’nde.\n\nAşk, kıskançlık, tutku ve ihanetin karanlık hikâyesi.\n\n🎭 27 Ocak | 20.30 📍 moda sahnesi\n🎟️ Biletler Biletinial’da.\n\nYazan: William Shakespeare\nYöneten: Kemal Aydoğan\nÇeviren: Emine Ayhan\nSahne Tasarımı: Bengi Günay\nMüzik: Dengin Ceyhan\nIşık Tasarımı: İrfan Varlı\nProjeksiyon Tasarımı: Okan Temizarabacı\nKondisyoner, Koreografi: Dilan Yoğun\nOynayanlar: Caner Cindoruk, Yılmaz Sütçü, Mert Şişmanlar, Yağmur Ilgım Öztekin, Seray Akülker, Ahmed Saka, Mesut Karakulak",
+      "extractedSignals": [
+        "Tarih eşleşmesi: \"27 ocak\"",
+        "Saat: 20:30",
         "Kategori: canli-muzik (skor 1)"
       ]
     }
