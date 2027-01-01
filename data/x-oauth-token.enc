@@ -1,9 +1,9 @@
 {
   "version": 1,
   "alg": "aes-256-gcm",
-  "iv": "IGSrWV0ungwmJh8H",
-  "tag": "L6F9Devo73IMWsmdxApgzw==",
-  "ciphertext": "tIN30YYNCvy9NMbAxmlwiJzPDb154zT4KfIrQS6+GuiTGHl7aXhzgv2GYuzZa7yYNCIcJem8UmSknF2QHD4Tr+gKHoj/xZvyy/KCzhxnqe92OrLefWo/aENqWQ==",
+  "iv": "gSGMseUVtx5K0QWK",
+  "tag": "/i7n/1VVtdCwU45/eRoIaQ==",
+  "ciphertext": "CQHBbL06VhTeSKCUpLd46cDbsw4JQoSZogmEMLCdxIziACScDh+BUZgeFdUxjuJt2iSC1EuvfM7yxBhpUF8UmpEjvA9z6suiNM3esydQH68DGPOxn8qjEZGj4Q==",
   "username": "altkatist",
-  "rotatedAt": "2026-12-31T20:46:22.346Z"
+  "rotatedAt": "2027-01-01T21:09:07.662Z"
 }
