@@ -1,168 +1,169 @@
 {
   "weekly": {
-    "generatedAt": "2026-12-31T20:46:22.241Z",
+    "generatedAt": "2027-01-01T16:19:14.221Z",
     "mode": "weekly",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
       {
-        "eventId": "postane-istanbul-2026-12-31-2026-postane-de-yan-yana-geldiği",
-        "title": "2026, Postane’de yan yana geldiğimiz, birlikte ürettiğimiz…",
-        "venueName": "Postane İstanbul",
-        "neighborhood": "Galata",
-        "side": "avrupa",
-        "date": "2026-12-31",
-        "startTime": "17:00",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 78.7
-      },
-      {
-        "eventId": "the-wall-kadikoy-2026-12-31-2027-ye-unutulmaz-bir-giriş-yapm",
-        "title": "2027’YE UNUTULMAZ BİR GİRİŞ YAPMAYA HAZIR MISIN? 🥂",
-        "venueName": "The Wall Kadıköy",
+        "eventId": "karga-kadikoy-2027-01-01-cuma",
+        "title": "Cuma",
+        "venueName": "Karga & kargART",
         "neighborhood": "Kadıköy",
         "side": "anadolu",
-        "date": "2026-12-31",
-        "startTime": "20:00",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 75.9
-      },
-      {
-        "eventId": "dunia-kadikoy-2026-12-31-prıvate-event",
-        "title": "PRIVATE EVENT",
-        "venueName": "Dunia Kadıköy",
-        "neighborhood": "Kadıköy",
-        "side": "anadolu",
-        "date": "2026-12-31",
-        "startTime": "",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 70.4
-      },
-      {
-        "eventId": "noh-extended-2027-01-01-hıfı-masty-january-1st-01-am-04-",
-        "title": "HIFI — MASTY — JANUARY 1ST — 01 AM - 04 AM",
-        "venueName": "NOH Extended",
-        "neighborhood": "Tomtom",
-        "side": "avrupa",
         "date": "2027-01-01",
-        "startTime": "01:00",
+        "startTime": "21:30",
         "priceLabel": "KAPIDA GİRİŞ",
-        "score": 72.4
+        "score": 74.6
       },
       {
-        "eventId": "minimuzikhol-2027-01-01-first-friday-of-the-year-kept-ri",
-        "title": "First Friday of the year, kept right in the neighborhood",
-        "venueName": "Minimüzikhol",
-        "neighborhood": "Cihangir",
-        "side": "avrupa",
-        "date": "2027-01-01",
-        "startTime": "23:00",
-        "priceLabel": "00:00 ÖNCESİ ÜCRETSİZ",
-        "score": 73.4
-      },
-      {
-        "eventId": "bova-sahne-2027-01-01-january-1st-therapy",
-        "title": "January 1st Therapy!✨💫",
+        "eventId": "bova-sahne-2027-01-01-bu-akşam-tonight",
+        "title": "Bu Akşam(tonight)",
         "venueName": "Bova Sahne",
         "neighborhood": "Beyoğlu",
         "side": "avrupa",
         "date": "2027-01-01",
         "startTime": "",
         "priceLabel": "GİŞE 800₺",
-        "score": 71.2
+        "score": 71.8
+      },
+      {
+        "eventId": "arkaoda-2027-01-01-braderin",
+        "title": "Braderin",
+        "venueName": "Arkaoda",
+        "neighborhood": "Kadıköy",
+        "side": "anadolu",
+        "date": "2027-01-01",
+        "startTime": "",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 69.7
+      },
+      {
+        "eventId": "noh-extended-2027-01-02-hıfı-cenkıı-b-january-2nd",
+        "title": "HIFI — CENKII B — JANUARY 2ND",
+        "venueName": "NOH Extended",
+        "neighborhood": "Tomtom",
+        "side": "avrupa",
+        "date": "2027-01-02",
+        "startTime": "01:00",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 72.4
+      },
+      {
+        "eventId": "minimuzikhol-2027-01-02-nothing-polite-about-how-saturda",
+        "title": "Nothing polite about how Saturday is lining up",
+        "venueName": "Minimüzikhol",
+        "neighborhood": "Cihangir",
+        "side": "avrupa",
+        "date": "2027-01-02",
+        "startTime": "23:00",
+        "priceLabel": "00:00 ÖNCESİ ÜCRETSİZ",
+        "score": 69.4
+      },
+      {
+        "eventId": "moda-sahnesi-2027-01-06-trialogue-konseri",
+        "title": "Trialogue Konseri",
+        "venueName": "Moda Sahnesi (Stüdyo)",
+        "neighborhood": "Moda",
+        "side": "anadolu",
+        "date": "2027-01-06",
+        "startTime": "20:30",
+        "priceLabel": "KAPIDA GİRİŞ",
+        "score": 67.4
       }
     ],
     "tweets": [
       {
         "index": 1,
         "role": "lead",
-        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta fanzin & film, canlı müzik, elektronik ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: 2026, Postane’de yan yana… @ Postane İstanbul\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
-        "weightedLength": 249,
+        "text": "⚡ HAFTANIN YERALTI RADARI // ALTKAT İST\n\nBu hafta canlı müzik, caz & doğaçlama, elektronik ekseninde öne çıkan 6 bağımsız sahne (kapıda nakit & askıda):\n\nÖne çıkan: Cuma @ Karga & kargART\nKadıköy & Beyoğlu seçkisi aşağıda 🧵👇",
+        "weightedLength": 227,
         "eventIds": [
-          "postane-istanbul-2026-12-31-2026-postane-de-yan-yana-geldiği"
+          "karga-kadikoy-2027-01-01-cuma"
         ]
       },
       {
         "index": 2,
         "role": "anadolu",
-        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 31 ARA 20:00 · 2027’YE UNUTULMAZ BİR GİRİŞ… @ The Wall Kadıköy\n▪ 31 ARA · PRIVATE EVENT @ Dunia Kadıköy\n\nAvrupa yakası devamında 👇",
-        "weightedLength": 178,
+        "text": "📍 ANADOLU // KADIKÖY · MODA · HASANPAŞA\n\n▪ 01 OCA 21:30 · Cuma @ Karga & kargART\n▪ 01 OCA · Braderin @ Arkaoda\n▪ 06 OCA 20:30 · Trialogue Konseri @ Moda Sahnesi (Stüdyo)\n\nAvrupa yakası devamında 👇",
+        "weightedLength": 201,
         "eventIds": [
-          "the-wall-kadikoy-2026-12-31-2027-ye-unutulmaz-bir-giriş-yapm",
-          "dunia-kadikoy-2026-12-31-prıvate-event"
+          "karga-kadikoy-2027-01-01-cuma",
+          "arkaoda-2027-01-01-braderin",
+          "moda-sahnesi-2027-01-06-trialogue-konseri"
         ]
       },
       {
         "index": 3,
         "role": "avrupa",
-        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 31 ARA 17:00 · 2026, Postane’de yan yana… @ Postane İstanbul\n▪ 01 OCA 01:00 · HIFI — MASTY — JANUARY 1ST — 01… @ NOH Extended\n\nGece rotanı oluştur, tam takvim profildeki bağlantıda.",
-        "weightedLength": 229,
+        "text": "📍 AVRUPA // BEYOĞLU · CİHANGİR · GALATA\n\n▪ 01 OCA · Bu Akşam(tonight) @ Bova Sahne (800₺)\n▪ 02 OCA 01:00 · HIFI — CENKII B — JANUARY 2ND @ NOH Extended\n\nGece rotanı oluştur, tam takvim profildeki bağlantıda.",
+        "weightedLength": 211,
         "eventIds": [
-          "postane-istanbul-2026-12-31-2026-postane-de-yan-yana-geldiği",
-          "noh-extended-2027-01-01-hıfı-masty-january-1st-01-am-04-"
+          "bova-sahne-2027-01-01-bu-akşam-tonight",
+          "noh-extended-2027-01-02-hıfı-cenkıı-b-january-2nd"
         ]
       }
     ]
   },
   "tonight": {
-    "generatedAt": "2026-12-31T20:46:21.808Z",
+    "generatedAt": "2027-01-01T16:19:14.222Z",
     "mode": "tonight",
     "siteUrl": "https://altkatist.xyz",
     "selectedEvents": [
       {
-        "eventId": "postane-istanbul-2026-12-31-2026-postane-de-yan-yana-geldiği",
-        "title": "2026, Postane’de yan yana geldiğimiz, birlikte ürettiğimiz…",
-        "venueName": "Postane İstanbul",
-        "neighborhood": "Galata",
-        "side": "avrupa",
-        "date": "2026-12-31",
-        "startTime": "17:00",
-        "priceLabel": "KAPIDA GİRİŞ",
-        "score": 78.7
-      },
-      {
-        "eventId": "the-wall-kadikoy-2026-12-31-2027-ye-unutulmaz-bir-giriş-yapm",
-        "title": "2027’YE UNUTULMAZ BİR GİRİŞ YAPMAYA HAZIR MISIN? 🥂",
-        "venueName": "The Wall Kadıköy",
+        "eventId": "karga-kadikoy-2027-01-01-cuma",
+        "title": "Cuma",
+        "venueName": "Karga & kargART",
         "neighborhood": "Kadıköy",
         "side": "anadolu",
-        "date": "2026-12-31",
-        "startTime": "20:00",
+        "date": "2027-01-01",
+        "startTime": "21:30",
         "priceLabel": "KAPIDA GİRİŞ",
-        "score": 75.9
+        "score": 74.6
       },
       {
-        "eventId": "dunia-kadikoy-2026-12-31-prıvate-event",
-        "title": "PRIVATE EVENT",
-        "venueName": "Dunia Kadıköy",
+        "eventId": "bina-havuz-2027-01-01-22-00-derşan-güler-nazlı-erdol-d",
+        "title": "22:00 💥 Derşan Güler & Nazlı Erdol [dj set]",
+        "venueName": "Bina / Bant Mag. Havuz",
         "neighborhood": "Kadıköy",
         "side": "anadolu",
-        "date": "2026-12-31",
-        "startTime": "",
+        "date": "2027-01-01",
+        "startTime": "22:00",
         "priceLabel": "KAPIDA GİRİŞ",
-        "score": 70.4
+        "score": 65.9
       },
       {
-        "eventId": "sahika-2026-12-31-yılbaşı-özel-10-dj-5-b2b-set",
-        "title": "Yılbaşı Özel: 10 DJ · 5 B2B Set",
-        "venueName": "Şahika",
+        "eventId": "bova-sahne-2027-01-01-bu-akşam-tonight",
+        "title": "Bu Akşam(tonight)",
+        "venueName": "Bova Sahne",
         "neighborhood": "Beyoğlu",
         "side": "avrupa",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
+        "startTime": "",
+        "priceLabel": "GİŞE 800₺",
+        "score": 71.8
+      },
+      {
+        "eventId": "arkaoda-2027-01-01-braderin",
+        "title": "Braderin",
+        "venueName": "Arkaoda",
+        "neighborhood": "Kadıköy",
+        "side": "anadolu",
+        "date": "2027-01-01",
         "startTime": "",
         "priceLabel": "KAPIDA GİRİŞ",
-        "score": 67.9
+        "score": 69.7
       }
     ],
     "tweets": [
       {
         "index": 1,
         "role": "single",
-        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 17:00 · 2026, Postane’de yan yana… @ Postane İstanbul\n▪ 20:00 · 2027’YE UNUTULMAZ BİR GİRİŞ… @ The Wall Kadıköy\n▪ 31 ARA · PRIVATE EVENT @ Dunia Kadıköy\n\nTam takvim ve mekan haritası profildeki bağlantıda.",
-        "weightedLength": 272,
+        "text": "⚡ BU GECE ALTKAT'TA NE VAR? (Ana akım dışı, kapıda nakit)\n\n▪ 21:30 · Cuma @ Karga & kargART\n▪ 22:00 · 💥 Derşan Güler & Nazlı Erdol… @ Bina / Bant Mag. Havuz\n▪ 01 OCA · Bu Akşam(tonight) @ Bova Sahne (800₺)\n\nTam takvim ve mekan haritası profildeki bağlantıda.",
+        "weightedLength": 265,
         "eventIds": [
-          "postane-istanbul-2026-12-31-2026-postane-de-yan-yana-geldiği",
-          "the-wall-kadikoy-2026-12-31-2027-ye-unutulmaz-bir-giriş-yapm",
-          "dunia-kadikoy-2026-12-31-prıvate-event"
+          "karga-kadikoy-2027-01-01-cuma",
+          "bina-havuz-2027-01-01-22-00-derşan-güler-nazlı-erdol-d",
+          "bova-sahne-2027-01-01-bu-akşam-tonight"
         ]
       }
     ]
